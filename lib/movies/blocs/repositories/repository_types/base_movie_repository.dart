@@ -75,12 +75,12 @@ class BaseMovieRepository {
     String message = 'Search completed ...',
     Duration delay = const Duration(seconds: 1),
   }) async {
-    await Future<void>.delayed(delay);
+    await Future.pause(delay);
 
     searchIndicator.title = message;
     yieldResult(searchIndicator);
     // Allow time for the message to be propogated before closing the stream.
-    await Future<void>.delayed(const Duration(milliseconds: 100));
+    await Future.pause(const Duration(milliseconds: 100));
 
     if (_movieStreamController != null) {
       AppLogger.instance.trace('closing repository stream');
