@@ -8,6 +8,7 @@
 
 analyzer:
   exclude:
+    - lib/src/localization/**
     - lib/generated/**
     - lib/generated_plugin_registrant.dart
     - test/widget_test.dart

@@ -29,6 +29,8 @@ dependencies:
   cloud_firestore: ^7.2.0               # Store data in Firebase Firestore cloud database
   
   cupertino_icons: ^2.0.0               # iOS style icons.
+  cupertino_ui: any
+
   device_info_plus: ^13.2.0             # get infomation about the manufacturer of the phone
   
   easy_debounce: ^2.0.3                 # manage the frequency fo requests
