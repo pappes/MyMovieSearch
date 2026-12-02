@@ -624,22 +624,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.5.0"
-  google_cloud_iam_v1:
-    dependency: transitive
+  google_cloud_compute_v1:
+    dependency: "direct main"
     description:
-      name: google_cloud_iam_v1
-      sha256: "3370585d42db720b8b8d5b9f13839f65d9e9da4f03eb60934bbacbe3ea49e3c5"
+      name: google_cloud_compute_v1
+      sha256: "6ae93733ad55c770809fee1ae958c5cf97415715dce262db37a6619ed89f4b07"
       url: "https://pub.dev"
     source: hosted
-    version: "0.5.5"
-  google_cloud_location:
-    dependency: transitive
-    description:
-      name: google_cloud_location
-      sha256: be0d2851bb951198b5867676ccbc709ca3cbfd213f50db56fc1db6cc7f55577f
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.5.5"
+    version: "0.1.1"
   google_cloud_protobuf:
     dependency: transitive
     description:
@@ -656,22 +648,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.6.0"
-  google_cloud_secretmanager_v1:
-    dependency: "direct main"
-    description:
-      name: google_cloud_secretmanager_v1
-      sha256: "42a63d0f731ff737dea96ed48cff3e3ece6853c048c3a9b7a6575d4532e4f88c"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.5.5"
-  google_cloud_type:
-    dependency: transitive
-    description:
-      name: google_cloud_type
-      sha256: fcc69119b062d59b4908f9348d3dd6389351e4be693715f74577606d35fadd32
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.5.5"
   google_identity_services_web:
     dependency: transitive
     description:

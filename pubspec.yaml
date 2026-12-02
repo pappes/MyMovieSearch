@@ -61,7 +61,8 @@ dependencies:
   flutter_markdown_plus: ^1.0.12        # Render markdown elegantly.
 
   go_router: ^18.1.4                    # screen navigation
-  google_cloud_secretmanager_v1: ^0.5.5 # fetch secrets from GCP secret manager
+  google_cloud_compute_v1: ^0.1.1       # interact with GCP compute engine
+
   googleapis: ^19.0.0                   # interact with GCP resources  
   googleapis_auth: ^2.3.3               # log in to google API with service accounts
   grpc: ^5.1.0                          # extended firedart error handling
