@@ -82,9 +82,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       const expectedOutput = jsonSampleNotFound;
-      final actualOutput = QueryYtsDetailApi(
-        sampleCriteria(),
-      ).myConvertWebTextToTraversableTree(jsonTextNotFound);
+      final actualOutput = QueryYtsDetailApi(sampleCriteria())
+          .myConvertWebTextToTraversableTree(jsonTextNotFound);
       expect(actualOutput, completion([expectedOutput]));
     });
   });
@@ -140,9 +139,9 @@ void main() {
           'https://movies-api.accel.li/api/v2/movie_details.json?imdb_id=1234';
 
       // Invoke the functionality.
-      final actualResult = QueryYtsDetailApi(
-        sampleCriteria(),
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryYtsDetailApi(sampleCriteria())
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, expected);

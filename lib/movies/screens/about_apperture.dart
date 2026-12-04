@@ -149,9 +149,8 @@ class _AboutState extends State<AboutPage> with RestorationMixin {
         title: Text(
           'This product uses the TMDB API '
           'but is not endorsed or certified by TMDB.',
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: tmdbTertiaryColor),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: tmdbTertiaryColor),
         ),
         onTap: () => MMSNav(context).viewWebPage('https://www.themoviedb.org/'),
       ),
@@ -164,9 +163,8 @@ class _AboutState extends State<AboutPage> with RestorationMixin {
         title: Text(
           'Metadata provided by TheTVDB. Please consider adding '
           'missing information or subscribing.',
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: tvdbSecondaryColor),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: tvdbSecondaryColor),
         ),
         onTap: () =>
             MMSNav(context).viewWebPage('https://thetvdb.com/subscribe'),

@@ -14,6 +14,7 @@ import 'package:my_movie_search/movies/web_data_providers/detail/offline/wikidat
 import 'package:my_movie_search/movies/web_data_providers/detail/wikidata_detail.dart';
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 final SearchCriteriaDTO imdbCriteria = SearchCriteriaDTO().fromString('tt1231');
@@ -89,9 +90,9 @@ void main() {
       MovieResultDTOHelpers.resetError();
 
       // Invoke the functionality.
-      final actualResult = QueryWikidataDetails(
-        imdbCriteria,
-      ).myYieldError('new query').toMap();
+      final actualResult = QueryWikidataDetails(imdbCriteria)
+          .myYieldError('new query')
+          .toMap();
 
       // Check the results.
       expect(actualResult, expectedResult);

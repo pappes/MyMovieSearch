@@ -53,8 +53,7 @@ const Map<String, Object> intermediateMapList = {
       'id': 2770161,
       'hash': '482EAC3D9670A10ECC2BDA2FB7A920F1B65958CA',
       'filename': '',
-      'magnet_url':
-          'magnet:?xt=urn:btih:482EAC3D9670A10ECC2BDA2FB7A920F1B65958CA&dn=Wednesday.S02.1080p.x265-ELiTE&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:482EAC3D9670A10ECC2BDA2FB7A920F1B65958CA&dn=Wednesday.S02.1080p.x265-ELiTE&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
       'title': 'Wednesday S02 1080p x265-ELiTE EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -70,8 +69,7 @@ const Map<String, Object> intermediateMapList = {
       'id': 2770160,
       'hash': 'F327685EE0AC43C993A19902067F31E2AF86F784',
       'filename': '',
-      'magnet_url':
-          'magnet:?xt=urn:btih:F327685EE0AC43C993A19902067F31E2AF86F784&dn=Wednesday.S02.720p.x264-FENiX&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:F327685EE0AC43C993A19902067F31E2AF86F784&dn=Wednesday.S02.720p.x264-FENiX&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
       'title': 'Wednesday S02 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -86,12 +84,9 @@ const Map<String, Object> intermediateMapList = {
     {
       'id': 2745084,
       'hash': '1fcbe8fef901b7214c311967a1317470f338cfc2',
-      'filename':
-          'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:1fcbe8fef901b7214c311967a1317470f338cfc2&dn=Wednesday+S02E03+Call+of+the+Woe+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
+      'filename': 'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:1fcbe8fef901b7214c311967a1317470f338cfc2&dn=Wednesday+S02E03+Call+of+the+Woe+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
       'imdb_id': '13443470',
       'season': '2',
       'episode': '3',
@@ -115,8 +110,7 @@ const Map<String, Object> largeMapList = {
       'id': 2770161,
       'hash': '482EAC3D9670A10ECC2BDA2FB7A920F1B65958CA',
       'filename': '',
-      'magnet_url':
-          'magnet:?xt=urn:btih:482EAC3D9670A10ECC2BDA2FB7A920F1B65958CA&dn=Wednesday.S02.1080p.x265-ELiTE&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:482EAC3D9670A10ECC2BDA2FB7A920F1B65958CA&dn=Wednesday.S02.1080p.x265-ELiTE&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
       'title': 'Wednesday S02 1080p x265-ELiTE EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -132,8 +126,7 @@ const Map<String, Object> largeMapList = {
       'id': 2770160,
       'hash': 'F327685EE0AC43C993A19902067F31E2AF86F784',
       'filename': '',
-      'magnet_url':
-          'magnet:?xt=urn:btih:F327685EE0AC43C993A19902067F31E2AF86F784&dn=Wednesday.S02.720p.x264-FENiX&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:F327685EE0AC43C993A19902067F31E2AF86F784&dn=Wednesday.S02.720p.x264-FENiX&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.darkness.services:6969/announce&tr=https://tracker.bjut.jp:443/announce&tr=http://tracker.bt4g.com:2095/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://open.tracker.cl:1337/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://p4p.arenabg.com:1337/announce',
       'title': 'Wednesday S02 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -149,8 +142,7 @@ const Map<String, Object> largeMapList = {
       'id': 2769009,
       'hash': 'a880e6b299b8742e2991e2f81ef61873bdee9ba2',
       'filename': 'Wednesday S02E07 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a880e6b299b8742e2991e2f81ef61873bdee9ba2&dn=Wednesday+S02E07+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a880e6b299b8742e2991e2f81ef61873bdee9ba2&dn=Wednesday+S02E07+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -166,8 +158,7 @@ const Map<String, Object> largeMapList = {
       'id': 2769010,
       'hash': '0a4f06bea7f122454f0af244774bd5e11e698693',
       'filename': 'Wednesday S02E08 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:0a4f06bea7f122454f0af244774bd5e11e698693&dn=Wednesday+S02E08+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:0a4f06bea7f122454f0af244774bd5e11e698693&dn=Wednesday+S02E08+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -183,8 +174,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768912,
       'hash': 'e6c2a52f658253f7c1e89f73a0b9c83db507f0ae',
       'filename': 'Wednesday.S02E07.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:e6c2a52f658253f7c1e89f73a0b9c83db507f0ae&dn=Wednesday.S02E07.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:e6c2a52f658253f7c1e89f73a0b9c83db507f0ae&dn=Wednesday.S02E07.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -200,8 +190,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768904,
       'hash': '89bdd316a1baf2213f65d819178f90905c1bbe1a',
       'filename': 'wednesday.s02e06.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:89bdd316a1baf2213f65d819178f90905c1bbe1a&dn=wednesday.s02e06.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:89bdd316a1baf2213f65d819178f90905c1bbe1a&dn=wednesday.s02e06.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E06 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -217,8 +206,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768902,
       'hash': '89eaab81744ba47412251ff001f84130f38293ea',
       'filename': 'wednesday.s02e05.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:89eaab81744ba47412251ff001f84130f38293ea&dn=wednesday.s02e05.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:89eaab81744ba47412251ff001f84130f38293ea&dn=wednesday.s02e05.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -234,8 +222,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768903,
       'hash': '96ad97f403b855c7f7cdad6f329dafa6154f79e5',
       'filename': 'wednesday.s02e07.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:96ad97f403b855c7f7cdad6f329dafa6154f79e5&dn=wednesday.s02e07.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:96ad97f403b855c7f7cdad6f329dafa6154f79e5&dn=wednesday.s02e07.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -251,8 +238,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768901,
       'hash': 'ba02fa8661bb9b7325ba5f536e8a75a21beb8533',
       'filename': 'wednesday.s02e08.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:ba02fa8661bb9b7325ba5f536e8a75a21beb8533&dn=wednesday.s02e08.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:ba02fa8661bb9b7325ba5f536e8a75a21beb8533&dn=wednesday.s02e08.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -268,8 +254,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768899,
       'hash': '3ca18d96d9e5a2400219474aa04679f9175e6f13',
       'filename': 'Wednesday S02E05 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:3ca18d96d9e5a2400219474aa04679f9175e6f13&dn=Wednesday+S02E05+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:3ca18d96d9e5a2400219474aa04679f9175e6f13&dn=Wednesday+S02E05+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -285,8 +270,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768875,
       'hash': 'c41d2f354ffb6719cf2aee9483499bff9560e898',
       'filename': 'Wednesday.S02E08.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:c41d2f354ffb6719cf2aee9483499bff9560e898&dn=Wednesday.S02E08.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:c41d2f354ffb6719cf2aee9483499bff9560e898&dn=Wednesday.S02E08.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -302,8 +286,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768871,
       'hash': 'a87a585b2cabb780febbd4ad159483f64fb1bed5',
       'filename': 'Wednesday.S02E06.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a87a585b2cabb780febbd4ad159483f64fb1bed5&dn=Wednesday.S02E06.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a87a585b2cabb780febbd4ad159483f64fb1bed5&dn=Wednesday.S02E06.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E06 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -319,8 +302,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768870,
       'hash': 'ab5a9128e8f6e0cff720385accf05a715eecaf2e',
       'filename': 'Wednesday.S02E08.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:ab5a9128e8f6e0cff720385accf05a715eecaf2e&dn=Wednesday.S02E08.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:ab5a9128e8f6e0cff720385accf05a715eecaf2e&dn=Wednesday.S02E08.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -336,8 +318,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768869,
       'hash': 'a4442befea6f7654c0f401b35b649c213b5173ce',
       'filename': 'Wednesday.S02E06.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a4442befea6f7654c0f401b35b649c213b5173ce&dn=Wednesday.S02E06.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a4442befea6f7654c0f401b35b649c213b5173ce&dn=Wednesday.S02E06.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E06 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -353,8 +334,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768864,
       'hash': '1629b6ec43455077d7b018a5aa5528d656219b68',
       'filename': 'Wednesday.S02E08.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:1629b6ec43455077d7b018a5aa5528d656219b68&dn=Wednesday.S02E08.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:1629b6ec43455077d7b018a5aa5528d656219b68&dn=Wednesday.S02E08.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -370,8 +350,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768858,
       'hash': '780c508aad952fe5b1d15d0698ba72ef1b09a0dd',
       'filename': 'Wednesday.S02E06.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:780c508aad952fe5b1d15d0698ba72ef1b09a0dd&dn=Wednesday.S02E06.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:780c508aad952fe5b1d15d0698ba72ef1b09a0dd&dn=Wednesday.S02E06.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E06 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -387,8 +366,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768854,
       'hash': '8df9c814040653b97c9de9995725fdd5b44c2f6a',
       'filename': 'Wednesday.S02E05.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8df9c814040653b97c9de9995725fdd5b44c2f6a&dn=Wednesday.S02E05.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:8df9c814040653b97c9de9995725fdd5b44c2f6a&dn=Wednesday.S02E05.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -404,8 +382,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768853,
       'hash': 'a50a3482ce47592a9601ac9b501199b994cf2674',
       'filename': 'Wednesday.S02E08.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a50a3482ce47592a9601ac9b501199b994cf2674&dn=Wednesday.S02E08.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a50a3482ce47592a9601ac9b501199b994cf2674&dn=Wednesday.S02E08.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -421,8 +398,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768849,
       'hash': '0663c8bae998c6cb17644da32aeefc437c82a200',
       'filename': 'Wednesday.S02E06.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:0663c8bae998c6cb17644da32aeefc437c82a200&dn=Wednesday.S02E06.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:0663c8bae998c6cb17644da32aeefc437c82a200&dn=Wednesday.S02E06.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E06 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -438,8 +414,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768851,
       'hash': 'a3007cc2c96564c795364a74c85dba07b21b54e0',
       'filename': 'Wednesday.S02E07.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a3007cc2c96564c795364a74c85dba07b21b54e0&dn=Wednesday.S02E07.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a3007cc2c96564c795364a74c85dba07b21b54e0&dn=Wednesday.S02E07.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -455,8 +430,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768847,
       'hash': '78d5823a9afdfd8b3fe6af4d01c842af964206a4',
       'filename': 'Wednesday.S02E07.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:78d5823a9afdfd8b3fe6af4d01c842af964206a4&dn=Wednesday.S02E07.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:78d5823a9afdfd8b3fe6af4d01c842af964206a4&dn=Wednesday.S02E07.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -472,8 +446,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768846,
       'hash': 'a452abd3d2c20b342c60371a363f75b9d26a5b36',
       'filename': 'Wednesday.S02E07.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a452abd3d2c20b342c60371a363f75b9d26a5b36&dn=Wednesday.S02E07.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a452abd3d2c20b342c60371a363f75b9d26a5b36&dn=Wednesday.S02E07.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -489,8 +462,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768845,
       'hash': 'd07f3ba0ce675de7ecedcdc5a32b47c9979df2a4',
       'filename': 'Wednesday.S02E05.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:d07f3ba0ce675de7ecedcdc5a32b47c9979df2a4&dn=Wednesday.S02E05.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:d07f3ba0ce675de7ecedcdc5a32b47c9979df2a4&dn=Wednesday.S02E05.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -506,8 +478,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768844,
       'hash': '71c73c1a3cae29373219c5422ceca2bf2a8c9033',
       'filename': 'Wednesday.S02E05.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:71c73c1a3cae29373219c5422ceca2bf2a8c9033&dn=Wednesday.S02E05.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:71c73c1a3cae29373219c5422ceca2bf2a8c9033&dn=Wednesday.S02E05.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -524,8 +495,7 @@ const Map<String, Object> largeMapList = {
       'hash': '904ca014dd169261b992fa5af3d3299e81148e71',
       'filename':
           'wednesday.s02e06.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:904ca014dd169261b992fa5af3d3299e81148e71&dn=wednesday.s02e06.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:904ca014dd169261b992fa5af3d3299e81148e71&dn=wednesday.s02e06.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E06 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -542,8 +512,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'c4a2475655d13d8269ec26625a730736a831d49a',
       'filename':
           'wednesday.s02e08.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:c4a2475655d13d8269ec26625a730736a831d49a&dn=wednesday.s02e08.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:c4a2475655d13d8269ec26625a730736a831d49a&dn=wednesday.s02e08.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E08 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -559,8 +528,7 @@ const Map<String, Object> largeMapList = {
       'id': 2768839,
       'hash': 'aa20281f6e4c75beb703a4c1fde801b0e0c6ab46',
       'filename': 'Wednesday.S02E05.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:aa20281f6e4c75beb703a4c1fde801b0e0c6ab46&dn=Wednesday.S02E05.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:aa20281f6e4c75beb703a4c1fde801b0e0c6ab46&dn=Wednesday.S02E05.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -577,8 +545,7 @@ const Map<String, Object> largeMapList = {
       'hash': '0d82d3291bcbc560e2889946e614a8646f50caec',
       'filename':
           'wednesday.s02e07.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:0d82d3291bcbc560e2889946e614a8646f50caec&dn=wednesday.s02e07.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:0d82d3291bcbc560e2889946e614a8646f50caec&dn=wednesday.s02e07.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E07 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -595,8 +562,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'a4a8c37ec1920981c3097e51f8c17f687af5ec03',
       'filename':
           'wednesday.s02e05.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:a4a8c37ec1920981c3097e51f8c17f687af5ec03&dn=wednesday.s02e05.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:a4a8c37ec1920981c3097e51f8c17f687af5ec03&dn=wednesday.s02e05.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E05 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -611,12 +577,9 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2745084,
       'hash': '1fcbe8fef901b7214c311967a1317470f338cfc2',
-      'filename':
-          'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:1fcbe8fef901b7214c311967a1317470f338cfc2&dn=Wednesday+S02E03+Call+of+the+Woe+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
+      'filename': 'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:1fcbe8fef901b7214c311967a1317470f338cfc2&dn=Wednesday+S02E03+Call+of+the+Woe+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S02E03 Call of the Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
       'imdb_id': '13443470',
       'season': '2',
       'episode': '3',
@@ -630,12 +593,9 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2745101,
       'hash': '42c55dfd10487f42e2bb1cfd2a9a112c4380e06b',
-      'filename':
-          'Wednesday S02E04 If These Woes Could Talk 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:42c55dfd10487f42e2bb1cfd2a9a112c4380e06b&dn=Wednesday+S02E04+If+These+Woes+Could+Talk+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S02E04 If These Woes Could Talk 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
+      'filename': 'Wednesday S02E04 If These Woes Could Talk 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:42c55dfd10487f42e2bb1cfd2a9a112c4380e06b&dn=Wednesday+S02E04+If+These+Woes+Could+Talk+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S02E04 If These Woes Could Talk 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
       'imdb_id': '13443470',
       'season': '2',
       'episode': '4',
@@ -649,12 +609,9 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2745106,
       'hash': 'e39dcc9a941c335567ababd12496dbe5a127b3eb',
-      'filename':
-          'Wednesday S02E02 The Devil You Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:e39dcc9a941c335567ababd12496dbe5a127b3eb&dn=Wednesday+S02E02+The+Devil+You+Woe+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S02E02 The Devil You Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
+      'filename': 'Wednesday S02E02 The Devil You Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:e39dcc9a941c335567ababd12496dbe5a127b3eb&dn=Wednesday+S02E02+The+Devil+You+Woe+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S02E02 The Devil You Woe 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
       'imdb_id': '13443470',
       'season': '2',
       'episode': '2',
@@ -668,12 +625,9 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2745098,
       'hash': '8f22c4ccc0ace72c5c103812d31f30620193d790',
-      'filename':
-          'Wednesday S02E01 Here We Woe Again 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8f22c4ccc0ace72c5c103812d31f30620193d790&dn=Wednesday+S02E01+Here+We+Woe+Again+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S02E01 Here We Woe Again 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
+      'filename': 'Wednesday S02E01 Here We Woe Again 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:8f22c4ccc0ace72c5c103812d31f30620193d790&dn=Wednesday+S02E01+Here+We+Woe+Again+720p+NF+WEB-DL+DDP5+1+Atmos+H+264-FLUX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S02E01 Here We Woe Again 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX EZTV',
       'imdb_id': '13443470',
       'season': '2',
       'episode': '1',
@@ -689,8 +643,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'aa6123af8d6a803eb1dfe5299de144ca91bf68ba',
       'filename':
           'Wednesday S02E02 MULTI 1080p WEB X264-HiggsBoson[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:aa6123af8d6a803eb1dfe5299de144ca91bf68ba&dn=Wednesday+S02E02+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:aa6123af8d6a803eb1dfe5299de144ca91bf68ba&dn=Wednesday+S02E02+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 MULTI 1080p WEB X264-HiggsBoson EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -707,8 +660,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'de3faf5c08e6394c5fd4bc96775a911e219157ba',
       'filename':
           'Wednesday S02E03 MULTI 1080p WEB X264-HiggsBoson[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:de3faf5c08e6394c5fd4bc96775a911e219157ba&dn=Wednesday+S02E03+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:de3faf5c08e6394c5fd4bc96775a911e219157ba&dn=Wednesday+S02E03+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 MULTI 1080p WEB X264-HiggsBoson EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -725,8 +677,7 @@ const Map<String, Object> largeMapList = {
       'hash': '56896848a1aca08e80c90c7747b143306cd00575',
       'filename':
           'Wednesday S02E04 MULTI 1080p WEB X264-HiggsBoson[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:56896848a1aca08e80c90c7747b143306cd00575&dn=Wednesday+S02E04+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:56896848a1aca08e80c90c7747b143306cd00575&dn=Wednesday+S02E04+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 MULTI 1080p WEB X264-HiggsBoson EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -743,8 +694,7 @@ const Map<String, Object> largeMapList = {
       'hash': '3caa4dc0d9ef4ddd2e4cf0da21013fae9431886a',
       'filename':
           'Wednesday S02E01 MULTI 1080p WEB X264-HiggsBoson[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:3caa4dc0d9ef4ddd2e4cf0da21013fae9431886a&dn=Wednesday+S02E01+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:3caa4dc0d9ef4ddd2e4cf0da21013fae9431886a&dn=Wednesday+S02E01+MULTI+1080p+WEB+X264-HiggsBoson%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 MULTI 1080p WEB X264-HiggsBoson EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -760,8 +710,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745099,
       'hash': '8fd8d197b5461f4c6a59c96823f0f71b6392a6d0',
       'filename': 'Wednesday S02E04 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8fd8d197b5461f4c6a59c96823f0f71b6392a6d0&dn=Wednesday+S02E04+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:8fd8d197b5461f4c6a59c96823f0f71b6392a6d0&dn=Wednesday+S02E04+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -777,8 +726,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745080,
       'hash': 'd90ac3b8981e3cb6c4160474695b841118b7352f',
       'filename': 'Wednesday S02E03 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:d90ac3b8981e3cb6c4160474695b841118b7352f&dn=Wednesday+S02E03+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:d90ac3b8981e3cb6c4160474695b841118b7352f&dn=Wednesday+S02E03+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -794,8 +742,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745075,
       'hash': '1a1a1dd76e86690c8e2a6ef5221444fad85635f0',
       'filename': 'Wednesday S02E02 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:1a1a1dd76e86690c8e2a6ef5221444fad85635f0&dn=Wednesday+S02E02+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:1a1a1dd76e86690c8e2a6ef5221444fad85635f0&dn=Wednesday+S02E02+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -811,8 +758,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745092,
       'hash': '447fe0e2dcc0a96f7174d0dfbfd8eb144be3ad22',
       'filename': 'Wednesday S02E01 720p x264-FENiX[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:447fe0e2dcc0a96f7174d0dfbfd8eb144be3ad22&dn=Wednesday+S02E01+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:447fe0e2dcc0a96f7174d0dfbfd8eb144be3ad22&dn=Wednesday+S02E01+720p+x264-FENiX%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 720p x264-FENiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -828,8 +774,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745077,
       'hash': '438554f7a1fbd6b1f1fccc1c4fabd2af0abb1020',
       'filename': 'Wednesday.S02E02.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:438554f7a1fbd6b1f1fccc1c4fabd2af0abb1020&dn=Wednesday.S02E02.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:438554f7a1fbd6b1f1fccc1c4fabd2af0abb1020&dn=Wednesday.S02E02.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -845,8 +790,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745094,
       'hash': 'b6a41e557f64f4c4a61852bfe537c723e8b218e8',
       'filename': 'Wednesday.S02E02.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:b6a41e557f64f4c4a61852bfe537c723e8b218e8&dn=Wednesday.S02E02.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:b6a41e557f64f4c4a61852bfe537c723e8b218e8&dn=Wednesday.S02E02.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -862,8 +806,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745087,
       'hash': '64d4139b8418dfe9e6552ff8216b07570396b063',
       'filename': 'wednesday.s02e03.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:64d4139b8418dfe9e6552ff8216b07570396b063&dn=wednesday.s02e03.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:64d4139b8418dfe9e6552ff8216b07570396b063&dn=wednesday.s02e03.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -879,8 +822,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745095,
       'hash': 'ff5c4c6e8b2ceb33c50ff554fbc57e00250dcfef',
       'filename': 'Wednesday.S02E01.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:ff5c4c6e8b2ceb33c50ff554fbc57e00250dcfef&dn=Wednesday.S02E01.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:ff5c4c6e8b2ceb33c50ff554fbc57e00250dcfef&dn=Wednesday.S02E01.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -896,8 +838,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745081,
       'hash': 'ebad6026763b3e7fe54b8964e0f0735703f38968',
       'filename': 'Wednesday.S02E01.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:ebad6026763b3e7fe54b8964e0f0735703f38968&dn=Wednesday.S02E01.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:ebad6026763b3e7fe54b8964e0f0735703f38968&dn=Wednesday.S02E01.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -913,8 +854,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745104,
       'hash': 'c13b83d8fd2e6333a08d2fb0813160ecd98493d7',
       'filename': 'wednesday.s02e04.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:c13b83d8fd2e6333a08d2fb0813160ecd98493d7&dn=wednesday.s02e04.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:c13b83d8fd2e6333a08d2fb0813160ecd98493d7&dn=wednesday.s02e04.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -930,8 +870,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745089,
       'hash': '8f8cac005e72c6eea06c744fdf3b39c028175479',
       'filename': 'Wednesday.S02E04.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8f8cac005e72c6eea06c744fdf3b39c028175479&dn=Wednesday.S02E04.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:8f8cac005e72c6eea06c744fdf3b39c028175479&dn=Wednesday.S02E04.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -947,8 +886,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745074,
       'hash': '63bae701ce6d4c03494d5a2b4a32bec6f1cc5a68',
       'filename': 'Wednesday.S02E02.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:63bae701ce6d4c03494d5a2b4a32bec6f1cc5a68&dn=Wednesday.S02E02.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:63bae701ce6d4c03494d5a2b4a32bec6f1cc5a68&dn=Wednesday.S02E02.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -964,8 +902,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745097,
       'hash': '4cba1657fe8fe5d283d3cb8ce445dba4b9c9e2c3',
       'filename': 'Wednesday.S02E04.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:4cba1657fe8fe5d283d3cb8ce445dba4b9c9e2c3&dn=Wednesday.S02E04.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:4cba1657fe8fe5d283d3cb8ce445dba4b9c9e2c3&dn=Wednesday.S02E04.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -981,8 +918,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745079,
       'hash': '1e9bf5d63970646c97611c7faa6520e99ef9510a',
       'filename': 'wednesday.s02e02.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:1e9bf5d63970646c97611c7faa6520e99ef9510a&dn=wednesday.s02e02.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:1e9bf5d63970646c97611c7faa6520e99ef9510a&dn=wednesday.s02e02.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -998,8 +934,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745102,
       'hash': 'cdb34363ad50f0652c62df5234ea5acd97c1e928',
       'filename': 'Wednesday.S02E03.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:cdb34363ad50f0652c62df5234ea5acd97c1e928&dn=Wednesday.S02E03.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:cdb34363ad50f0652c62df5234ea5acd97c1e928&dn=Wednesday.S02E03.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1015,8 +950,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745082,
       'hash': '734b53447429c62f0235458b857f7cee018c528e',
       'filename': 'Wednesday.S02E01.XviD-AFG[EZTVx.to].avi',
-      'magnet_url':
-          'magnet:?xt=urn:btih:734b53447429c62f0235458b857f7cee018c528e&dn=Wednesday.S02E01.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:734b53447429c62f0235458b857f7cee018c528e&dn=Wednesday.S02E01.XviD-AFG%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 XviD-AFG EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1032,8 +966,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745085,
       'hash': 'b49bfbd536503cbee6ed0cd77eac074cee076abe',
       'filename': 'Wednesday.S02E02.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:b49bfbd536503cbee6ed0cd77eac074cee076abe&dn=Wednesday.S02E02.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:b49bfbd536503cbee6ed0cd77eac074cee076abe&dn=Wednesday.S02E02.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1049,8 +982,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745091,
       'hash': 'aedf94102a5c6ef562d2e85653abd2be6a52519d',
       'filename': 'wednesday.s02e01.720p.web.h264-sylix[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:aedf94102a5c6ef562d2e85653abd2be6a52519d&dn=wednesday.s02e01.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:aedf94102a5c6ef562d2e85653abd2be6a52519d&dn=wednesday.s02e01.720p.web.h264-sylix%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 720p WEB H264-SYLiX EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1066,8 +998,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745083,
       'hash': '4b26e71b91e973470dc51cfdbcc37e81e24a3802',
       'filename': 'Wednesday.S02E04.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:4b26e71b91e973470dc51cfdbcc37e81e24a3802&dn=Wednesday.S02E04.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:4b26e71b91e973470dc51cfdbcc37e81e24a3802&dn=Wednesday.S02E04.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1083,8 +1014,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745093,
       'hash': 'f62b42c95a9240fd88210cb275c114c8e520ac40',
       'filename': 'Wednesday.S02E01.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:f62b42c95a9240fd88210cb275c114c8e520ac40&dn=Wednesday.S02E01.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:f62b42c95a9240fd88210cb275c114c8e520ac40&dn=Wednesday.S02E01.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1100,8 +1030,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745088,
       'hash': '3e5c95533816c16935a2344d7cb35b0acacd874f',
       'filename': 'Wednesday.S02E03.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:3e5c95533816c16935a2344d7cb35b0acacd874f&dn=Wednesday.S02E03.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:3e5c95533816c16935a2344d7cb35b0acacd874f&dn=Wednesday.S02E03.1080p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 1080p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1117,8 +1046,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745109,
       'hash': 'f678bbe6e85e5460b587f3a9289fe21dade0764e',
       'filename': 'Wednesday.S02E04.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:f678bbe6e85e5460b587f3a9289fe21dade0764e&dn=Wednesday.S02E04.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:f678bbe6e85e5460b587f3a9289fe21dade0764e&dn=Wednesday.S02E04.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1135,8 +1063,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'fcdd521edb45986026960e1260fdf806a28bd97d',
       'filename':
           'wednesday.s02e02.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:fcdd521edb45986026960e1260fdf806a28bd97d&dn=wednesday.s02e02.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:fcdd521edb45986026960e1260fdf806a28bd97d&dn=wednesday.s02e02.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E02 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1152,8 +1079,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745105,
       'hash': '9d10055983f587a4ab6e94e623b88cb409d8d3b5',
       'filename': 'Wednesday.S02E03.720p.HEVC.x265-MeGusta[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:9d10055983f587a4ab6e94e623b88cb409d8d3b5&dn=Wednesday.S02E03.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:9d10055983f587a4ab6e94e623b88cb409d8d3b5&dn=Wednesday.S02E03.720p.HEVC.x265-MeGusta%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 720p HEVC x265-MeGusta EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1170,8 +1096,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'fe746b0784007c8fedc6cfcd6a5146c37a6f00b2',
       'filename':
           'wednesday.s02e03.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:fe746b0784007c8fedc6cfcd6a5146c37a6f00b2&dn=wednesday.s02e03.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:fe746b0784007c8fedc6cfcd6a5146c37a6f00b2&dn=wednesday.s02e03.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1187,8 +1112,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745078,
       'hash': 'bd111e91477625960a58bc71811c75dc3aaef362',
       'filename': 'Wednesday.S02E03.480p.x264-mSD[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:bd111e91477625960a58bc71811c75dc3aaef362&dn=Wednesday.S02E03.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:bd111e91477625960a58bc71811c75dc3aaef362&dn=Wednesday.S02E03.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E03 480p x264-mSD EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1204,8 +1128,7 @@ const Map<String, Object> largeMapList = {
       'id': 2745090,
       'hash': '8ddcdd2a822485648928e96e677fe62bfbde80e4',
       'filename': 'Wednesday.S02E01.1080p.WEB.h264-ETHEL[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8ddcdd2a822485648928e96e677fe62bfbde80e4&dn=Wednesday.S02E01.1080p.WEB.h264-ETHEL%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:8ddcdd2a822485648928e96e677fe62bfbde80e4&dn=Wednesday.S02E01.1080p.WEB.h264-ETHEL%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E01 1080p WEB h264-ETHEL EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1222,8 +1145,7 @@ const Map<String, Object> largeMapList = {
       'hash': 'de5841b3575698dfbd9d0f2a868508ca8769d7e2',
       'filename':
           'wednesday.s02e04.1080p.web.h264-successfulcrab[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:de5841b3575698dfbd9d0f2a868508ca8769d7e2&dn=wednesday.s02e04.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:de5841b3575698dfbd9d0f2a868508ca8769d7e2&dn=wednesday.s02e04.1080p.web.h264-successfulcrab%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S02E04 1080p WEB H264-SuccessfulCrab EZTV',
       'imdb_id': '13443470',
       'season': '2',
@@ -1238,19 +1160,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2382550,
       'hash': '8963faf89008cb93181b70d6c2c5bacf863c8d3a',
-      'filename':
-          'Wednesday S01E03 Friend or Woe 1080p NF WEB-DL DDP5 1 H 264-NINJACENTRAL[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8963faf89008cb93181b70d6c2c5bacf863c8d3a&dn=Wednesday+S01E03+Friend+or+Woe+1080p+NF+WEB-DL+DDP5+1+H+264-NINJACENTRAL%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E03 Friend or Woe 1080p NF WEB-DL DDP5 1 H 264-NINJACENTRAL EZTV',
+      'filename': 'Wednesday S01E03 Friend or Woe 1080p NF WEB-DL DDP5 1 H 264-NINJACENTRAL[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:8963faf89008cb93181b70d6c2c5bacf863c8d3a&dn=Wednesday+S01E03+Friend+or+Woe+1080p+NF+WEB-DL+DDP5+1+H+264-NINJACENTRAL%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E03 Friend or Woe 1080p NF WEB-DL DDP5 1 H 264-NINJACENTRAL EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '3',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-nf-web-dl-ddp5-1-h-264-ninjacentral-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-nf-web-dl-ddp5-1-h-264-ninjacentral-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-nf-web-dl-ddp5-1-h-264-ninjacentral-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-nf-web-dl-ddp5-1-h-264-ninjacentral-large.jpg',
       'seeds': 4,
       'peers': 0,
       'date_released_unix': 1729708583,
@@ -1259,19 +1176,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287525,
       'hash': '8d8ec55ba4531e0af06280f7ca89f91e1595cbc4',
-      'filename':
-          'Wednesday S01E06 Quid Pro Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8d8ec55ba4531e0af06280f7ca89f91e1595cbc4&dn=Wednesday+S01E06+Quid+Pro+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E06 Quid Pro Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E06 Quid Pro Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:8d8ec55ba4531e0af06280f7ca89f91e1595cbc4&dn=Wednesday+S01E06+Quid+Pro+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E06 Quid Pro Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '6',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e06-quid-pro-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e06-quid-pro-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e06-quid-pro-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e06-quid-pro-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 15,
       'peers': 1,
       'date_released_unix': 1711158710,
@@ -1280,19 +1192,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287522,
       'hash': '89b6bbe1c92c9ac617082460e3f8563866a1a206',
-      'filename':
-          'Wednesday S01E01 Wednesdays Child is Full of Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:89b6bbe1c92c9ac617082460e3f8563866a1a206&dn=Wednesday+S01E01+Wednesdays+Child+is+Full+of+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E01 Wednesdays Child is Full of Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E01 Wednesdays Child is Full of Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:89b6bbe1c92c9ac617082460e3f8563866a1a206&dn=Wednesday+S01E01+Wednesdays+Child+is+Full+of+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E01 Wednesdays Child is Full of Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '1',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e01-wednesdays-child-is-full-of-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e01-wednesdays-child-is-full-of-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e01-wednesdays-child-is-full-of-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e01-wednesdays-child-is-full-of-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 18,
       'peers': 1,
       'date_released_unix': 1711158544,
@@ -1301,19 +1208,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287521,
       'hash': '5db163e85144b4ecae0ca6248f94d5c6914f455c',
-      'filename':
-          'Wednesday S01E02 Woe is the Loneliest Number 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:5db163e85144b4ecae0ca6248f94d5c6914f455c&dn=Wednesday+S01E02+Woe+is+the+Loneliest+Number+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E02 Woe is the Loneliest Number 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E02 Woe is the Loneliest Number 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:5db163e85144b4ecae0ca6248f94d5c6914f455c&dn=Wednesday+S01E02+Woe+is+the+Loneliest+Number+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E02 Woe is the Loneliest Number 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '2',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e02-woe-is-the-loneliest-number-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e02-woe-is-the-loneliest-number-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e02-woe-is-the-loneliest-number-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e02-woe-is-the-loneliest-number-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 14,
       'peers': 2,
       'date_released_unix': 1711158526,
@@ -1322,19 +1224,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287518,
       'hash': '5853ae59958137194f7a1a9f43360960997da133',
-      'filename':
-          'Wednesday S01E07 If You Dont Woe By Now 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:5853ae59958137194f7a1a9f43360960997da133&dn=Wednesday+S01E07+If+You+Dont+Woe+By+Now+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E07 If You Dont Woe By Now 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E07 If You Dont Woe By Now 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:5853ae59958137194f7a1a9f43360960997da133&dn=Wednesday+S01E07+If+You+Dont+Woe+By+Now+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E07 If You Dont Woe By Now 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '7',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e07-if-you-dont-woe-by-now-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e07-if-you-dont-woe-by-now-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e07-if-you-dont-woe-by-now-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e07-if-you-dont-woe-by-now-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 13,
       'peers': 1,
       'date_released_unix': 1711158204,
@@ -1343,19 +1240,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287517,
       'hash': 'e3cde6c3ddcf8c7537f073d362d7ac2857fe9b84',
-      'filename':
-          'Wednesday S01E05 You Reap What You Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:e3cde6c3ddcf8c7537f073d362d7ac2857fe9b84&dn=Wednesday+S01E05+You+Reap+What+You+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E05 You Reap What You Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E05 You Reap What You Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:e3cde6c3ddcf8c7537f073d362d7ac2857fe9b84&dn=Wednesday+S01E05+You+Reap+What+You+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E05 You Reap What You Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '5',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e05-you-reap-what-you-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e05-you-reap-what-you-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e05-you-reap-what-you-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e05-you-reap-what-you-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 12,
       'peers': 3,
       'date_released_unix': 1711158168,
@@ -1364,19 +1256,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287516,
       'hash': '70fff85607f0fd1a40042b05b58839afcccddabb',
-      'filename':
-          'Wednesday S01E08 A Murder of Woes 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:70fff85607f0fd1a40042b05b58839afcccddabb&dn=Wednesday+S01E08+A+Murder+of+Woes+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E08 A Murder of Woes 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E08 A Murder of Woes 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:70fff85607f0fd1a40042b05b58839afcccddabb&dn=Wednesday+S01E08+A+Murder+of+Woes+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E08 A Murder of Woes 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '8',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e08-a-murder-of-woes-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e08-a-murder-of-woes-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e08-a-murder-of-woes-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e08-a-murder-of-woes-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 13,
       'peers': 3,
       'date_released_unix': 1711158151,
@@ -1385,19 +1272,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287515,
       'hash': 'e3570c63893c56f34ff1d589b00a6c4af8241e9e',
-      'filename':
-          'Wednesday S01E03 Friend or Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:e3570c63893c56f34ff1d589b00a6c4af8241e9e&dn=Wednesday+S01E03+Friend+or+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E03 Friend or Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E03 Friend or Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:e3570c63893c56f34ff1d589b00a6c4af8241e9e&dn=Wednesday+S01E03+Friend+or+Woe+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E03 Friend or Woe 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '3',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e03-friend-or-woe-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 15,
       'peers': 3,
       'date_released_unix': 1711157814,
@@ -1406,19 +1288,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 2287514,
       'hash': '53168c0b25b8465144e4ee506e52608c78cedacb',
-      'filename':
-          'Wednesday S01E04 Woe What A Night 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
-      'magnet_url':
-          'magnet:?xt=urn:btih:53168c0b25b8465144e4ee506e52608c78cedacb&dn=Wednesday+S01E04+Woe+What+A+Night+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01E04 Woe What A Night 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
+      'filename': 'Wednesday S01E04 Woe What A Night 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g[EZTVx.to].mkv',
+      'magnet_url': 'magnet:?xt=urn:btih:53168c0b25b8465144e4ee506e52608c78cedacb&dn=Wednesday+S01E04+Woe+What+A+Night+1080p+Blu-ray+10Bit+DDP5+1+HEVC-d3g%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01E04 Woe What A Night 1080p Blu-ray 10Bit DDP5 1 HEVC-d3g EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '4',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e04-woe-what-a-night-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01e04-woe-what-a-night-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01e04-woe-what-a-night-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01e04-woe-what-a-night-1080p-blu-ray-10bit-ddp5-1-hevc-d3g-large.jpg',
       'seeds': 13,
       'peers': 1,
       'date_released_unix': 1711157789,
@@ -1428,8 +1305,7 @@ const Map<String, Object> largeMapList = {
       'id': 1891169,
       'hash': 'f2ec7e25dd712f079668f9b748ade71343efba0a',
       'filename': 'Wednesday.S01.WEBRip.x265-ION265[eztv.re]',
-      'magnet_url':
-          'magnet:?xt=urn:btih:f2ec7e25dd712f079668f9b748ade71343efba0a&dn=Wednesday.S01.WEBRip.x265-ION265%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:f2ec7e25dd712f079668f9b748ade71343efba0a&dn=Wednesday.S01.WEBRip.x265-ION265%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S01 WEBRip x265-ION265 EZTV',
       'imdb_id': '13443470',
       'season': '1',
@@ -1447,8 +1323,7 @@ const Map<String, Object> largeMapList = {
       'id': 1891168,
       'hash': '64841f0e670babe14747cdc792e54ae1b7ab1491',
       'filename': 'Wednesday.S01.1080p.WEBRip.x265[eztv.re]',
-      'magnet_url':
-          'magnet:?xt=urn:btih:64841f0e670babe14747cdc792e54ae1b7ab1491&dn=Wednesday.S01.1080p.WEBRip.x265%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:64841f0e670babe14747cdc792e54ae1b7ab1491&dn=Wednesday.S01.1080p.WEBRip.x265%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S01 1080p WEBRip x265 EZTV',
       'imdb_id': '13443470',
       'season': '1',
@@ -1466,8 +1341,7 @@ const Map<String, Object> largeMapList = {
       'id': 1891153,
       'hash': 'b2db79cfa02d1b5c30c8dd2540280ace1c77e8c8',
       'filename': 'Wednesday.S01.WEBRip.x264-ION10[eztv.re]',
-      'magnet_url':
-          'magnet:?xt=urn:btih:b2db79cfa02d1b5c30c8dd2540280ace1c77e8c8&dn=Wednesday.S01.WEBRip.x264-ION10%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:b2db79cfa02d1b5c30c8dd2540280ace1c77e8c8&dn=Wednesday.S01.WEBRip.x264-ION10%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S01 WEBRip x264-ION10 EZTV',
       'imdb_id': '13443470',
       'season': '1',
@@ -1486,16 +1360,13 @@ const Map<String, Object> largeMapList = {
       'hash': 'd19da5f589d4a4b25746c39f3b2277b7901fb3ce',
       'filename':
           'Wednesday.S01.1080p.NF.WEBRip.DDP5.1.Atmos.x264-SMURF[eztv.re]',
-      'magnet_url':
-          'magnet:?xt=urn:btih:d19da5f589d4a4b25746c39f3b2277b7901fb3ce&dn=Wednesday.S01.1080p.NF.WEBRip.DDP5.1.Atmos.x264-SMURF%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:d19da5f589d4a4b25746c39f3b2277b7901fb3ce&dn=Wednesday.S01.1080p.NF.WEBRip.DDP5.1.Atmos.x264-SMURF%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S01 1080p NF WEBRip DDP5 1 Atmos x264-SMURF EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '0',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-webrip-ddp5-1-atmos-x264-smurf-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-webrip-ddp5-1-atmos-x264-smurf-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-webrip-ddp5-1-atmos-x264-smurf-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-webrip-ddp5-1-atmos-x264-smurf-large.jpg',
       'seeds': 15,
       'peers': 1,
       'date_released_unix': 1669180741,
@@ -1506,16 +1377,13 @@ const Map<String, Object> largeMapList = {
       'hash': '54d794e04755734e544e25cf68bcaab5d2fb1903',
       'filename':
           'Wednesday.S01.720p.NF.WEBRip.DDP5.1.Atmos.x264-SMURF[eztv.re]',
-      'magnet_url':
-          'magnet:?xt=urn:btih:54d794e04755734e544e25cf68bcaab5d2fb1903&dn=Wednesday.S01.720p.NF.WEBRip.DDP5.1.Atmos.x264-SMURF%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'magnet_url': 'magnet:?xt=urn:btih:54d794e04755734e544e25cf68bcaab5d2fb1903&dn=Wednesday.S01.720p.NF.WEBRip.DDP5.1.Atmos.x264-SMURF%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
       'title': 'Wednesday S01 720p NF WEBRip DDP5 1 Atmos x264-SMURF EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '0',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01-720p-nf-webrip-ddp5-1-atmos-x264-smurf-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01-720p-nf-webrip-ddp5-1-atmos-x264-smurf-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01-720p-nf-webrip-ddp5-1-atmos-x264-smurf-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01-720p-nf-webrip-ddp5-1-atmos-x264-smurf-large.jpg',
       'seeds': 5,
       'peers': 0,
       'date_released_unix': 1669178403,
@@ -1524,19 +1392,14 @@ const Map<String, Object> largeMapList = {
     {
       'id': 1891144,
       'hash': '8b36eaa423cd0f923784335d4cda47eedb1fe7db',
-      'filename':
-          'Wednesday.S01.1080p.NF.WEB-DL.x265.10bit.HDR.DDP5.1.Atmos-SMURF[eztv.re]',
-      'magnet_url':
-          'magnet:?xt=urn:btih:8b36eaa423cd0f923784335d4cda47eedb1fe7db&dn=Wednesday.S01.1080p.NF.WEB-DL.x265.10bit.HDR.DDP5.1.Atmos-SMURF%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
-      'title':
-          'Wednesday S01 1080p NF WEB-DL x265 10bit HDR DDP5 1 Atmos-SMURF EZTV',
+      'filename': 'Wednesday.S01.1080p.NF.WEB-DL.x265.10bit.HDR.DDP5.1.Atmos-SMURF[eztv.re]',
+      'magnet_url': 'magnet:?xt=urn:btih:8b36eaa423cd0f923784335d4cda47eedb1fe7db&dn=Wednesday.S01.1080p.NF.WEB-DL.x265.10bit.HDR.DDP5.1.Atmos-SMURF%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce',
+      'title': 'Wednesday S01 1080p NF WEB-DL x265 10bit HDR DDP5 1 Atmos-SMURF EZTV',
       'imdb_id': '13443470',
       'season': '1',
       'episode': '0',
-      'small_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-web-dl-x265-10bit-hdr-ddp5-1-atmos-smurf-small.jpg',
-      'large_screenshot':
-          '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-web-dl-x265-10bit-hdr-ddp5-1-atmos-smurf-large.jpg',
+      'small_screenshot': '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-web-dl-x265-10bit-hdr-ddp5-1-atmos-smurf-small.jpg',
+      'large_screenshot': '//ezimg.ch/thumbs/wednesday-s01-1080p-nf-web-dl-x265-10bit-hdr-ddp5-1-atmos-smurf-large.jpg',
       'seeds': 15,
       'peers': 7,
       'date_released_unix': 1669176807,

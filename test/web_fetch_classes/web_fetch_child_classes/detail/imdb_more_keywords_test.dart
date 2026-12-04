@@ -9,6 +9,7 @@ import 'package:my_movie_search/movies/web_data_providers/detail/imdb_more_keywo
 import 'package:my_movie_search/movies/web_data_providers/detail/offline/imdb_more_keywords.dart';
 import 'package:my_movie_search/movies/web_data_providers/imdb_json/imdb_more_keywords.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedHtmlSample(_) =>
@@ -119,9 +120,9 @@ void main() {
       final criteria = SearchCriteriaDTO();
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBMoreKeywordsDetails(
-        criteria,
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryIMDBMoreKeywordsDetails(criteria)
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, expected);

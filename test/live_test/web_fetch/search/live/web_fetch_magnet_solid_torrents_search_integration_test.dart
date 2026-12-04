@@ -22,9 +22,8 @@ void main() {
       'Run a search on Solid Torrents that is likely to have static results',
       () async {
         final criteria = SearchCriteriaDTO().fromString('rize');
-        final actualOutput = await QuerySolidTorrentsSearch(
-          criteria,
-        ).readList(limit: 10);
+        final actualOutput = await QuerySolidTorrentsSearch(criteria)
+            .readList(limit: 10);
 
         // Uncomment this line to update expectedOutput if sample data changes
         // writeTestData(actualOutput);
@@ -43,9 +42,8 @@ void main() {
     );
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QuerySolidTorrentsSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QuerySolidTorrentsSearch(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

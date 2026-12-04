@@ -57,9 +57,9 @@ void main() {
       const expectedResult = 'https://tpb.party/search/new%20query/1/99/0';
 
       // Invoke the functionality.
-      final actualResult = QueryTpbSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryTpbSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -100,9 +100,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryTpbSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryTpbSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -116,9 +115,8 @@ void main() {
           ),
         ),
       );
-      final actualOutput = QueryTpbSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryTpbSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

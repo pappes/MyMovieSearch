@@ -10,6 +10,7 @@ import 'package:my_movie_search/movies/web_data_providers/detail/offline/tmdb_mo
 import 'package:my_movie_search/movies/web_data_providers/detail/tmdb_movie_detail.dart';
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedJsonSample(_) =>
@@ -72,9 +73,9 @@ void main() {
       MovieResultDTOHelpers.resetError();
 
       // Invoke the functionality.
-      final actualResult = QueryTMDBMovieDetails(
-        criteria,
-      ).myYieldError('new query').toMap();
+      final actualResult = QueryTMDBMovieDetails(criteria)
+          .myYieldError('new query')
+          .toMap();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -82,9 +83,8 @@ void main() {
     // Confirm web text is parsed  as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMapList;
-      final actualOutput = QueryTMDBMovieDetails(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryTMDBMovieDetails(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
@@ -96,9 +96,8 @@ void main() {
               'error:The resource you requested could not be found.',
         ),
       );
-      final actualOutput = QueryTMDBMovieDetails(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryTMDBMovieDetails(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, expectedOutput);
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -110,9 +109,8 @@ void main() {
               'error:Invalid API key: You must be granted a valid key.',
         ),
       );
-      final actualOutput = QueryTMDBMovieDetails(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleError);
+      final actualOutput = QueryTMDBMovieDetails(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleError);
       expect(actualOutput, expectedOutput);
     });
   });

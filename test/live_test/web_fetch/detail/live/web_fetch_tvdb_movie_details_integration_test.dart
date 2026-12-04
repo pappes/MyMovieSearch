@@ -103,9 +103,8 @@ void main() {
 
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('123123113123');
-      final actualOutput = await QueryTVDBMovieDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTVDBMovieDetails(criteria)
+          .readList(limit: 10);
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput, suffix: '_empty.json');

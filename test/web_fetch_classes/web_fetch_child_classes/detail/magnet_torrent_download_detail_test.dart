@@ -70,9 +70,9 @@ void main() {
       const expectedResult = 'https://www.torrentdownload.info/new%20query';
 
       // Invoke the functionality.
-      final actualResult = QueryTorrentDownloadDetail(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryTorrentDownloadDetail(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -106,9 +106,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryTorrentDownloadDetail(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryTorrentDownloadDetail(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -119,9 +118,8 @@ void main() {
           startsWith('TorrentDownload results data not detected for criteria'),
         ),
       );
-      final actualOutput = QueryTorrentDownloadDetail(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryTorrentDownloadDetail(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       expect(actualOutput, expectedOutput);
     });
   });

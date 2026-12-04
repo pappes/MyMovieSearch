@@ -15,25 +15,23 @@ import 'package:my_movie_search/utilities/web_data/headless_web_interceptor.dart
 typedef HttpClientFactory = HttpClient Function();
 
 /// This function type defines the interceptor for WebView resource requests.
-typedef Proxyselector =
-    Future<WebResourceResponse?> Function(
-      InAppWebViewController,
-      WebResourceRequest,
-    )?;
+typedef Proxyselector = Future<WebResourceResponse?> Function(
+  InAppWebViewController,
+  WebResourceRequest,
+)?;
 
 /// This function type abstracts the running of the WebView, making it mockable.
-typedef WebViewFactory =
-    HeadlessInAppWebView Function({
-      required String initialUrl,
-      required Proxyselector proxySelector,
-      required void Function(InAppWebViewController, WebUri?) onLoadStop,
-      required void Function(
-        InAppWebViewController,
-        WebResourceRequest,
-        WebResourceError,
-      )
-      onReceivedError,
-    });
+typedef WebViewFactory = HeadlessInAppWebView Function({
+  required String initialUrl,
+  required Proxyselector proxySelector,
+  required void Function(InAppWebViewController, WebUri?) onLoadStop,
+  required void Function(
+    InAppWebViewController,
+    WebResourceRequest,
+    WebResourceError,
+  )
+  onReceivedError,
+});
 
 /// Default implementation of the WebView using HeadlessInAppWebView.
 HeadlessInAppWebView defaultWebView({

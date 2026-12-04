@@ -69,9 +69,9 @@ void main() {
           'https://www.imdb.com/find?q=new%20query&ref_=fn_nv_srb_sm';
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryIMDBSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -95,16 +95,14 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree()', () {
       const expectedOutput = intermediateMapList;
-      final actualOutput = QueryIMDBSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleFull);
+      final actualOutput = QueryIMDBSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       const expectedOutput = <void>[];
-      final actualOutput = QueryIMDBSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryIMDBSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -115,9 +113,8 @@ void main() {
           contains('No search results found in html:'),
         ),
       );
-      final actualOutput = QueryIMDBSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryIMDBSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

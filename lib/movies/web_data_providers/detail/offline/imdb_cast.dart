@@ -49,8 +49,7 @@ const intermediateMapList = [
                             "id": "nm0001112",
                             "nameText": {"text": "Andrew Davis"},
                             "primaryImage": {
-                              "url":
-                                  "https://m.media-amazon.com/images/M/MV5BMjI3OGJmNGEtNzA1Yi00ZGQ1LWIzNDYtZGY3ZWUzY2VhMzA2XkEyXkFqcGc@._V1_.jpg",
+                              "url": "https://m.media-amazon.com/images/M/MV5BMjI3OGJmNGEtNzA1Yi00ZGQ1LWIzNDYtZGY3ZWUzY2VhMzA2XkEyXkFqcGc@._V1_.jpg",
                             },
                           },
                         },
@@ -75,8 +74,7 @@ const intermediateMapList = [
                             "id": "nm0835732",
                             "nameText": {"text": "Jeb Stuart"},
                             "primaryImage": {
-                              "url":
-                                  "https://m.media-amazon.com/images/M/MV5BNTE4MDEzMmItZTAxMi00ZmFlLTliZmYtZGY5ODFkODA0ZDg2XkEyXkFqcGc@._V1_.jpg",
+                              "url": "https://m.media-amazon.com/images/M/MV5BNTE4MDEzMmItZTAxMi00ZmFlLTliZmYtZGY5ODFkODA0ZDg2XkEyXkFqcGc@._V1_.jpg",
                             },
                           },
                         },
@@ -120,8 +118,7 @@ const intermediateMapList = [
                             "id": "nm0000148",
                             "nameText": {"text": "Harrison Ford"},
                             "primaryImage": {
-                              "url":
-                                  "https://m.media-amazon.com/images/M/MV5BMTY4Mjg0NjIxOV5BMl5BanBnXkFtZTcwMTM2NTI3MQ@@._V1_.jpg",
+                              "url": "https://m.media-amazon.com/images/M/MV5BMTY4Mjg0NjIxOV5BMl5BanBnXkFtZTcwMTM2NTI3MQ@@._V1_.jpg",
                             },
                           },
                           "characters": [
@@ -160,8 +157,7 @@ const intermediateMapList = [
                     "rowTitle": "Rudolf Hrusínský",
                     "imageProps": {
                       "imageModel": {
-                        "url":
-                            "https://m.media-amazon.com/images/M/MV5BMTY4Mjg0NjIxOV5BMl5BanBnXkFtZTcwMTM2NTI3MQ@@._V1_.jpg",
+                        "url": "https://m.media-amazon.com/images/M/MV5BMTY4Mjg0NjIxOV5BMl5BanBnXkFtZTcwMTM2NTI3MQ@@._V1_.jpg",
                       },
                     },
                   },

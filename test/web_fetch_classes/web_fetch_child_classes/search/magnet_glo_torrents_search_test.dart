@@ -67,9 +67,9 @@ void main() {
           'https://gtorrents.site/search_results.php?search=new%20query&sort=seeders&order=desc&page=0';
 
       // Invoke the functionality.
-      final actualResult = QueryGloTorrentsSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryGloTorrentsSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -102,9 +102,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryGloTorrentsSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryGloTorrentsSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -118,9 +117,8 @@ void main() {
           ),
         ),
       );
-      final actualOutput = QueryGloTorrentsSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryGloTorrentsSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

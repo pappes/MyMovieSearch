@@ -56,8 +56,7 @@ const List<Map<String, Object>> intermediateMapList = [
                 'originalTitleText': 'Pwin Tweakers',
                 'plot': 'A person does a thing.',
                 'primaryImage': {
-                  'url':
-                      'https://m.media-amazon.com/images/M/MV5BMTEx...TczOTIx._V1_.jpg',
+                  'url': 'https://m.media-amazon.com/images/M/MV5BMTEx...TczOTIx._V1_.jpg',
                 },
                 'ratingSummary': {'aggregateRating': 4.8, 'voteCount': 21186},
                 'releaseYear': 1990,
@@ -78,8 +77,7 @@ const List<Map<String, Object>> intermediateMapList = [
                 'originalTitleText': 'Darlingly',
                 'plot': 'While leaves in a question.',
                 'primaryImage': {
-                  'url':
-                      'https://m.media-amazon.com/images/M/MV5BMzFkMWUzM2ItZ...yNTAzNzgwNTg@._V1_.jpg',
+                  'url': 'https://m.media-amazon.com/images/M/MV5BMzFkMWUzM2ItZ...yNTAzNzgwNTg@._V1_.jpg',
                 },
                 'ratingSummary': {'aggregateRating': 5.3, 'voteCount': 15339},
                 'releaseYear': 2022,

@@ -107,9 +107,8 @@ void main() {
       expect(actualOutput, completion([expectedOutput]));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () async {
-      final actualOutput = QueryMagnetEztvApiSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryMagnetEztvApiSearch(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       // actualOutput should be a list with a single map
       // which contains 'torrents_count': 0
       final list = await actualOutput;
@@ -119,9 +118,8 @@ void main() {
     test(
       'Run myConvertWebTextToTraversableTree() for too many results',
       () async {
-        final actualOutput = QueryMagnetEztvApiSearch(
-          criteria,
-        ).myConvertWebTextToTraversableTree(jsonSampleTooMany);
+        final actualOutput = QueryMagnetEztvApiSearch(criteria)
+            .myConvertWebTextToTraversableTree(jsonSampleTooMany);
         // actualOutput should be a list with a single map
         // which contains 'torrents_count': 0
         final list = await actualOutput;
@@ -137,9 +135,8 @@ void main() {
           contains('Invalid json FormatException: '),
         ),
       );
-      final actualOutput = QueryMagnetEztvApiSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleInvalid);
+      final actualOutput = QueryMagnetEztvApiSearch(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleInvalid);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

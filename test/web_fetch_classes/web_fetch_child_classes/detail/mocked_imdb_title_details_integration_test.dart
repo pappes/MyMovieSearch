@@ -70,20 +70,15 @@ class QueryIMDBTitleDetailsMocked extends QueryIMDBTitleDetails {
     // provided HttpClient.
     when(clientResponse.statusCode).thenAnswer(getHttpStatus);
     //when(clientResponse.statusCode).thenAnswer((_) => httpStatus);
-    when(
-      clientResponse.transform(utf8.decoder),
-    ).thenAnswer((_) => _getOfflineHTML('$expectedCriteria'));
+    when(clientResponse.transform(utf8.decoder))
+        .thenAnswer((_) => _getOfflineHTML('$expectedCriteria'));
 
     //when(clientRequest.close()).thenAnswer((_) async => clientResponse);
     when(clientRequest.close()).thenAnswer(getClientResponse);
 
-    when(
-      client.openUrl('GET', expectedUri),
-    )
+    when(client.openUrl('GET', expectedUri))
         .thenAnswer((_) => Future.syncValue(clientRequest));
-    when(
-      client.getUrl(expectedUri),
-    )
+    when(client.getUrl(expectedUri))
         .thenAnswer((_) => Future.syncValue(clientRequest));
     when(clientRequest.headers).thenAnswer((_) => headers);
 

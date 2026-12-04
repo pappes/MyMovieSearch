@@ -66,52 +66,41 @@ class _FakeHttpClient_4 extends _i1.SmartFake implements _i5.HttpClient {
 /// See the documentation for Mockito's code generation for more information.
 class MockSearchCriteriaDTO extends _i1.Mock implements _i2.SearchCriteriaDTO {
   @override
-  String get searchId =>
-      (super.noSuchMethod(
-            Invocation.getter(#searchId),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.getter(#searchId),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.getter(#searchId),
-            ),
-          )
-          as String);
+  String get searchId => (super.noSuchMethod(
+    Invocation.getter(#searchId),
+    returnValue: _i6.dummyValue<String>(this, Invocation.getter(#searchId)),
+    returnValueForMissingStub: _i6.dummyValue<String>(
+      this,
+      Invocation.getter(#searchId),
+    ),
+  ) as String);
 
   @override
-  String get criteriaTitle =>
-      (super.noSuchMethod(
-            Invocation.getter(#criteriaTitle),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.getter(#criteriaTitle),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.getter(#criteriaTitle),
-            ),
-          )
-          as String);
+  String get criteriaTitle => (super.noSuchMethod(
+    Invocation.getter(#criteriaTitle),
+    returnValue: _i6.dummyValue<String>(
+      this,
+      Invocation.getter(#criteriaTitle),
+    ),
+    returnValueForMissingStub: _i6.dummyValue<String>(
+      this,
+      Invocation.getter(#criteriaTitle),
+    ),
+  ) as String);
 
   @override
-  _i7.SearchCriteriaType get criteriaType =>
-      (super.noSuchMethod(
-            Invocation.getter(#criteriaType),
-            returnValue: _i7.SearchCriteriaType.none,
-            returnValueForMissingStub: _i7.SearchCriteriaType.none,
-          )
-          as _i7.SearchCriteriaType);
+  _i7.SearchCriteriaType get criteriaType => (super.noSuchMethod(
+    Invocation.getter(#criteriaType),
+    returnValue: _i7.SearchCriteriaType.none,
+    returnValueForMissingStub: _i7.SearchCriteriaType.none,
+  ) as _i7.SearchCriteriaType);
 
   @override
-  List<_i4.MovieResultDTO> get criteriaList =>
-      (super.noSuchMethod(
-            Invocation.getter(#criteriaList),
-            returnValue: <_i4.MovieResultDTO>[],
-            returnValueForMissingStub: <_i4.MovieResultDTO>[],
-          )
-          as List<_i4.MovieResultDTO>);
+  List<_i4.MovieResultDTO> get criteriaList => (super.noSuchMethod(
+    Invocation.getter(#criteriaList),
+    returnValue: <_i4.MovieResultDTO>[],
+    returnValueForMissingStub: <_i4.MovieResultDTO>[],
+  ) as List<_i4.MovieResultDTO>);
 
   @override
   set searchId(String? value) => super.noSuchMethod(
@@ -144,19 +133,17 @@ class MockSearchCriteriaDTO extends _i1.Mock implements _i2.SearchCriteriaDTO {
   );
 
   @override
-  String toJson({bool? includeRelated = true}) =>
-      (super.noSuchMethod(
-            Invocation.method(#toJson, [], {#includeRelated: includeRelated}),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#toJson, [], {#includeRelated: includeRelated}),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#toJson, [], {#includeRelated: includeRelated}),
-            ),
-          )
-          as String);
+  String toJson({bool? includeRelated = true}) => (super.noSuchMethod(
+    Invocation.method(#toJson, [], {#includeRelated: includeRelated}),
+    returnValue: _i6.dummyValue<String>(
+      this,
+      Invocation.method(#toJson, [], {#includeRelated: includeRelated}),
+    ),
+    returnValueForMissingStub: _i6.dummyValue<String>(
+      this,
+      Invocation.method(#toJson, [], {#includeRelated: includeRelated}),
+    ),
+  ) as String);
 }
 
 /// A class which mocks [WebFetchBase].
@@ -165,90 +152,70 @@ class MockSearchCriteriaDTO extends _i1.Mock implements _i2.SearchCriteriaDTO {
 class MockWebFetchBase extends _i1.Mock
     implements _i8.WebFetchBase<_i4.MovieResultDTO, _i2.SearchCriteriaDTO> {
   @override
-  _i2.SearchCriteriaDTO get criteria =>
-      (super.noSuchMethod(
-            Invocation.getter(#criteria),
-            returnValue: _FakeSearchCriteriaDTO_0(
-              this,
-              Invocation.getter(#criteria),
-            ),
-            returnValueForMissingStub: _FakeSearchCriteriaDTO_0(
-              this,
-              Invocation.getter(#criteria),
-            ),
-          )
-          as _i2.SearchCriteriaDTO);
+  _i2.SearchCriteriaDTO get criteria => (super.noSuchMethod(
+    Invocation.getter(#criteria),
+    returnValue: _FakeSearchCriteriaDTO_0(this, Invocation.getter(#criteria)),
+    returnValueForMissingStub: _FakeSearchCriteriaDTO_0(
+      this,
+      Invocation.getter(#criteria),
+    ),
+  ) as _i2.SearchCriteriaDTO);
 
   @override
-  _i3.WebFetchLimiter get searchResultsLimit =>
-      (super.noSuchMethod(
-            Invocation.getter(#searchResultsLimit),
-            returnValue: _FakeWebFetchLimiter_1(
-              this,
-              Invocation.getter(#searchResultsLimit),
-            ),
-            returnValueForMissingStub: _FakeWebFetchLimiter_1(
-              this,
-              Invocation.getter(#searchResultsLimit),
-            ),
-          )
-          as _i3.WebFetchLimiter);
+  _i3.WebFetchLimiter get searchResultsLimit => (super.noSuchMethod(
+    Invocation.getter(#searchResultsLimit),
+    returnValue: _FakeWebFetchLimiter_1(
+      this,
+      Invocation.getter(#searchResultsLimit),
+    ),
+    returnValueForMissingStub: _FakeWebFetchLimiter_1(
+      this,
+      Invocation.getter(#searchResultsLimit),
+    ),
+  ) as _i3.WebFetchLimiter);
 
   @override
-  bool get transformJsonP =>
-      (super.noSuchMethod(
-            Invocation.getter(#transformJsonP),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get transformJsonP => (super.noSuchMethod(
+    Invocation.getter(#transformJsonP),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  int get retryDelay =>
-      (super.noSuchMethod(
-            Invocation.getter(#retryDelay),
-            returnValue: 0,
-            returnValueForMissingStub: 0,
-          )
-          as int);
+  int get retryDelay => (super.noSuchMethod(
+    Invocation.getter(#retryDelay),
+    returnValue: 0,
+    returnValueForMissingStub: 0,
+  ) as int);
 
   @override
-  int get maxDelay =>
-      (super.noSuchMethod(
-            Invocation.getter(#maxDelay),
-            returnValue: 0,
-            returnValueForMissingStub: 0,
-          )
-          as int);
+  int get maxDelay => (super.noSuchMethod(
+    Invocation.getter(#maxDelay),
+    returnValue: 0,
+    returnValueForMissingStub: 0,
+  ) as int);
 
   @override
-  _i8.DataSourceFn get selectedDataSource =>
-      (super.noSuchMethod(
-            Invocation.getter(#selectedDataSource),
-            returnValue: (Object? s) => _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-            returnValueForMissingStub: (Object? s) =>
-                _i9.Future<_i9.Stream<String>>.value(
-                  _i9.Stream<String>.empty(),
-                ),
-          )
-          as _i8.DataSourceFn);
+  _i8.DataSourceFn get selectedDataSource => (super.noSuchMethod(
+    Invocation.getter(#selectedDataSource),
+    returnValue: (Object? s) =>
+        _i9.Future<_i9.Stream<String>>.value(_i9.Stream<String>.empty()),
+    returnValueForMissingStub: (Object? s) =>
+        _i9.Future<_i9.Stream<String>>.value(_i9.Stream<String>.empty()),
+  ) as _i8.DataSourceFn);
 
   @override
-  String get getCriteriaText =>
-      (super.noSuchMethod(
-            Invocation.getter(#getCriteriaText),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.getter(#getCriteriaText),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.getter(#getCriteriaText),
-            ),
-          )
-          as String);
+  String get getCriteriaText => (super.noSuchMethod(
+    Invocation.getter(#getCriteriaText),
+    returnValue: _i6.dummyValue<String>(
+      this,
+      Invocation.getter(#getCriteriaText),
+    ),
+    returnValueForMissingStub: _i6.dummyValue<String>(
+      this,
+      Invocation.getter(#getCriteriaText),
+    ),
+  ) as String);
 
   @override
   set criteria(_i2.SearchCriteriaDTO? value) => super.noSuchMethod(
@@ -300,235 +267,196 @@ class MockWebFetchBase extends _i1.Mock
   _i9.Future<List<_i4.MovieResultDTO>> readList({
     _i8.DataSourceFn? source,
     int? limit,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#readList, [], {#source: source, #limit: limit}),
-            returnValue: _i9.Future<List<_i4.MovieResultDTO>>.value(
-              <_i4.MovieResultDTO>[],
-            ),
-            returnValueForMissingStub:
-                _i9.Future<List<_i4.MovieResultDTO>>.value(
-                  <_i4.MovieResultDTO>[],
-                ),
-          )
-          as _i9.Future<List<_i4.MovieResultDTO>>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#readList, [], {#source: source, #limit: limit}),
+    returnValue: _i9.Future<List<_i4.MovieResultDTO>>.value(
+      <_i4.MovieResultDTO>[],
+    ),
+    returnValueForMissingStub: _i9.Future<List<_i4.MovieResultDTO>>.value(
+      <_i4.MovieResultDTO>[],
+    ),
+  ) as _i9.Future<List<_i4.MovieResultDTO>>);
 
   @override
   _i9.Future<List<_i4.MovieResultDTO>> readCachedList({
     _i8.DataSourceFn? source,
     int? limit,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#readCachedList, [], {
-              #source: source,
-              #limit: limit,
-            }),
-            returnValue: _i9.Future<List<_i4.MovieResultDTO>>.value(
-              <_i4.MovieResultDTO>[],
-            ),
-            returnValueForMissingStub:
-                _i9.Future<List<_i4.MovieResultDTO>>.value(
-                  <_i4.MovieResultDTO>[],
-                ),
-          )
-          as _i9.Future<List<_i4.MovieResultDTO>>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#readCachedList, [], {#source: source, #limit: limit}),
+    returnValue: _i9.Future<List<_i4.MovieResultDTO>>.value(
+      <_i4.MovieResultDTO>[],
+    ),
+    returnValueForMissingStub: _i9.Future<List<_i4.MovieResultDTO>>.value(
+      <_i4.MovieResultDTO>[],
+    ),
+  ) as _i9.Future<List<_i4.MovieResultDTO>>);
 
   @override
   _i9.Future<Iterable<_i4.MovieResultDTO>> myConvertTreeToOutputType(
     Object? listOrMapOrDocument,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#myConvertTreeToOutputType, [
-              listOrMapOrDocument,
-            ]),
-            returnValue: _i9.Future<Iterable<_i4.MovieResultDTO>>.value(
-              <_i4.MovieResultDTO>[],
-            ),
-            returnValueForMissingStub:
-                _i9.Future<Iterable<_i4.MovieResultDTO>>.value(
-                  <_i4.MovieResultDTO>[],
-                ),
-          )
-          as _i9.Future<Iterable<_i4.MovieResultDTO>>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#myConvertTreeToOutputType, [listOrMapOrDocument]),
+    returnValue: _i9.Future<Iterable<_i4.MovieResultDTO>>.value(
+      <_i4.MovieResultDTO>[],
+    ),
+    returnValueForMissingStub: _i9.Future<Iterable<_i4.MovieResultDTO>>.value(
+      <_i4.MovieResultDTO>[],
+    ),
+  ) as _i9.Future<Iterable<_i4.MovieResultDTO>>);
 
   @override
   _i9.Future<List<Object?>> myConvertWebTextToTraversableTree(
     String? webText,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#myConvertWebTextToTraversableTree, [webText]),
-            returnValue: _i9.Future<List<Object?>>.value(<Object?>[]),
-            returnValueForMissingStub: _i9.Future<List<Object?>>.value(
-              <Object?>[],
-            ),
-          )
-          as _i9.Future<List<Object?>>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#myConvertWebTextToTraversableTree, [webText]),
+    returnValue: _i9.Future<List<Object?>>.value(<Object?>[]),
+    returnValueForMissingStub: _i9.Future<List<Object?>>.value(<Object?>[]),
+  ) as _i9.Future<List<Object?>>);
 
   @override
   _i9.Future<_i9.Stream<String>> myConvertCriteriaToWebText() =>
       (super.noSuchMethod(
-            Invocation.method(#myConvertCriteriaToWebText, []),
-            returnValue: _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-            returnValueForMissingStub: _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-          )
-          as _i9.Future<_i9.Stream<String>>);
+        Invocation.method(#myConvertCriteriaToWebText, []),
+        returnValue: _i9.Future<_i9.Stream<String>>.value(
+          _i9.Stream<String>.empty(),
+        ),
+        returnValueForMissingStub: _i9.Future<_i9.Stream<String>>.value(
+          _i9.Stream<String>.empty(),
+        ),
+      ) as _i9.Future<_i9.Stream<String>>);
 
   @override
   _i9.Future<_i9.Stream<String>> myFetchWebText(
     _i2.SearchCriteriaDTO? criteria,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#myFetchWebText, [criteria]),
-            returnValue: _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-            returnValueForMissingStub: _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-          )
-          as _i9.Future<_i9.Stream<String>>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#myFetchWebText, [criteria]),
+    returnValue: _i9.Future<_i9.Stream<String>>.value(
+      _i9.Stream<String>.empty(),
+    ),
+    returnValueForMissingStub: _i9.Future<_i9.Stream<String>>.value(
+      _i9.Stream<String>.empty(),
+    ),
+  ) as _i9.Future<_i9.Stream<String>>);
 
   @override
-  String myDataSourceName() =>
-      (super.noSuchMethod(
-            Invocation.method(#myDataSourceName, []),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#myDataSourceName, []),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#myDataSourceName, []),
-            ),
-          )
-          as String);
+  String myDataSourceName() => (super.noSuchMethod(
+    Invocation.method(#myDataSourceName, []),
+    returnValue: _i6.dummyValue<String>(
+      this,
+      Invocation.method(#myDataSourceName, []),
+    ),
+    returnValueForMissingStub: _i6.dummyValue<String>(
+      this,
+      Invocation.method(#myDataSourceName, []),
+    ),
+  ) as String);
 
   @override
-  _i8.DataSourceFn myOfflineData() =>
-      (super.noSuchMethod(
-            Invocation.method(#myOfflineData, []),
-            returnValue: (Object? s) => _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-            returnValueForMissingStub: (Object? s) =>
-                _i9.Future<_i9.Stream<String>>.value(
-                  _i9.Stream<String>.empty(),
-                ),
-          )
-          as _i8.DataSourceFn);
+  _i8.DataSourceFn myOfflineData() => (super.noSuchMethod(
+    Invocation.method(#myOfflineData, []),
+    returnValue: (Object? s) =>
+        _i9.Future<_i9.Stream<String>>.value(_i9.Stream<String>.empty()),
+    returnValueForMissingStub: (Object? s) =>
+        _i9.Future<_i9.Stream<String>>.value(_i9.Stream<String>.empty()),
+  ) as _i8.DataSourceFn);
 
   @override
-  _i4.MovieResultDTO myYieldError(String? contents) =>
-      (super.noSuchMethod(
-            Invocation.method(#myYieldError, [contents]),
-            returnValue: _FakeMovieResultDTO_2(
-              this,
-              Invocation.method(#myYieldError, [contents]),
-            ),
-            returnValueForMissingStub: _FakeMovieResultDTO_2(
-              this,
-              Invocation.method(#myYieldError, [contents]),
-            ),
-          )
-          as _i4.MovieResultDTO);
+  _i4.MovieResultDTO myYieldError(String? contents) => (super.noSuchMethod(
+    Invocation.method(#myYieldError, [contents]),
+    returnValue: _FakeMovieResultDTO_2(
+      this,
+      Invocation.method(#myYieldError, [contents]),
+    ),
+    returnValueForMissingStub: _FakeMovieResultDTO_2(
+      this,
+      Invocation.method(#myYieldError, [contents]),
+    ),
+  ) as _i4.MovieResultDTO);
 
   @override
   Uri myConstructURI(String? searchCriteria, {int? pageNumber = 1}) =>
       (super.noSuchMethod(
-            Invocation.method(
-              #myConstructURI,
-              [searchCriteria],
-              {#pageNumber: pageNumber},
-            ),
-            returnValue: _FakeUri_3(
-              this,
-              Invocation.method(
-                #myConstructURI,
-                [searchCriteria],
-                {#pageNumber: pageNumber},
-              ),
-            ),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.method(
-                #myConstructURI,
-                [searchCriteria],
-                {#pageNumber: pageNumber},
-              ),
-            ),
-          )
-          as Uri);
+        Invocation.method(
+          #myConstructURI,
+          [searchCriteria],
+          {#pageNumber: pageNumber},
+        ),
+        returnValue: _FakeUri_3(
+          this,
+          Invocation.method(
+            #myConstructURI,
+            [searchCriteria],
+            {#pageNumber: pageNumber},
+          ),
+        ),
+        returnValueForMissingStub: _FakeUri_3(
+          this,
+          Invocation.method(
+            #myConstructURI,
+            [searchCriteria],
+            {#pageNumber: pageNumber},
+          ),
+        ),
+      ) as Uri);
 
   @override
   _i9.FutureOr<Uri> myConstructURIAsync(
     String? searchCriteria, {
     int? pageNumber = 1,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(
-              #myConstructURIAsync,
-              [searchCriteria],
-              {#pageNumber: pageNumber},
-            ),
-            returnValue: _i9.Future<Uri>.value(
-              _FakeUri_3(
-                this,
-                Invocation.method(
-                  #myConstructURIAsync,
-                  [searchCriteria],
-                  {#pageNumber: pageNumber},
-                ),
-              ),
-            ),
-            returnValueForMissingStub: _i9.Future<Uri>.value(
-              _FakeUri_3(
-                this,
-                Invocation.method(
-                  #myConstructURIAsync,
-                  [searchCriteria],
-                  {#pageNumber: pageNumber},
-                ),
-              ),
-            ),
-          )
-          as _i9.FutureOr<Uri>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #myConstructURIAsync,
+      [searchCriteria],
+      {#pageNumber: pageNumber},
+    ),
+    returnValue: _i9.Future<Uri>.value(
+      _FakeUri_3(
+        this,
+        Invocation.method(
+          #myConstructURIAsync,
+          [searchCriteria],
+          {#pageNumber: pageNumber},
+        ),
+      ),
+    ),
+    returnValueForMissingStub: _i9.Future<Uri>.value(
+      _FakeUri_3(
+        this,
+        Invocation.method(
+          #myConstructURIAsync,
+          [searchCriteria],
+          {#pageNumber: pageNumber},
+        ),
+      ),
+    ),
+  ) as _i9.FutureOr<Uri>);
 
   @override
-  String myFormatInputAsText() =>
-      (super.noSuchMethod(
-            Invocation.method(#myFormatInputAsText, []),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#myFormatInputAsText, []),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#myFormatInputAsText, []),
-            ),
-          )
-          as String);
+  String myFormatInputAsText() => (super.noSuchMethod(
+    Invocation.method(#myFormatInputAsText, []),
+    returnValue: _i6.dummyValue<String>(
+      this,
+      Invocation.method(#myFormatInputAsText, []),
+    ),
+    returnValueForMissingStub: _i6.dummyValue<String>(
+      this,
+      Invocation.method(#myFormatInputAsText, []),
+    ),
+  ) as String);
 
   @override
-  int myGetPageNumber() =>
-      (super.noSuchMethod(
-            Invocation.method(#myGetPageNumber, []),
-            returnValue: 0,
-            returnValueForMissingStub: 0,
-          )
-          as int);
+  int myGetPageNumber() => (super.noSuchMethod(
+    Invocation.method(#myGetPageNumber, []),
+    returnValue: 0,
+    returnValueForMissingStub: 0,
+  ) as int);
 
   @override
-  _i9.Future<void> myDelayRequest() =>
-      (super.noSuchMethod(
-            Invocation.method(#myDelayRequest, []),
-            returnValue: _i9.Future<void>.value(),
-            returnValueForMissingStub: _i9.Future<void>.value(),
-          )
-          as _i9.Future<void>);
+  _i9.Future<void> myDelayRequest() => (super.noSuchMethod(
+    Invocation.method(#myDelayRequest, []),
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   void myConstructHeaders(_i5.HttpHeaders? headers) => super.noSuchMethod(
@@ -537,171 +465,141 @@ class MockWebFetchBase extends _i1.Mock
   );
 
   @override
-  _i9.Future<bool> myIsResultCached() =>
-      (super.noSuchMethod(
-            Invocation.method(#myIsResultCached, []),
-            returnValue: _i9.Future<bool>.value(false),
-            returnValueForMissingStub: _i9.Future<bool>.value(false),
-          )
-          as _i9.Future<bool>);
+  _i9.Future<bool> myIsResultCached() => (super.noSuchMethod(
+    Invocation.method(#myIsResultCached, []),
+    returnValue: _i9.Future<bool>.value(false),
+    returnValueForMissingStub: _i9.Future<bool>.value(false),
+  ) as _i9.Future<bool>);
 
   @override
-  bool myIsCacheStale() =>
-      (super.noSuchMethod(
-            Invocation.method(#myIsCacheStale, []),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool myIsCacheStale() => (super.noSuchMethod(
+    Invocation.method(#myIsCacheStale, []),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   _i9.Future<void> myAddResultToCache(_i4.MovieResultDTO? fetchedResult) =>
       (super.noSuchMethod(
-            Invocation.method(#myAddResultToCache, [fetchedResult]),
-            returnValue: _i9.Future<void>.value(),
-            returnValueForMissingStub: _i9.Future<void>.value(),
-          )
-          as _i9.Future<void>);
+        Invocation.method(#myAddResultToCache, [fetchedResult]),
+        returnValue: _i9.Future<void>.value(),
+        returnValueForMissingStub: _i9.Future<void>.value(),
+      ) as _i9.Future<void>);
 
   @override
-  _i9.Future<void> myClearCache() =>
-      (super.noSuchMethod(
-            Invocation.method(#myClearCache, []),
-            returnValue: _i9.Future<void>.value(),
-            returnValueForMissingStub: _i9.Future<void>.value(),
-          )
-          as _i9.Future<void>);
+  _i9.Future<void> myClearCache() => (super.noSuchMethod(
+    Invocation.method(#myClearCache, []),
+    returnValue: _i9.Future<void>.value(),
+    returnValueForMissingStub: _i9.Future<void>.value(),
+  ) as _i9.Future<void>);
 
   @override
   _i9.Stream<String>? myHttpError(
     Uri? address,
     int? statusCode,
     _i5.HttpClientResponse? response,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#myHttpError, [address, statusCode, response]),
-            returnValueForMissingStub: null,
-          )
-          as _i9.Stream<String>?);
+  ) => (super.noSuchMethod(
+    Invocation.method(#myHttpError, [address, statusCode, response]),
+    returnValueForMissingStub: null,
+  ) as _i9.Stream<String>?);
 
   @override
-  List<_i4.MovieResultDTO> myFetchResultFromCache() =>
-      (super.noSuchMethod(
-            Invocation.method(#myFetchResultFromCache, []),
-            returnValue: <_i4.MovieResultDTO>[],
-            returnValueForMissingStub: <_i4.MovieResultDTO>[],
-          )
-          as List<_i4.MovieResultDTO>);
+  List<_i4.MovieResultDTO> myFetchResultFromCache() => (super.noSuchMethod(
+    Invocation.method(#myFetchResultFromCache, []),
+    returnValue: <_i4.MovieResultDTO>[],
+    returnValueForMissingStub: <_i4.MovieResultDTO>[],
+  ) as List<_i4.MovieResultDTO>);
 
   @override
-  _i9.Stream<_i4.MovieResultDTO> baseTransform() =>
-      (super.noSuchMethod(
-            Invocation.method(#baseTransform, []),
-            returnValue: _i9.Stream<_i4.MovieResultDTO>.empty(),
-            returnValueForMissingStub: _i9.Stream<_i4.MovieResultDTO>.empty(),
-          )
-          as _i9.Stream<_i4.MovieResultDTO>);
+  _i9.Stream<_i4.MovieResultDTO> baseTransform() => (super.noSuchMethod(
+    Invocation.method(#baseTransform, []),
+    returnValue: _i9.Stream<_i4.MovieResultDTO>.empty(),
+    returnValueForMissingStub: _i9.Stream<_i4.MovieResultDTO>.empty(),
+  ) as _i9.Stream<_i4.MovieResultDTO>);
 
   @override
-  _i9.Stream<String> baseConvertCriteriaToWebText() =>
-      (super.noSuchMethod(
-            Invocation.method(#baseConvertCriteriaToWebText, []),
-            returnValue: _i9.Stream<String>.empty(),
-            returnValueForMissingStub: _i9.Stream<String>.empty(),
-          )
-          as _i9.Stream<String>);
+  _i9.Stream<String> baseConvertCriteriaToWebText() => (super.noSuchMethod(
+    Invocation.method(#baseConvertCriteriaToWebText, []),
+    returnValue: _i9.Stream<String>.empty(),
+    returnValueForMissingStub: _i9.Stream<String>.empty(),
+  ) as _i9.Stream<String>);
 
   @override
   _i9.Stream<Object?> baseConvertWebTextToTraversableTree(
     _i9.Stream<String>? webStream,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#baseConvertWebTextToTraversableTree, [
-              webStream,
-            ]),
-            returnValue: _i9.Stream<Object?>.empty(),
-            returnValueForMissingStub: _i9.Stream<Object?>.empty(),
-          )
-          as _i9.Stream<Object?>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#baseConvertWebTextToTraversableTree, [webStream]),
+    returnValue: _i9.Stream<Object?>.empty(),
+    returnValueForMissingStub: _i9.Stream<Object?>.empty(),
+  ) as _i9.Stream<Object?>);
 
   @override
   _i9.Stream<_i4.MovieResultDTO> baseConvertTreeToOutputType(
     _i9.Stream<Object?>? pageMap,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#baseConvertTreeToOutputType, [pageMap]),
-            returnValue: _i9.Stream<_i4.MovieResultDTO>.empty(),
-            returnValueForMissingStub: _i9.Stream<_i4.MovieResultDTO>.empty(),
-          )
-          as _i9.Stream<_i4.MovieResultDTO>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#baseConvertTreeToOutputType, [pageMap]),
+    returnValue: _i9.Stream<_i4.MovieResultDTO>.empty(),
+    returnValueForMissingStub: _i9.Stream<_i4.MovieResultDTO>.empty(),
+  ) as _i9.Stream<_i4.MovieResultDTO>);
 
   @override
   Iterable<_i4.MovieResultDTO> myMergeOutputType(
     Iterable<_i4.MovieResultDTO>? output,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#myMergeOutputType, [output]),
-            returnValue: <_i4.MovieResultDTO>[],
-            returnValueForMissingStub: <_i4.MovieResultDTO>[],
-          )
-          as Iterable<_i4.MovieResultDTO>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#myMergeOutputType, [output]),
+    returnValue: <_i4.MovieResultDTO>[],
+    returnValueForMissingStub: <_i4.MovieResultDTO>[],
+  ) as Iterable<_i4.MovieResultDTO>);
 
   @override
   _i9.Future<_i9.Stream<_i4.MovieResultDTO>> baseYieldFetchedObjects({
     _i8.DataSourceFn? source,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#baseYieldFetchedObjects, [], {#source: source}),
-            returnValue: _i9.Future<_i9.Stream<_i4.MovieResultDTO>>.value(
-              _i9.Stream<_i4.MovieResultDTO>.empty(),
-            ),
-            returnValueForMissingStub:
-                _i9.Future<_i9.Stream<_i4.MovieResultDTO>>.value(
-                  _i9.Stream<_i4.MovieResultDTO>.empty(),
-                ),
-          )
-          as _i9.Future<_i9.Stream<_i4.MovieResultDTO>>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#baseYieldFetchedObjects, [], {#source: source}),
+    returnValue: _i9.Future<_i9.Stream<_i4.MovieResultDTO>>.value(
+      _i9.Stream<_i4.MovieResultDTO>.empty(),
+    ),
+    returnValueForMissingStub: _i9.Future<_i9.Stream<_i4.MovieResultDTO>>.value(
+      _i9.Stream<_i4.MovieResultDTO>.empty(),
+    ),
+  ) as _i9.Future<_i9.Stream<_i4.MovieResultDTO>>);
 
   @override
   _i9.Future<_i9.Stream<String>> baseFetchWebText(Object? criteria) =>
       (super.noSuchMethod(
-            Invocation.method(#baseFetchWebText, [criteria]),
-            returnValue: _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-            returnValueForMissingStub: _i9.Future<_i9.Stream<String>>.value(
-              _i9.Stream<String>.empty(),
-            ),
-          )
-          as _i9.Future<_i9.Stream<String>>);
+        Invocation.method(#baseFetchWebText, [criteria]),
+        returnValue: _i9.Future<_i9.Stream<String>>.value(
+          _i9.Stream<String>.empty(),
+        ),
+        returnValueForMissingStub: _i9.Future<_i9.Stream<String>>.value(
+          _i9.Stream<String>.empty(),
+        ),
+      ) as _i9.Future<_i9.Stream<String>>);
 
   @override
   String baseConstructErrorMessage(String? context, Object? error) =>
       (super.noSuchMethod(
-            Invocation.method(#baseConstructErrorMessage, [context, error]),
-            returnValue: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#baseConstructErrorMessage, [context, error]),
-            ),
-            returnValueForMissingStub: _i6.dummyValue<String>(
-              this,
-              Invocation.method(#baseConstructErrorMessage, [context, error]),
-            ),
-          )
-          as String);
+        Invocation.method(#baseConstructErrorMessage, [context, error]),
+        returnValue: _i6.dummyValue<String>(
+          this,
+          Invocation.method(#baseConstructErrorMessage, [context, error]),
+        ),
+        returnValueForMissingStub: _i6.dummyValue<String>(
+          this,
+          Invocation.method(#baseConstructErrorMessage, [context, error]),
+        ),
+      ) as String);
 
   @override
-  _i5.HttpClient myGetHttpClient() =>
-      (super.noSuchMethod(
-            Invocation.method(#myGetHttpClient, []),
-            returnValue: _FakeHttpClient_4(
-              this,
-              Invocation.method(#myGetHttpClient, []),
-            ),
-            returnValueForMissingStub: _FakeHttpClient_4(
-              this,
-              Invocation.method(#myGetHttpClient, []),
-            ),
-          )
-          as _i5.HttpClient);
+  _i5.HttpClient myGetHttpClient() => (super.noSuchMethod(
+    Invocation.method(#myGetHttpClient, []),
+    returnValue: _FakeHttpClient_4(
+      this,
+      Invocation.method(#myGetHttpClient, []),
+    ),
+    returnValueForMissingStub: _FakeHttpClient_4(
+      this,
+      Invocation.method(#myGetHttpClient, []),
+    ),
+  ) as _i5.HttpClient);
 }

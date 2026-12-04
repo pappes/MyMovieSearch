@@ -58,9 +58,9 @@ void main() {
           'https://magnetdl.co/data.php?q=new%20query&page=1';
 
       // Invoke the functionality.
-      final actualResult = QueryMagnetDlSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryMagnetDlSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -93,9 +93,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryMagnetDlSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryMagnetDlSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -109,9 +108,8 @@ void main() {
           ),
         ),
       );
-      final actualOutput = QueryMagnetDlSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryMagnetDlSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

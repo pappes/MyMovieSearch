@@ -93,9 +93,8 @@ void main() {
       repository = TestMovieRepository(providers: {mockProvider: 10});
 
       // Setup mock provider to return a future.
-      when(
-        mockProvider.readList(limit: anyNamed('limit')),
-      ).thenAnswer((_) async => <MovieResultDTO>[]);
+      when(mockProvider.readList(limit: anyNamed('limit')))
+          .thenAnswer((_) async => <MovieResultDTO>[]);
 
       // Trigger search.
       repository.search(mockCriteria).listen((_) {});

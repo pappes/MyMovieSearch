@@ -190,9 +190,8 @@ class _SettingsPageState extends State<SettingsPage> {
     padding: const EdgeInsets.only(bottom: 16),
     child: Text(
       title,
-      style: Theme.of(
-        context,
-      ).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold),
+      style: Theme.of(context).textTheme.titleLarge
+          ?.copyWith(fontWeight: FontWeight.bold),
     ),
   );
 

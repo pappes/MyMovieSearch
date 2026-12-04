@@ -39,8 +39,9 @@ import 'web_fetch_unit_test.mocks.dart';
 // dart run build_runner build
 @GenerateMocks([HttpClient, HttpClientRequest, HttpClientResponse, HttpHeaders])
 typedef ConvertWebTextToTreeFn = Future<List<Object?>> Function(String t);
-typedef ConvertTreeToOutputType =
-    Future<List<MovieResultDTO>> Function(Object? m);
+typedef ConvertTreeToOutputType = Future<List<MovieResultDTO>> Function(
+  Object? m,
+);
 
 //HttpClient.getUrl(Uri) = Future<HttpClientRequest>
 //HttpClientRequest.close() = HttpClientResponse
@@ -82,9 +83,7 @@ class QueryUnknownSourceMocked
       return clientResponse;
     });
 
-    when(
-      client.openUrl(any, any),
-    )
+    when(client.openUrl(any, any))
         .thenAnswer((_) => Future.syncValue(clientRequest));
     when(client.getUrl(any)).thenAnswer((_) => Future.syncValue(clientRequest));
     when(clientRequest.headers).thenAnswer((_) => headers);
@@ -113,8 +112,7 @@ class QueryUnknownSourceMocked
 
   // Default myConvertWebTextToTraversableTree
   // to jsonDecode but allow tests to alter it
-  ConvertWebTextToTreeFn overriddenConvertWebTextToTraversableTree =
-      (
+  ConvertWebTextToTreeFn overriddenConvertWebTextToTraversableTree = (
     webText,
   ) => Future.syncValue([jsonDecode(webText)]);
   @override
@@ -542,9 +540,8 @@ void main() {
       String? expectedError,
     ]) {
       final pageMap = Stream.fromIterable(input);
-      final actualOutput = QueryUnknownSourceMocked(
-        criteriaDto,
-      ).baseConvertTreeToOutputType(pageMap);
+      final actualOutput = QueryUnknownSourceMocked(criteriaDto)
+          .baseConvertTreeToOutputType(pageMap);
       if (null != expectedValue) {
         final expectedMatchers = expectedValue.map(MovieResultDTOMatcher.new);
         expect(actualOutput, emitsInOrder(expectedMatchers));
@@ -747,9 +744,8 @@ void main() {
       String? expectedError,
     ]) {
       final jsonStream = Stream.value(input);
-      final actualOutput = QueryUnknownSourceMocked(
-        criteriaDto,
-      ).baseConvertWebTextToTraversableTree(jsonStream);
+      final actualOutput = QueryUnknownSourceMocked(criteriaDto)
+          .baseConvertWebTextToTraversableTree(jsonStream);
       if (null != expectedValue) {
         expect(actualOutput, emitsInOrder(expectedValue));
       }

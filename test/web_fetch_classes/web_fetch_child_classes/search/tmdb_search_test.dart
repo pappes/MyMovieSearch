@@ -10,6 +10,7 @@ import 'package:my_movie_search/movies/web_data_providers/search/offline/tmdb.da
 import 'package:my_movie_search/movies/web_data_providers/search/tmdb.dart';
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedJsonSample(_) =>
@@ -71,23 +72,20 @@ void main() {
     // Confirm web text is parsed  as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMapList;
-      final actualOutput = QueryTMDBMovies(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryTMDBMovies(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = intermediateEmptyMapList;
-      final actualOutput = QueryTMDBMovies(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryTMDBMovies(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
       final expectedOutput = intermediateErrorMapList;
-      final actualOutput = QueryTMDBMovies(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleError);
+      final actualOutput = QueryTMDBMovies(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleError);
       expect(actualOutput, completion(expectedOutput));
     });
   });
@@ -131,9 +129,9 @@ void main() {
       const expectedResult2 = '&query=new%20query&page=1';
 
       // Invoke the functionality.
-      final actualResult = QueryTMDBMovies(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryTMDBMovies(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, startsWith(expectedResult1));

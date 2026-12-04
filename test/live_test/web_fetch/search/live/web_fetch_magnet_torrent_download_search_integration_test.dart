@@ -19,9 +19,8 @@ void main() {
     // Search for a rare movie.
     test('Run a search on Tds that is likely to have static results', () async {
       final criteria = SearchCriteriaDTO().fromString('rize');
-      final actualOutput = await QueryTorrentDownloadSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTorrentDownloadSearch(criteria)
+          .readList(limit: 10);
       actualOutput.clearCopyrightedData();
 
       // Uncomment this line to update expectedOutput if sample data changes
@@ -40,9 +39,8 @@ void main() {
     });
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryTorrentDownloadSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTorrentDownloadSearch(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

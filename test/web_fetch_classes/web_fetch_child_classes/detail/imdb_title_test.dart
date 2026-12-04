@@ -242,9 +242,9 @@ void main() {
       const expected = 'https://www.imdb.com/title/1234';
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBTitleDetails(
-        criteria,
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryIMDBTitleDetails(criteria)
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, expected);

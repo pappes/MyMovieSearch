@@ -91,9 +91,9 @@ testing and punctuation
           'https://www.imdb.com/search/title/?keywords=new%20query&explore=keywords';
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBMoviesForKeyword(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryIMDBMoviesForKeyword(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -128,9 +128,8 @@ testing and punctuation
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       const expectedOutput = intermediateEmptyMapList;
-      final actualOutput = QueryIMDBMoviesForKeyword(
-        criteria,
-      ).myConvertWebTextToTraversableTree(imdbHtmlSampleEmpty);
+      final actualOutput = QueryIMDBMoviesForKeyword(criteria)
+          .myConvertWebTextToTraversableTree(imdbHtmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -144,9 +143,8 @@ testing and punctuation
           ),
         ),
       );
-      final actualOutput = QueryIMDBMoviesForKeyword(
-        criteria,
-      ).myConvertWebTextToTraversableTree('htmlSampleError');
+      final actualOutput = QueryIMDBMoviesForKeyword(criteria)
+          .myConvertWebTextToTraversableTree('htmlSampleError');
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

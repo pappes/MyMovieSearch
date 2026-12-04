@@ -7,6 +7,7 @@ import 'package:my_movie_search/movies/models/movie_result_dto.dart';
 import 'package:my_movie_search/movies/models/search_criteria_dto.dart';
 import 'package:my_movie_search/movies/web_data_providers/search/imdb_suggestions.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_data/imdb_suggestion_converter_data.dart';
 import '../../../test_helper.dart';
 
@@ -120,9 +121,9 @@ void main() {
           'https://sg.media-imdb.com/suggestion/x/new%20query.json';
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBSuggestions(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryIMDBSuggestions(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -138,9 +139,9 @@ void main() {
       };
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBSuggestions(
-        criteria,
-      ).myYieldError('new query').toMap();
+      final actualResult = QueryIMDBSuggestions(criteria)
+          .myYieldError('new query')
+          .toMap();
       // Exact id does not need to match as long as it is negative number
       actualResult['uniqueId'] = actualResult['uniqueId'].toString().substring(
         0,
@@ -153,16 +154,14 @@ void main() {
     // Confirm web text is parsed as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMapList;
-      final actualOutput = QueryIMDBSuggestions(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryIMDBSuggestions(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = intermediateEmptyMapList;
-      final actualOutput = QueryIMDBSuggestions(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryIMDBSuggestions(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -174,9 +173,8 @@ void main() {
         ),
       );
 
-      final actualOutput = QueryIMDBSuggestions(
-        criteria,
-      ).myConvertWebTextToTraversableTree(imdbErrorSample);
+      final actualOutput = QueryIMDBSuggestions(criteria)
+          .myConvertWebTextToTraversableTree(imdbErrorSample);
       expect(actualOutput, expectedOutput);
     });
   });

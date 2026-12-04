@@ -13,6 +13,7 @@ import 'package:my_movie_search/movies/web_data_providers/detail/offline/tvdb_mo
 import 'package:my_movie_search/movies/web_data_providers/detail/tvdb_movie_details.dart';
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedJsonSample(_) =>
@@ -78,9 +79,9 @@ void main() {
       MovieResultDTOHelpers.resetError();
 
       // Invoke the functionality.
-      final actualResult = QueryTVDBMovieDetails(
-        imdbCriteria,
-      ).myYieldError('new query').toMap();
+      final actualResult = QueryTVDBMovieDetails(imdbCriteria)
+          .myYieldError('new query')
+          .toMap();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -88,16 +89,14 @@ void main() {
     // Confirm web text is parsed  as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMovieList;
-      final actualOutput = QueryTVDBMovieDetails(
-        imdbCriteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryTVDBMovieDetails(imdbCriteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = intermediateErrorList;
-      final actualOutput = QueryTVDBMovieDetails(
-        imdbCriteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryTVDBMovieDetails(imdbCriteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -110,9 +109,8 @@ void main() {
               'You must be granted a valid key.","success":false}',
         ),
       );
-      final actualOutput = QueryTVDBMovieDetails(
-        imdbCriteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleError);
+      final actualOutput = QueryTVDBMovieDetails(imdbCriteria)
+          .myConvertWebTextToTraversableTree(jsonSampleError);
       expect(actualOutput, expectedOutput);
     });
   });

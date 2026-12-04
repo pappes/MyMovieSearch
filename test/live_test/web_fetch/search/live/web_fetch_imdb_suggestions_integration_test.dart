@@ -59,9 +59,8 @@ void main() {
           MovieResultDTO().init(uniqueId: 'tt1997772'),
         ],
       );
-      final actualOutput = await QueryIMDBSuggestions(
-        criteria,
-      ).readMultipleList();
+      final actualOutput = await QueryIMDBSuggestions(criteria)
+          .readMultipleList();
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput, testName: 'multiple_id');
@@ -79,9 +78,8 @@ void main() {
     });
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryIMDBSuggestions(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryIMDBSuggestions(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

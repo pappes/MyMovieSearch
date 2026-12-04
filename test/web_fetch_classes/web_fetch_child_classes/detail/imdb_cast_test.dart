@@ -114,9 +114,9 @@ void main() {
       const expected = 'https://www.imdb.com/title/1234/fullcredits/';
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBCastDetails(
-        criteria,
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryIMDBCastDetails(criteria)
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, expected);

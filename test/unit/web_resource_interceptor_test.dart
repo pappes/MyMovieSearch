@@ -30,20 +30,16 @@ class ConfigurableMockHttpClientResponse extends mockito.Mock
   final Uint8List bodyBytes;
 
   @override
-  int get statusCode =>
-      super.noSuchMethod(
-            Invocation.getter(#statusCode),
-            returnValue: HttpStatus.ok,
-          )
-          as int;
+  int get statusCode => super.noSuchMethod(
+    Invocation.getter(#statusCode),
+    returnValue: HttpStatus.ok,
+  ) as int;
 
   @override
-  HttpHeaders get headers =>
-      super.noSuchMethod(
-            Invocation.getter(#headers),
-            returnValue: MockHttpHeaders(),
-          )
-          as HttpHeaders;
+  HttpHeaders get headers => super.noSuchMethod(
+    Invocation.getter(#headers),
+    returnValue: MockHttpHeaders(),
+  ) as HttpHeaders;
 
   // This override allows the mock to return the configured bodyBytes
   // when the `fold` method is called to read the response stream.

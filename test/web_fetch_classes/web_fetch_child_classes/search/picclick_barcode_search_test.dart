@@ -66,9 +66,9 @@ void main() {
       const expectedResult = 'https://picclick.com.au/?q=new%20query+';
 
       // Invoke the functionality.
-      final actualResult = QueryPicclickBarcodeSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryPicclickBarcodeSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -102,9 +102,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryPicclickBarcodeSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryPicclickBarcodeSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -115,9 +114,8 @@ void main() {
           startsWith('PicclickBarcode results data not detected log'),
         ),
       );
-      final actualOutput = QueryPicclickBarcodeSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryPicclickBarcodeSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

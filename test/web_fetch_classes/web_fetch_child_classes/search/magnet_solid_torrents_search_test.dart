@@ -67,9 +67,9 @@ void main() {
           'https://solidtorrents.to/search?q=new%20query&sort=seeders&page=1';
 
       // Invoke the functionality.
-      final actualResult = QuerySolidTorrentsSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QuerySolidTorrentsSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -102,9 +102,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QuerySolidTorrentsSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QuerySolidTorrentsSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -118,9 +117,8 @@ void main() {
           ),
         ),
       );
-      final actualOutput = QuerySolidTorrentsSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QuerySolidTorrentsSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

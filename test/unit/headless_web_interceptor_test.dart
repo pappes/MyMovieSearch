@@ -74,8 +74,7 @@ void main() {
           HttpMethod.get.value,
           (_, _) => throw UnimplementedError(),
           {
-            'accept':
-                'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
+            'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
           },
           null,
         );

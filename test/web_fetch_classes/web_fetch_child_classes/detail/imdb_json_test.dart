@@ -184,9 +184,9 @@ void main() {
       final criteria = SearchCriteriaDTO();
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBJsonPaginatedFilmographyDetails(
-        criteria,
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryIMDBJsonPaginatedFilmographyDetails(criteria)
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, startsWith(expected));

@@ -20,9 +20,8 @@ void main() {
     // Search for a known movie.
     test('Run a search on Tpb that is likely to have static results', () async {
       final criteria = SearchCriteriaDTO().fromString('9324915073425');
-      final actualOutput = await QueryUhttBarcodeSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryUhttBarcodeSearch(criteria)
+          .readList(limit: 10);
       actualOutput.clearCopyrightedData();
 
       // Uncomment this line to update expectedOutput if sample data changes
@@ -41,9 +40,8 @@ void main() {
     });
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryUhttBarcodeSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryUhttBarcodeSearch(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

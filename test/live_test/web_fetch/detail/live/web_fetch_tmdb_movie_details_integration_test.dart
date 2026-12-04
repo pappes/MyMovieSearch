@@ -62,9 +62,8 @@ void main() {
     }, skip: skipLiveTest());
     test('Run an IMDBid search', () async {
       final criteria = SearchCriteriaDTO().fromString('tt2724064');
-      final actualOutput = await QueryTMDBMovieDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTMDBMovieDetails(criteria)
+          .readList(limit: 10);
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput, testName: 'imdb');
@@ -82,9 +81,8 @@ void main() {
     }, skip: skipLiveTest());
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('0');
-      final actualOutput = await QueryTMDBMovieDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTMDBMovieDetails(criteria)
+          .readList(limit: 10);
       actualOutput.first.uniqueId = '-1';
 
       // To update expected data, uncomment the following line

@@ -64,25 +64,21 @@ class _FakePlatformHeadlessInAppWebView_4 extends _i1.SmartFake
 /// See the documentation for Mockito's code generation for more information.
 class MockHttpClient extends _i1.Mock implements _i2.HttpClient {
   @override
-  Duration get idleTimeout =>
-      (super.noSuchMethod(
-            Invocation.getter(#idleTimeout),
-            returnValue: _FakeDuration_0(this, Invocation.getter(#idleTimeout)),
-            returnValueForMissingStub: _FakeDuration_0(
-              this,
-              Invocation.getter(#idleTimeout),
-            ),
-          )
-          as Duration);
+  Duration get idleTimeout => (super.noSuchMethod(
+    Invocation.getter(#idleTimeout),
+    returnValue: _FakeDuration_0(this, Invocation.getter(#idleTimeout)),
+    returnValueForMissingStub: _FakeDuration_0(
+      this,
+      Invocation.getter(#idleTimeout),
+    ),
+  ) as Duration);
 
   @override
-  bool get autoUncompress =>
-      (super.noSuchMethod(
-            Invocation.getter(#autoUncompress),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get autoUncompress => (super.noSuchMethod(
+    Invocation.getter(#autoUncompress),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   set idleTimeout(Duration? value) => super.noSuchMethod(
@@ -163,282 +159,231 @@ class MockHttpClient extends _i1.Mock implements _i2.HttpClient {
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#open, [method, host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#open, [method, host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#open, [method, host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#open, [method, host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#open, [method, host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#open, [method, host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> openUrl(String? method, Uri? url) =>
       (super.noSuchMethod(
+        Invocation.method(#openUrl, [method, url]),
+        returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+          _FakeHttpClientRequest_1(
+            this,
             Invocation.method(#openUrl, [method, url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#openUrl, [method, url]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#openUrl, [method, url]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+          ),
+        ),
+        returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+          _FakeHttpClientRequest_1(
+            this,
+            Invocation.method(#openUrl, [method, url]),
+          ),
+        ),
+      ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> get(
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#get, [host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#get, [host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#get, [host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#get, [host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#get, [host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#get, [host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
-  _i4.Future<_i2.HttpClientRequest> getUrl(Uri? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#getUrl, [url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(this, Invocation.method(#getUrl, [url])),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(this, Invocation.method(#getUrl, [url])),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  _i4.Future<_i2.HttpClientRequest> getUrl(Uri? url) => (super.noSuchMethod(
+    Invocation.method(#getUrl, [url]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#getUrl, [url])),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#getUrl, [url])),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> post(
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#post, [host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#post, [host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#post, [host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#post, [host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#post, [host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#post, [host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
-  _i4.Future<_i2.HttpClientRequest> postUrl(Uri? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#postUrl, [url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#postUrl, [url]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#postUrl, [url]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  _i4.Future<_i2.HttpClientRequest> postUrl(Uri? url) => (super.noSuchMethod(
+    Invocation.method(#postUrl, [url]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#postUrl, [url])),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#postUrl, [url])),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> put(
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#put, [host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#put, [host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#put, [host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#put, [host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#put, [host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#put, [host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
-  _i4.Future<_i2.HttpClientRequest> putUrl(Uri? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#putUrl, [url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(this, Invocation.method(#putUrl, [url])),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(this, Invocation.method(#putUrl, [url])),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  _i4.Future<_i2.HttpClientRequest> putUrl(Uri? url) => (super.noSuchMethod(
+    Invocation.method(#putUrl, [url]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#putUrl, [url])),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#putUrl, [url])),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> delete(
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#delete, [host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#delete, [host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#delete, [host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#delete, [host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#delete, [host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#delete, [host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
-  _i4.Future<_i2.HttpClientRequest> deleteUrl(Uri? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#deleteUrl, [url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#deleteUrl, [url]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#deleteUrl, [url]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  _i4.Future<_i2.HttpClientRequest> deleteUrl(Uri? url) => (super.noSuchMethod(
+    Invocation.method(#deleteUrl, [url]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#deleteUrl, [url])),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#deleteUrl, [url])),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> patch(
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#patch, [host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#patch, [host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#patch, [host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#patch, [host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#patch, [host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#patch, [host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
-  _i4.Future<_i2.HttpClientRequest> patchUrl(Uri? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#patchUrl, [url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#patchUrl, [url]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#patchUrl, [url]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  _i4.Future<_i2.HttpClientRequest> patchUrl(Uri? url) => (super.noSuchMethod(
+    Invocation.method(#patchUrl, [url]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#patchUrl, [url])),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#patchUrl, [url])),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   _i4.Future<_i2.HttpClientRequest> head(
     String? host,
     int? port,
     String? path,
-  ) =>
-      (super.noSuchMethod(
-            Invocation.method(#head, [host, port, path]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#head, [host, port, path]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#head, [host, port, path]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  ) => (super.noSuchMethod(
+    Invocation.method(#head, [host, port, path]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#head, [host, port, path]),
+      ),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(
+        this,
+        Invocation.method(#head, [host, port, path]),
+      ),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
-  _i4.Future<_i2.HttpClientRequest> headUrl(Uri? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#headUrl, [url]),
-            returnValue: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#headUrl, [url]),
-              ),
-            ),
-            returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
-              _FakeHttpClientRequest_1(
-                this,
-                Invocation.method(#headUrl, [url]),
-              ),
-            ),
-          )
-          as _i4.Future<_i2.HttpClientRequest>);
+  _i4.Future<_i2.HttpClientRequest> headUrl(Uri? url) => (super.noSuchMethod(
+    Invocation.method(#headUrl, [url]),
+    returnValue: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#headUrl, [url])),
+    ),
+    returnValueForMissingStub: _i4.Future<_i2.HttpClientRequest>.value(
+      _FakeHttpClientRequest_1(this, Invocation.method(#headUrl, [url])),
+    ),
+  ) as _i4.Future<_i2.HttpClientRequest>);
 
   @override
   void addCredentials(
@@ -473,31 +418,25 @@ class MockHttpClient extends _i1.Mock implements _i2.HttpClient {
 /// See the documentation for Mockito's code generation for more information.
 class MockHttpHeaders extends _i1.Mock implements _i2.HttpHeaders {
   @override
-  int get contentLength =>
-      (super.noSuchMethod(
-            Invocation.getter(#contentLength),
-            returnValue: 0,
-            returnValueForMissingStub: 0,
-          )
-          as int);
+  int get contentLength => (super.noSuchMethod(
+    Invocation.getter(#contentLength),
+    returnValue: 0,
+    returnValueForMissingStub: 0,
+  ) as int);
 
   @override
-  bool get persistentConnection =>
-      (super.noSuchMethod(
-            Invocation.getter(#persistentConnection),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get persistentConnection => (super.noSuchMethod(
+    Invocation.getter(#persistentConnection),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get chunkedTransferEncoding =>
-      (super.noSuchMethod(
-            Invocation.getter(#chunkedTransferEncoding),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get chunkedTransferEncoding => (super.noSuchMethod(
+    Invocation.getter(#chunkedTransferEncoding),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   set date(DateTime? value) => super.noSuchMethod(
@@ -554,20 +493,16 @@ class MockHttpHeaders extends _i1.Mock implements _i2.HttpHeaders {
   );
 
   @override
-  List<String>? operator [](String? name) =>
-      (super.noSuchMethod(
-            Invocation.method(#[], [name]),
-            returnValueForMissingStub: null,
-          )
-          as List<String>?);
+  List<String>? operator [](String? name) => (super.noSuchMethod(
+    Invocation.method(#[], [name]),
+    returnValueForMissingStub: null,
+  ) as List<String>?);
 
   @override
-  String? value(String? name) =>
-      (super.noSuchMethod(
-            Invocation.method(#value, [name]),
-            returnValueForMissingStub: null,
-          )
-          as String?);
+  String? value(String? name) => (super.noSuchMethod(
+    Invocation.method(#value, [name]),
+    returnValueForMissingStub: null,
+  ) as String?);
 
   @override
   void add(String? name, Object? value, {bool? preserveHeaderCase = false}) =>
@@ -629,16 +564,11 @@ class MockHttpHeaders extends _i1.Mock implements _i2.HttpHeaders {
 class MockWebResourceRequest extends _i1.Mock
     implements _i3.WebResourceRequest {
   @override
-  _i3.WebUri get url =>
-      (super.noSuchMethod(
-            Invocation.getter(#url),
-            returnValue: _FakeWebUri_2(this, Invocation.getter(#url)),
-            returnValueForMissingStub: _FakeWebUri_2(
-              this,
-              Invocation.getter(#url),
-            ),
-          )
-          as _i3.WebUri);
+  _i3.WebUri get url => (super.noSuchMethod(
+    Invocation.getter(#url),
+    returnValue: _FakeWebUri_2(this, Invocation.getter(#url)),
+    returnValueForMissingStub: _FakeWebUri_2(this, Invocation.getter(#url)),
+  ) as _i3.WebUri);
 
   @override
   set hasGesture(bool? value) => super.noSuchMethod(
@@ -677,22 +607,18 @@ class MockWebResourceRequest extends _i1.Mock
   );
 
   @override
-  Map<String, dynamic> toMap() =>
-      (super.noSuchMethod(
-            Invocation.method(#toMap, []),
-            returnValue: <String, dynamic>{},
-            returnValueForMissingStub: <String, dynamic>{},
-          )
-          as Map<String, dynamic>);
+  Map<String, dynamic> toMap() => (super.noSuchMethod(
+    Invocation.method(#toMap, []),
+    returnValue: <String, dynamic>{},
+    returnValueForMissingStub: <String, dynamic>{},
+  ) as Map<String, dynamic>);
 
   @override
-  Map<String, dynamic> toJson() =>
-      (super.noSuchMethod(
-            Invocation.method(#toJson, []),
-            returnValue: <String, dynamic>{},
-            returnValueForMissingStub: <String, dynamic>{},
-          )
-          as Map<String, dynamic>);
+  Map<String, dynamic> toJson() => (super.noSuchMethod(
+    Invocation.method(#toJson, []),
+    returnValue: <String, dynamic>{},
+    returnValueForMissingStub: <String, dynamic>{},
+  ) as Map<String, dynamic>);
 }
 
 /// A class which mocks [WebUri].
@@ -700,271 +626,199 @@ class MockWebResourceRequest extends _i1.Mock
 /// See the documentation for Mockito's code generation for more information.
 class MockWebUri extends _i1.Mock implements _i3.WebUri {
   @override
-  bool get forceToStringRawValue =>
-      (super.noSuchMethod(
-            Invocation.getter(#forceToStringRawValue),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get forceToStringRawValue => (super.noSuchMethod(
+    Invocation.getter(#forceToStringRawValue),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  String get rawValue =>
-      (super.noSuchMethod(
-            Invocation.getter(#rawValue),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#rawValue),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#rawValue),
-            ),
-          )
-          as String);
+  String get rawValue => (super.noSuchMethod(
+    Invocation.getter(#rawValue),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#rawValue)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#rawValue),
+    ),
+  ) as String);
 
   @override
-  Uri get uriValue =>
-      (super.noSuchMethod(
-            Invocation.getter(#uriValue),
-            returnValue: _FakeUri_3(this, Invocation.getter(#uriValue)),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.getter(#uriValue),
-            ),
-          )
-          as Uri);
+  Uri get uriValue => (super.noSuchMethod(
+    Invocation.getter(#uriValue),
+    returnValue: _FakeUri_3(this, Invocation.getter(#uriValue)),
+    returnValueForMissingStub: _FakeUri_3(this, Invocation.getter(#uriValue)),
+  ) as Uri);
 
   @override
-  bool get isValidUri =>
-      (super.noSuchMethod(
-            Invocation.getter(#isValidUri),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get isValidUri => (super.noSuchMethod(
+    Invocation.getter(#isValidUri),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  String get authority =>
-      (super.noSuchMethod(
-            Invocation.getter(#authority),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#authority),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#authority),
-            ),
-          )
-          as String);
+  String get authority => (super.noSuchMethod(
+    Invocation.getter(#authority),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#authority)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#authority),
+    ),
+  ) as String);
 
   @override
-  String get fragment =>
-      (super.noSuchMethod(
-            Invocation.getter(#fragment),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#fragment),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#fragment),
-            ),
-          )
-          as String);
+  String get fragment => (super.noSuchMethod(
+    Invocation.getter(#fragment),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#fragment)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#fragment),
+    ),
+  ) as String);
 
   @override
-  bool get hasAbsolutePath =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasAbsolutePath),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasAbsolutePath => (super.noSuchMethod(
+    Invocation.getter(#hasAbsolutePath),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get hasAuthority =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasAuthority),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasAuthority => (super.noSuchMethod(
+    Invocation.getter(#hasAuthority),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get hasEmptyPath =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasEmptyPath),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasEmptyPath => (super.noSuchMethod(
+    Invocation.getter(#hasEmptyPath),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get hasFragment =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasFragment),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasFragment => (super.noSuchMethod(
+    Invocation.getter(#hasFragment),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get hasPort =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasPort),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasPort => (super.noSuchMethod(
+    Invocation.getter(#hasPort),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get hasQuery =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasQuery),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasQuery => (super.noSuchMethod(
+    Invocation.getter(#hasQuery),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  bool get hasScheme =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasScheme),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasScheme => (super.noSuchMethod(
+    Invocation.getter(#hasScheme),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  String get host =>
-      (super.noSuchMethod(
-            Invocation.getter(#host),
-            returnValue: _i5.dummyValue<String>(this, Invocation.getter(#host)),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#host),
-            ),
-          )
-          as String);
+  String get host => (super.noSuchMethod(
+    Invocation.getter(#host),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#host)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#host),
+    ),
+  ) as String);
 
   @override
-  bool get isAbsolute =>
-      (super.noSuchMethod(
-            Invocation.getter(#isAbsolute),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get isAbsolute => (super.noSuchMethod(
+    Invocation.getter(#isAbsolute),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  String get origin =>
-      (super.noSuchMethod(
-            Invocation.getter(#origin),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#origin),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#origin),
-            ),
-          )
-          as String);
+  String get origin => (super.noSuchMethod(
+    Invocation.getter(#origin),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#origin)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#origin),
+    ),
+  ) as String);
 
   @override
-  String get path =>
-      (super.noSuchMethod(
-            Invocation.getter(#path),
-            returnValue: _i5.dummyValue<String>(this, Invocation.getter(#path)),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#path),
-            ),
-          )
-          as String);
+  String get path => (super.noSuchMethod(
+    Invocation.getter(#path),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#path)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#path),
+    ),
+  ) as String);
 
   @override
-  List<String> get pathSegments =>
-      (super.noSuchMethod(
-            Invocation.getter(#pathSegments),
-            returnValue: <String>[],
-            returnValueForMissingStub: <String>[],
-          )
-          as List<String>);
+  List<String> get pathSegments => (super.noSuchMethod(
+    Invocation.getter(#pathSegments),
+    returnValue: <String>[],
+    returnValueForMissingStub: <String>[],
+  ) as List<String>);
 
   @override
-  int get port =>
-      (super.noSuchMethod(
-            Invocation.getter(#port),
-            returnValue: 0,
-            returnValueForMissingStub: 0,
-          )
-          as int);
+  int get port => (super.noSuchMethod(
+    Invocation.getter(#port),
+    returnValue: 0,
+    returnValueForMissingStub: 0,
+  ) as int);
 
   @override
-  String get query =>
-      (super.noSuchMethod(
-            Invocation.getter(#query),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#query),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#query),
-            ),
-          )
-          as String);
+  String get query => (super.noSuchMethod(
+    Invocation.getter(#query),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#query)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#query),
+    ),
+  ) as String);
 
   @override
-  Map<String, String> get queryParameters =>
-      (super.noSuchMethod(
-            Invocation.getter(#queryParameters),
-            returnValue: <String, String>{},
-            returnValueForMissingStub: <String, String>{},
-          )
-          as Map<String, String>);
+  Map<String, String> get queryParameters => (super.noSuchMethod(
+    Invocation.getter(#queryParameters),
+    returnValue: <String, String>{},
+    returnValueForMissingStub: <String, String>{},
+  ) as Map<String, String>);
 
   @override
-  Map<String, List<String>> get queryParametersAll =>
-      (super.noSuchMethod(
-            Invocation.getter(#queryParametersAll),
-            returnValue: <String, List<String>>{},
-            returnValueForMissingStub: <String, List<String>>{},
-          )
-          as Map<String, List<String>>);
+  Map<String, List<String>> get queryParametersAll => (super.noSuchMethod(
+    Invocation.getter(#queryParametersAll),
+    returnValue: <String, List<String>>{},
+    returnValueForMissingStub: <String, List<String>>{},
+  ) as Map<String, List<String>>);
 
   @override
-  String get scheme =>
-      (super.noSuchMethod(
-            Invocation.getter(#scheme),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#scheme),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#scheme),
-            ),
-          )
-          as String);
+  String get scheme => (super.noSuchMethod(
+    Invocation.getter(#scheme),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#scheme)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#scheme),
+    ),
+  ) as String);
 
   @override
-  String get userInfo =>
-      (super.noSuchMethod(
-            Invocation.getter(#userInfo),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#userInfo),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#userInfo),
-            ),
-          )
-          as String);
+  String get userInfo => (super.noSuchMethod(
+    Invocation.getter(#userInfo),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#userInfo)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#userInfo),
+    ),
+  ) as String);
 
   @override
   set forceToStringRawValue(bool? value) => super.noSuchMethod(
@@ -973,43 +827,31 @@ class MockWebUri extends _i1.Mock implements _i3.WebUri {
   );
 
   @override
-  bool isScheme(String? scheme) =>
-      (super.noSuchMethod(
-            Invocation.method(#isScheme, [scheme]),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool isScheme(String? scheme) => (super.noSuchMethod(
+    Invocation.method(#isScheme, [scheme]),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  Uri normalizePath() =>
-      (super.noSuchMethod(
-            Invocation.method(#normalizePath, []),
-            returnValue: _FakeUri_3(
-              this,
-              Invocation.method(#normalizePath, []),
-            ),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.method(#normalizePath, []),
-            ),
-          )
-          as Uri);
+  Uri normalizePath() => (super.noSuchMethod(
+    Invocation.method(#normalizePath, []),
+    returnValue: _FakeUri_3(this, Invocation.method(#normalizePath, [])),
+    returnValueForMissingStub: _FakeUri_3(
+      this,
+      Invocation.method(#normalizePath, []),
+    ),
+  ) as Uri);
 
   @override
-  Uri removeFragment() =>
-      (super.noSuchMethod(
-            Invocation.method(#removeFragment, []),
-            returnValue: _FakeUri_3(
-              this,
-              Invocation.method(#removeFragment, []),
-            ),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.method(#removeFragment, []),
-            ),
-          )
-          as Uri);
+  Uri removeFragment() => (super.noSuchMethod(
+    Invocation.method(#removeFragment, []),
+    returnValue: _FakeUri_3(this, Invocation.method(#removeFragment, [])),
+    returnValueForMissingStub: _FakeUri_3(
+      this,
+      Invocation.method(#removeFragment, []),
+    ),
+  ) as Uri);
 
   @override
   Uri replace({
@@ -1022,94 +864,80 @@ class MockWebUri extends _i1.Mock implements _i3.WebUri {
     String? query,
     Map<String, dynamic>? queryParameters,
     String? fragment,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#replace, [], {
-              #scheme: scheme,
-              #userInfo: userInfo,
-              #host: host,
-              #port: port,
-              #path: path,
-              #pathSegments: pathSegments,
-              #query: query,
-              #queryParameters: queryParameters,
-              #fragment: fragment,
-            }),
-            returnValue: _FakeUri_3(
-              this,
-              Invocation.method(#replace, [], {
-                #scheme: scheme,
-                #userInfo: userInfo,
-                #host: host,
-                #port: port,
-                #path: path,
-                #pathSegments: pathSegments,
-                #query: query,
-                #queryParameters: queryParameters,
-                #fragment: fragment,
-              }),
-            ),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.method(#replace, [], {
-                #scheme: scheme,
-                #userInfo: userInfo,
-                #host: host,
-                #port: port,
-                #path: path,
-                #pathSegments: pathSegments,
-                #query: query,
-                #queryParameters: queryParameters,
-                #fragment: fragment,
-              }),
-            ),
-          )
-          as Uri);
+  }) => (super.noSuchMethod(
+    Invocation.method(#replace, [], {
+      #scheme: scheme,
+      #userInfo: userInfo,
+      #host: host,
+      #port: port,
+      #path: path,
+      #pathSegments: pathSegments,
+      #query: query,
+      #queryParameters: queryParameters,
+      #fragment: fragment,
+    }),
+    returnValue: _FakeUri_3(
+      this,
+      Invocation.method(#replace, [], {
+        #scheme: scheme,
+        #userInfo: userInfo,
+        #host: host,
+        #port: port,
+        #path: path,
+        #pathSegments: pathSegments,
+        #query: query,
+        #queryParameters: queryParameters,
+        #fragment: fragment,
+      }),
+    ),
+    returnValueForMissingStub: _FakeUri_3(
+      this,
+      Invocation.method(#replace, [], {
+        #scheme: scheme,
+        #userInfo: userInfo,
+        #host: host,
+        #port: port,
+        #path: path,
+        #pathSegments: pathSegments,
+        #query: query,
+        #queryParameters: queryParameters,
+        #fragment: fragment,
+      }),
+    ),
+  ) as Uri);
 
   @override
-  Uri resolve(String? reference) =>
-      (super.noSuchMethod(
-            Invocation.method(#resolve, [reference]),
-            returnValue: _FakeUri_3(
-              this,
-              Invocation.method(#resolve, [reference]),
-            ),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.method(#resolve, [reference]),
-            ),
-          )
-          as Uri);
+  Uri resolve(String? reference) => (super.noSuchMethod(
+    Invocation.method(#resolve, [reference]),
+    returnValue: _FakeUri_3(this, Invocation.method(#resolve, [reference])),
+    returnValueForMissingStub: _FakeUri_3(
+      this,
+      Invocation.method(#resolve, [reference]),
+    ),
+  ) as Uri);
 
   @override
-  Uri resolveUri(Uri? reference) =>
-      (super.noSuchMethod(
-            Invocation.method(#resolveUri, [reference]),
-            returnValue: _FakeUri_3(
-              this,
-              Invocation.method(#resolveUri, [reference]),
-            ),
-            returnValueForMissingStub: _FakeUri_3(
-              this,
-              Invocation.method(#resolveUri, [reference]),
-            ),
-          )
-          as Uri);
+  Uri resolveUri(Uri? reference) => (super.noSuchMethod(
+    Invocation.method(#resolveUri, [reference]),
+    returnValue: _FakeUri_3(this, Invocation.method(#resolveUri, [reference])),
+    returnValueForMissingStub: _FakeUri_3(
+      this,
+      Invocation.method(#resolveUri, [reference]),
+    ),
+  ) as Uri);
 
   @override
-  String toFilePath({bool? windows}) =>
-      (super.noSuchMethod(
-            Invocation.method(#toFilePath, [], {#windows: windows}),
-            returnValue: _i5.dummyValue<String>(
-              this,
-              Invocation.method(#toFilePath, [], {#windows: windows}),
-            ),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.method(#toFilePath, [], {#windows: windows}),
-            ),
-          )
-          as String);
+  String toFilePath({bool? windows}) => (super.noSuchMethod(
+    Invocation.method(#toFilePath, [], {#windows: windows}),
+    returnValue: _i5.dummyValue<String>(
+      this,
+      Invocation.method(#toFilePath, [], {#windows: windows}),
+    ),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.method(#toFilePath, [], {#windows: windows}),
+    ),
+  ) as String);
 }
 
 /// A class which mocks [HeadlessInAppWebView].
@@ -1118,74 +946,60 @@ class MockWebUri extends _i1.Mock implements _i3.WebUri {
 class MockHeadlessInAppWebView extends _i1.Mock
     implements _i6.HeadlessInAppWebView {
   @override
-  _i3.PlatformHeadlessInAppWebView get platform =>
-      (super.noSuchMethod(
-            Invocation.getter(#platform),
-            returnValue: _FakePlatformHeadlessInAppWebView_4(
-              this,
-              Invocation.getter(#platform),
-            ),
-            returnValueForMissingStub: _FakePlatformHeadlessInAppWebView_4(
-              this,
-              Invocation.getter(#platform),
-            ),
-          )
-          as _i3.PlatformHeadlessInAppWebView);
+  _i3.PlatformHeadlessInAppWebView get platform => (super.noSuchMethod(
+    Invocation.getter(#platform),
+    returnValue: _FakePlatformHeadlessInAppWebView_4(
+      this,
+      Invocation.getter(#platform),
+    ),
+    returnValueForMissingStub: _FakePlatformHeadlessInAppWebView_4(
+      this,
+      Invocation.getter(#platform),
+    ),
+  ) as _i3.PlatformHeadlessInAppWebView);
 
   @override
-  String get id =>
-      (super.noSuchMethod(
-            Invocation.getter(#id),
-            returnValue: _i5.dummyValue<String>(this, Invocation.getter(#id)),
-            returnValueForMissingStub: _i5.dummyValue<String>(
-              this,
-              Invocation.getter(#id),
-            ),
-          )
-          as String);
+  String get id => (super.noSuchMethod(
+    Invocation.getter(#id),
+    returnValue: _i5.dummyValue<String>(this, Invocation.getter(#id)),
+    returnValueForMissingStub: _i5.dummyValue<String>(
+      this,
+      Invocation.getter(#id),
+    ),
+  ) as String);
 
   @override
-  _i4.Future<void> run() =>
-      (super.noSuchMethod(
-            Invocation.method(#run, []),
-            returnValue: _i4.Future<void>.value(),
-            returnValueForMissingStub: _i4.Future<void>.value(),
-          )
-          as _i4.Future<void>);
+  _i4.Future<void> run() => (super.noSuchMethod(
+    Invocation.method(#run, []),
+    returnValue: _i4.Future<void>.value(),
+    returnValueForMissingStub: _i4.Future<void>.value(),
+  ) as _i4.Future<void>);
 
   @override
-  bool isRunning() =>
-      (super.noSuchMethod(
-            Invocation.method(#isRunning, []),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool isRunning() => (super.noSuchMethod(
+    Invocation.method(#isRunning, []),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  _i4.Future<void> setSize(_i7.Size? size) =>
-      (super.noSuchMethod(
-            Invocation.method(#setSize, [size]),
-            returnValue: _i4.Future<void>.value(),
-            returnValueForMissingStub: _i4.Future<void>.value(),
-          )
-          as _i4.Future<void>);
+  _i4.Future<void> setSize(_i7.Size? size) => (super.noSuchMethod(
+    Invocation.method(#setSize, [size]),
+    returnValue: _i4.Future<void>.value(),
+    returnValueForMissingStub: _i4.Future<void>.value(),
+  ) as _i4.Future<void>);
 
   @override
-  _i4.Future<_i7.Size?> getSize() =>
-      (super.noSuchMethod(
-            Invocation.method(#getSize, []),
-            returnValue: _i4.Future<_i7.Size?>.value(),
-            returnValueForMissingStub: _i4.Future<_i7.Size?>.value(),
-          )
-          as _i4.Future<_i7.Size?>);
+  _i4.Future<_i7.Size?> getSize() => (super.noSuchMethod(
+    Invocation.method(#getSize, []),
+    returnValue: _i4.Future<_i7.Size?>.value(),
+    returnValueForMissingStub: _i4.Future<_i7.Size?>.value(),
+  ) as _i4.Future<_i7.Size?>);
 
   @override
-  _i4.Future<void> dispose() =>
-      (super.noSuchMethod(
-            Invocation.method(#dispose, []),
-            returnValue: _i4.Future<void>.value(),
-            returnValueForMissingStub: _i4.Future<void>.value(),
-          )
-          as _i4.Future<void>);
+  _i4.Future<void> dispose() => (super.noSuchMethod(
+    Invocation.method(#dispose, []),
+    returnValue: _i4.Future<void>.value(),
+    returnValueForMissingStub: _i4.Future<void>.value(),
+  ) as _i4.Future<void>);
 }

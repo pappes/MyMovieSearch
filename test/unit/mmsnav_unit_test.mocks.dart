@@ -36,55 +36,47 @@ import 'package:my_movie_search/utilities/navigation/web_nav.dart' as _i2;
 /// See the documentation for Mockito's code generation for more information.
 class MockMMSFlutterCanvas extends _i1.Mock implements _i2.MMSFlutterCanvas {
   @override
-  _i3.Future<Object?> viewWebPage(String? url) =>
-      (super.noSuchMethod(
-            Invocation.method(#viewWebPage, [url]),
-            returnValue: _i3.Future<Object?>.value(),
-            returnValueForMissingStub: _i3.Future<Object?>.value(),
-          )
-          as _i3.Future<Object?>);
+  _i3.Future<Object?> viewWebPage(String? url) => (super.noSuchMethod(
+    Invocation.method(#viewWebPage, [url]),
+    returnValue: _i3.Future<Object?>.value(),
+    returnValueForMissingStub: _i3.Future<Object?>.value(),
+  ) as _i3.Future<Object?>);
 
   @override
   _i3.Future<Object?> viewFlutterPage(
     _i4.RouteInfo? page, {
     bool? showKeyboardOnReturn = false,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(
-              #viewFlutterPage,
-              [page],
-              {#showKeyboardOnReturn: showKeyboardOnReturn},
-            ),
-            returnValue: _i3.Future<Object?>.value(),
-            returnValueForMissingStub: _i3.Future<Object?>.value(),
-          )
-          as _i3.Future<Object?>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #viewFlutterPage,
+      [page],
+      {#showKeyboardOnReturn: showKeyboardOnReturn},
+    ),
+    returnValue: _i3.Future<Object?>.value(),
+    returnValueForMissingStub: _i3.Future<Object?>.value(),
+  ) as _i3.Future<Object?>);
 
   @override
   _i3.Future<Object?> viewFlutterRootPage(_i4.RouteInfo? page) =>
       (super.noSuchMethod(
-            Invocation.method(#viewFlutterRootPage, [page]),
-            returnValue: _i3.Future<Object?>.value(),
-            returnValueForMissingStub: _i3.Future<Object?>.value(),
-          )
-          as _i3.Future<Object?>);
+        Invocation.method(#viewFlutterRootPage, [page]),
+        returnValue: _i3.Future<Object?>.value(),
+        returnValueForMissingStub: _i3.Future<Object?>.value(),
+      ) as _i3.Future<Object?>);
 
   @override
-  bool closeCurrentScreen() =>
-      (super.noSuchMethod(
-            Invocation.method(#closeCurrentScreen, []),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool closeCurrentScreen() => (super.noSuchMethod(
+    Invocation.method(#closeCurrentScreen, []),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   _i3.Future<String?>? getInput(String? title, String? prompt) =>
       (super.noSuchMethod(
-            Invocation.method(#getInput, [title, prompt]),
-            returnValueForMissingStub: null,
-          )
-          as _i3.Future<String?>?);
+        Invocation.method(#getInput, [title, prompt]),
+        returnValueForMissingStub: null,
+      ) as _i3.Future<String?>?);
 }
 
 /// A class which mocks [FirebaseApplicationState].
@@ -93,13 +85,11 @@ class MockMMSFlutterCanvas extends _i1.Mock implements _i2.MMSFlutterCanvas {
 class MockFirebaseApplicationState extends _i1.Mock
     implements _i5.FirebaseApplicationState {
   @override
-  _i3.Future<bool> get loggedIn =>
-      (super.noSuchMethod(
-            Invocation.getter(#loggedIn),
-            returnValue: _i3.Future<bool>.value(false),
-            returnValueForMissingStub: _i3.Future<bool>.value(false),
-          )
-          as _i3.Future<bool>);
+  _i3.Future<bool> get loggedIn => (super.noSuchMethod(
+    Invocation.getter(#loggedIn),
+    returnValue: _i3.Future<bool>.value(false),
+    returnValueForMissingStub: _i3.Future<bool>.value(false),
+  ) as _i3.Future<bool>);
 
   @override
   set loggedIn(_i3.Future<bool>? value) => super.noSuchMethod(
@@ -126,52 +116,42 @@ class MockFirebaseApplicationState extends _i1.Mock
   );
 
   @override
-  bool get hasListeners =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasListeners),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasListeners => (super.noSuchMethod(
+    Invocation.getter(#hasListeners),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
-  _i3.Future<void> init() =>
-      (super.noSuchMethod(
-            Invocation.method(#init, []),
-            returnValue: _i3.Future<void>.value(),
-            returnValueForMissingStub: _i3.Future<void>.value(),
-          )
-          as _i3.Future<void>);
+  _i3.Future<void> init() => (super.noSuchMethod(
+    Invocation.method(#init, []),
+    returnValue: _i3.Future<void>.value(),
+    returnValueForMissingStub: _i3.Future<void>.value(),
+  ) as _i3.Future<void>);
 
   @override
-  _i3.Future<bool> login() =>
-      (super.noSuchMethod(
-            Invocation.method(#login, []),
-            returnValue: _i3.Future<bool>.value(false),
-            returnValueForMissingStub: _i3.Future<bool>.value(false),
-          )
-          as _i3.Future<bool>);
+  _i3.Future<bool> login() => (super.noSuchMethod(
+    Invocation.method(#login, []),
+    returnValue: _i3.Future<bool>.value(false),
+    returnValueForMissingStub: _i3.Future<bool>.value(false),
+  ) as _i3.Future<bool>);
 
   @override
-  _i3.Future<bool> platformLogin() =>
-      (super.noSuchMethod(
-            Invocation.method(#platformLogin, []),
-            returnValue: _i3.Future<bool>.value(false),
-            returnValueForMissingStub: _i3.Future<bool>.value(false),
-          )
-          as _i3.Future<bool>);
+  _i3.Future<bool> platformLogin() => (super.noSuchMethod(
+    Invocation.method(#platformLogin, []),
+    returnValue: _i3.Future<bool>.value(false),
+    returnValueForMissingStub: _i3.Future<bool>.value(false),
+  ) as _i3.Future<bool>);
 
   @override
   _i3.Future<Object?> fetchRecord(
     String? collectionPath, {
     required String? id,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#fetchRecord, [collectionPath], {#id: id}),
-            returnValue: _i3.Future<Object?>.value(),
-            returnValueForMissingStub: _i3.Future<Object?>.value(),
-          )
-          as _i3.Future<Object?>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#fetchRecord, [collectionPath], {#id: id}),
+    returnValue: _i3.Future<Object?>.value(),
+    returnValueForMissingStub: _i3.Future<Object?>.value(),
+  ) as _i3.Future<Object?>);
 
   @override
   _i3.Stream<Object?> fetchRecords(
@@ -189,74 +169,64 @@ class MockFirebaseApplicationState extends _i1.Mock
     List<Object?>? whereNotIn,
     bool? isNull = false,
     _i3.Completer<bool>? initalDataLoadComplete,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(
-              #fetchRecords,
-              [collectionPath],
-              {
-                #filterFieldPath: filterFieldPath,
-                #isEqualTo: isEqualTo,
-                #isNotEqualTo: isNotEqualTo,
-                #isLessThan: isLessThan,
-                #isLessThanOrEqualTo: isLessThanOrEqualTo,
-                #isGreaterThan: isGreaterThan,
-                #isGreaterThanOrEqualTo: isGreaterThanOrEqualTo,
-                #arrayContains: arrayContains,
-                #arrayContainsAny: arrayContainsAny,
-                #whereIn: whereIn,
-                #whereNotIn: whereNotIn,
-                #isNull: isNull,
-                #initalDataLoadComplete: initalDataLoadComplete,
-              },
-            ),
-            returnValue: _i3.Stream<Object?>.empty(),
-            returnValueForMissingStub: _i3.Stream<Object?>.empty(),
-          )
-          as _i3.Stream<Object?>);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #fetchRecords,
+      [collectionPath],
+      {
+        #filterFieldPath: filterFieldPath,
+        #isEqualTo: isEqualTo,
+        #isNotEqualTo: isNotEqualTo,
+        #isLessThan: isLessThan,
+        #isLessThanOrEqualTo: isLessThanOrEqualTo,
+        #isGreaterThan: isGreaterThan,
+        #isGreaterThanOrEqualTo: isGreaterThanOrEqualTo,
+        #arrayContains: arrayContains,
+        #arrayContainsAny: arrayContainsAny,
+        #whereIn: whereIn,
+        #whereNotIn: whereNotIn,
+        #isNull: isNull,
+        #initalDataLoadComplete: initalDataLoadComplete,
+      },
+    ),
+    returnValue: _i3.Stream<Object?>.empty(),
+    returnValueForMissingStub: _i3.Stream<Object?>.empty(),
+  ) as _i3.Stream<Object?>);
 
   @override
   _i3.Future<Object?>? addRecord(
     String? collectionPath, {
     String? message,
     String? id,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(
-              #addRecord,
-              [collectionPath],
-              {#message: message, #id: id},
-            ),
-            returnValueForMissingStub: null,
-          )
-          as _i3.Future<Object?>?);
+  }) => (super.noSuchMethod(
+    Invocation.method(
+      #addRecord,
+      [collectionPath],
+      {#message: message, #id: id},
+    ),
+    returnValueForMissingStub: null,
+  ) as _i3.Future<Object?>?);
 
   @override
-  Map<String, Object?> newRecord(String? message) =>
-      (super.noSuchMethod(
-            Invocation.method(#newRecord, [message]),
-            returnValue: <String, Object?>{},
-            returnValueForMissingStub: <String, Object?>{},
-          )
-          as Map<String, Object?>);
+  Map<String, Object?> newRecord(String? message) => (super.noSuchMethod(
+    Invocation.method(#newRecord, [message]),
+    returnValue: <String, Object?>{},
+    returnValueForMissingStub: <String, Object?>{},
+  ) as Map<String, Object?>);
 
   @override
-  _i5.KnownUser derivedUser(String? device) =>
-      (super.noSuchMethod(
-            Invocation.method(#derivedUser, [device]),
-            returnValue: _i5.KnownUser.dave,
-            returnValueForMissingStub: _i5.KnownUser.dave,
-          )
-          as _i5.KnownUser);
+  _i5.KnownUser derivedUser(String? device) => (super.noSuchMethod(
+    Invocation.method(#derivedUser, [device]),
+    returnValue: _i5.KnownUser.dave,
+    returnValueForMissingStub: _i5.KnownUser.dave,
+  ) as _i5.KnownUser);
 
   @override
-  bool derivedUserMatch(String? device, Object? devices) =>
-      (super.noSuchMethod(
-            Invocation.method(#derivedUserMatch, [device, devices]),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool derivedUserMatch(String? device, Object? devices) => (super.noSuchMethod(
+    Invocation.method(#derivedUserMatch, [device, devices]),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   void addListener(_i6.VoidCallback? listener) => super.noSuchMethod(
@@ -288,13 +258,11 @@ class MockFirebaseApplicationState extends _i1.Mock
 /// See the documentation for Mockito's code generation for more information.
 class MockNavLog extends _i1.Mock implements _i7.NavLog {
   @override
-  bool get hasListeners =>
-      (super.noSuchMethod(
-            Invocation.getter(#hasListeners),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool get hasListeners => (super.noSuchMethod(
+    Invocation.getter(#hasListeners),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 
   @override
   void logPageOpen(_i4.RouteInfo? route) => super.noSuchMethod(
@@ -340,11 +308,10 @@ class MockAppNavigator extends _i1.Mock implements _i8.AppNavigator {
   @override
   _i3.Future<T?> pushNamed<T extends Object?>(String? name, {Object? extra}) =>
       (super.noSuchMethod(
-            Invocation.method(#pushNamed, [name], {#extra: extra}),
-            returnValue: _i3.Future<T?>.value(),
-            returnValueForMissingStub: _i3.Future<T?>.value(),
-          )
-          as _i3.Future<T?>);
+        Invocation.method(#pushNamed, [name], {#extra: extra}),
+        returnValue: _i3.Future<T?>.value(),
+        returnValueForMissingStub: _i3.Future<T?>.value(),
+      ) as _i3.Future<T?>);
 
   @override
   void pushReplacementNamed<T extends Object?>(String? name, {Object? extra}) =>
@@ -354,13 +321,11 @@ class MockAppNavigator extends _i1.Mock implements _i8.AppNavigator {
       );
 
   @override
-  bool pop<T extends Object?>([T? result]) =>
-      (super.noSuchMethod(
-            Invocation.method(#pop, [result]),
-            returnValue: false,
-            returnValueForMissingStub: false,
-          )
-          as bool);
+  bool pop<T extends Object?>([T? result]) => (super.noSuchMethod(
+    Invocation.method(#pop, [result]),
+    returnValue: false,
+    returnValueForMissingStub: false,
+  ) as bool);
 }
 
 /// A class which mocks [AppTheme].
@@ -375,20 +340,18 @@ class MockAppDialogs extends _i1.Mock implements _i8.AppDialogs {
   @override
   _i3.Future<Object?> popup(String? dialogText, String? title) =>
       (super.noSuchMethod(
-            Invocation.method(#popup, [dialogText, title]),
-            returnValue: _i3.Future<Object?>.value(),
-            returnValueForMissingStub: _i3.Future<Object?>.value(),
-          )
-          as _i3.Future<Object?>);
+        Invocation.method(#popup, [dialogText, title]),
+        returnValue: _i3.Future<Object?>.value(),
+        returnValueForMissingStub: _i3.Future<Object?>.value(),
+      ) as _i3.Future<Object?>);
 
   @override
   _i3.Future<String?> inputPopup(String? dialogText, String? title) =>
       (super.noSuchMethod(
-            Invocation.method(#inputPopup, [dialogText, title]),
-            returnValue: _i3.Future<String?>.value(),
-            returnValueForMissingStub: _i3.Future<String?>.value(),
-          )
-          as _i3.Future<String?>);
+        Invocation.method(#inputPopup, [dialogText, title]),
+        returnValue: _i3.Future<String?>.value(),
+        returnValueForMissingStub: _i3.Future<String?>.value(),
+      ) as _i3.Future<String?>);
 }
 
 /// A class which mocks [AppFocus].
@@ -405,15 +368,9 @@ class MockCustomTabsLauncher extends _i1.Mock
   _i3.Future<void> launch(
     String? url, {
     _i9.CustomTabsOptions? customTabsOptions,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(
-              #launch,
-              [url],
-              {#customTabsOptions: customTabsOptions},
-            ),
-            returnValue: _i3.Future<void>.value(),
-            returnValueForMissingStub: _i3.Future<void>.value(),
-          )
-          as _i3.Future<void>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#launch, [url], {#customTabsOptions: customTabsOptions}),
+    returnValue: _i3.Future<void>.value(),
+    returnValueForMissingStub: _i3.Future<void>.value(),
+  ) as _i3.Future<void>);
 }

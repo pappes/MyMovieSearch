@@ -359,8 +359,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768248a7581001f12bc72',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768248a7581001f12bc72',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -407,23 +406,19 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'metacriticLink': {
           'type': 'literal',
-          'value':
-              'https://www.metacritic.com/movie/movie/star-wars-episode-v---the-empire-strikes-back',
+          'value': 'https://www.metacritic.com/movie/movie/star-wars-episode-v---the-empire-strikes-back',
         },
         'rottenTomatoesLink': {
           'type': 'literal',
-          'value':
-              'https://www.rottentomatoes.com/m/m/star_wars_episode_v_the_empire_strikes_back',
+          'value': 'https://www.rottentomatoes.com/m/m/star_wars_episode_v_the_empire_strikes_back',
         },
         'tvTropesLink': {
           'type': 'literal',
-          'value':
-              'https://tvtropes.org/pmwiki/pmwiki.php/Main/Film/TheEmpireStrikesBack',
+          'value': 'https://tvtropes.org/pmwiki/pmwiki.php/Main/Film/TheEmpireStrikesBack',
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d77682a880197001ec91562',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d77682a880197001ec91562',
         },
         'netflixLink': {
           'type': 'literal',
@@ -474,8 +469,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768255af944001f1f65a1',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768255af944001f1f65a1',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -530,8 +524,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776827103a2d001f564488',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776827103a2d001f564488',
         },
         'letterboxdLink': {
           'type': 'literal',
@@ -578,13 +571,11 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'tvTropesLink': {
           'type': 'literal',
-          'value':
-              'https://tvtropes.org/pmwiki/pmwiki.php/Main/Film/TheShawshankRedemption',
+          'value': 'https://tvtropes.org/pmwiki/pmwiki.php/Main/Film/TheShawshankRedemption',
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768248a7581001f12bc77',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768248a7581001f12bc77',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -634,13 +625,11 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'tvTropesLink': {
           'type': 'literal',
-          'value':
-              'https://tvtropes.org/pmwiki/pmwiki.php/Main/WesternAnimation/ToyStory1',
+          'value': 'https://tvtropes.org/pmwiki/pmwiki.php/Main/WesternAnimation/ToyStory1',
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776828880197001ec90d44',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776828880197001ec90d44',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -694,8 +683,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776827880197001ec90904',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d776827880197001ec90904',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -749,8 +737,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768265af944001f1f6976',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768265af944001f1f6976',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -792,23 +779,19 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'metacriticLink': {
           'type': 'literal',
-          'value':
-              'https://www.metacritic.com/movie/movie/the-lord-of-the-rings-the-return-of-the-king',
+          'value': 'https://www.metacritic.com/movie/movie/the-lord-of-the-rings-the-return-of-the-king',
         },
         'rottenTomatoesLink': {
           'type': 'literal',
-          'value':
-              'https://www.rottentomatoes.com/m/m/the_lord_of_the_rings_the_return_of_the_king',
+          'value': 'https://www.rottentomatoes.com/m/m/the_lord_of_the_rings_the_return_of_the_king',
         },
         'tvTropesLink': {
           'type': 'literal',
-          'value':
-              'https://tvtropes.org/pmwiki/pmwiki.php/Main/Film/TheLordOfTheRingsTheReturnOfTheKing',
+          'value': 'https://tvtropes.org/pmwiki/pmwiki.php/Main/Film/TheLordOfTheRingsTheReturnOfTheKing',
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768248a7581001f12bc73',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768248a7581001f12bc73',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -859,8 +842,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768247e9a3c0020c6a8f3',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/5d7768247e9a3c0020c6a8f3',
         },
         'youtubeLink': {
           'type': 'literal',
@@ -923,8 +905,7 @@ final Map<String, Object> jsonMultipleMovie = {
         },
         'plexLink': {
           'type': 'literal',
-          'value':
-              'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/60300ded22d896002c2d4897',
+          'value': 'https://app.plex.tv/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/60300ded22d896002c2d4897',
         },
         'youtubeLink': {
           'type': 'literal',

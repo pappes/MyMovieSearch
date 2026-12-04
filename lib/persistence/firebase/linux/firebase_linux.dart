@@ -125,9 +125,8 @@ class FirebaseApplicationStateLinux extends FirebaseApplicationState {
       // Do not know when initial data load is completre
       // so just wait a fixed amount of time then notify the caller.
       unawaited(
-        Future<void>.delayed(
-          const Duration(seconds: 5),
-        ).then((_) => initalDataLoadComplete.complete(true)),
+        Future<void>.delayed(const Duration(seconds: 5))
+            .then((_) => initalDataLoadComplete.complete(true)),
       );
     }
     return;
