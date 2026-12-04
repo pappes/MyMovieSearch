@@ -119,7 +119,7 @@ class QueryUnknownSourceMocked
   Future<List<Object?>> myConvertWebTextToTraversableTree(
     String webText,
     // Needs to be async so it handles future exceptions properly.
-  ) => overriddenConvertWebTextToTraversableTree(webText);
+  ) async => await overriddenConvertWebTextToTraversableTree(webText);
 
   /// Include entire error in the movie title when an error occurs.
   @override
