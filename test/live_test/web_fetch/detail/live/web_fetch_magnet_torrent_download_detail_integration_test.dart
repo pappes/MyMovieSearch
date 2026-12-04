@@ -24,9 +24,8 @@ void main() {
         final criteria = SearchCriteriaDTO().fromString(
           'https://www.torrentdownload.info/B9F89CFDF8E74E9ACE0E58528932FCC437AD0D0E/Space-Jam-A-New-Legacy-+2021+-+1080p+-+WEBRip+-+5-1+-+YTS-MX+',
         );
-        final actualOutput = await QueryTorrentDownloadDetail(
-          criteria,
-        ).readList(limit: 10);
+        final actualOutput = await QueryTorrentDownloadDetail(criteria)
+            .readList(limit: 10);
         actualOutput.clearCopyrightedData();
 
         // Uncomment this line to update expectedOutput if sample data changes
@@ -46,9 +45,8 @@ void main() {
     );
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryTorrentDownloadDetail(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTorrentDownloadDetail(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

@@ -55,9 +55,8 @@ class _MovieSearchCriteriaPageState extends State<MovieSearchCriteriaPage>
     //to prevent the node from freezing in a 'disabled' state
     _unfocus();
 
-    final result = await MMSNav(
-      context,
-    ).showResultsPage(criteria, showKeyboardOnReturn: true);
+    final result = await MMSNav(context)
+        .showResultsPage(criteria, showKeyboardOnReturn: true);
     _showKeyboard();
     return result;
   }

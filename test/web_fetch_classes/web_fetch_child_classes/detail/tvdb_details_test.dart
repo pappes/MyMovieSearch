@@ -10,13 +10,14 @@ import 'package:my_movie_search/movies/web_data_providers/detail/offline/tvdb_de
 import 'package:my_movie_search/movies/web_data_providers/detail/tvdb_details.dart';
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedJsonSample(_) =>
-    Future.value(Stream.value('[{"hello":"world"}]'));
+    Future.syncValue(Stream.value('[{"hello":"world"}]'));
 
 Future<Stream<String>> _emitInvalidJsonSample(_) =>
-    Future.value(Stream.value('not valid json'));
+    Future.syncValue(Stream.value('not valid json'));
 
 final SearchCriteriaDTO criteria = SearchCriteriaDTO().fromString('tt1231');
 
@@ -63,9 +64,9 @@ void main() {
       MovieResultDTOHelpers.resetError();
 
       // Invoke the functionality.
-      final actualResult = QueryTVDBDetails(
-        criteria,
-      ).myYieldError('new query').toMap();
+      final actualResult = QueryTVDBDetails(criteria)
+          .myYieldError('new query')
+          .toMap();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -73,16 +74,14 @@ void main() {
     // Confirm web text is parsed  as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMovieList;
-      final actualOutput = QueryTVDBDetails(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryTVDBDetails(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = intermediateEmptyList;
-      final actualOutput = QueryTVDBDetails(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryTVDBDetails(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -95,9 +94,8 @@ void main() {
               'You must be granted a valid key.","success":false}',
         ),
       );
-      final actualOutput = QueryTVDBDetails(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleError);
+      final actualOutput = QueryTVDBDetails(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleError);
       expect(actualOutput, expectedOutput);
     });
   });

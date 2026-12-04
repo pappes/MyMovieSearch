@@ -100,9 +100,8 @@ Future<void> main() async {
       await tester.pumpAndSettle();
 
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryIMDBJsonCastDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryIMDBJsonCastDetails(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

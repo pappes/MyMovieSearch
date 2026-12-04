@@ -111,8 +111,7 @@ const Map<XxdbSource, String> sourceWebsitePath = {
   .ratingraph: '/tv-shows/',
   .tmdb: '/',
   .tvdb: '/dereferrer/',
-  .plex:
-      '/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/',
+  .plex: '/desktop/#!/provider/tv.plex.provider.metadata/details?key=/library/metadata/',
 };
 
 /// Create FQDN for instagram, wikipedia, etc.

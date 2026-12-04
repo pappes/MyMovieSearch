@@ -10,6 +10,7 @@ import 'package:my_movie_search/movies/domain/models/movie_result_transformation
 
 import 'package:my_movie_search/movies/models/movie_result_dto.dart';
 import 'package:my_movie_search/movies/screens/widgets/restorables/restorable_movie_result.dart';
+
 import '../test_helper.dart';
 
 ////////////////////////////////////////////////////////////////////////////////

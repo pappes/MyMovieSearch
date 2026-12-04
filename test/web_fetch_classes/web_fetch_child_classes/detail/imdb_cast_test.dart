@@ -12,10 +12,10 @@ import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedHtmlSample(_) =>
-    Future.value(Stream.value('<html><body>stuff</body></html>'));
+    Future.syncValue(Stream.value('<html><body>stuff</body></html>'));
 
 Future<Stream<String>> _emitInvalidHtmlSample(_) =>
-    Future.value(Stream.value('not valid html'));
+    Future.syncValue(Stream.value('not valid html'));
 
 void main() {
   ////////////////////////////////////////////////////////////////////////////////
@@ -114,9 +114,9 @@ void main() {
       const expected = 'https://www.imdb.com/title/1234/fullcredits/';
 
       // Invoke the functionality.
-      final actualResult = QueryIMDBCastDetails(
-        criteria,
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryIMDBCastDetails(criteria)
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, expected);

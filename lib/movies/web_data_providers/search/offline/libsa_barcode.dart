@@ -3,7 +3,7 @@
 // ignore_for_file: unnecessary_raw_strings
 
 Future<Stream<String>> streamHtmlOfflineData(_) =>
-    Future.value(Stream.value(htmlSampleFull));
+    Future.syncValue(Stream.value(htmlSampleFull));
 
 const htmlSampleFull = '$htmlSampleStart$htmlSampleMid$htmlSampleEnd';
 const htmlSampleError = '$htmlSampleStart$htmlSampleEnd';
@@ -42,7 +42,6 @@ const intermediateMapList = [
   {
     'cleanDescription': 'Summer in February 2013',
     'rawDescription': 'Summer in February [DVD]. 2014 2013',
-    'url':
-        'https://secure.syndetics.com/index.aspx?type=xw12&client=saplnsd&upc=9317731106354&oclc=&isbn=/LC.JPG',
+    'url': 'https://secure.syndetics.com/index.aspx?type=xw12&client=saplnsd&upc=9317731106354&oclc=&isbn=/LC.JPG',
   },
 ];

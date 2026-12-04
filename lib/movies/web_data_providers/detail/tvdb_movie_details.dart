@@ -83,9 +83,8 @@ class QueryTVDBMovieDetails extends QueryTVDBCommon {
   // Synchronous conversion of TVDB map to MovieResultDTO records.
   Iterable<MovieResultDTO> convertSync(Object? map) {
     if (map is Map) {
-      final dto = TvdbMovieDetailConverter(
-        movieContentType,
-      ).dtoFromCompleteJsonMap(map);
+      final dto = TvdbMovieDetailConverter(movieContentType)
+          .dtoFromCompleteJsonMap(map);
       return dto;
     }
     throw TreeConvertException(

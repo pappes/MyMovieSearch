@@ -170,9 +170,8 @@ void main() {
       final criteria = SearchCriteriaDTO().fromString(
         'https://www.wikidata.org/wiki/Q13794921123123',
       );
-      final actualOutput = await QueryWikidataDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryWikidataDetails(criteria)
+          .readList(limit: 10);
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput, testName: 'empty');

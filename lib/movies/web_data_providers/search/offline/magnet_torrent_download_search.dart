@@ -1,5 +1,5 @@
 Future<Stream<String>> streamHtmlOfflineData(_) =>
-    Future.value(Stream.value(htmlSampleFull));
+    Future.syncValue(Stream.value(htmlSampleFull));
 
 const htmlSampleFull = '$htmlSampleStart$htmlSampleMid$htmlSampleEnd';
 const htmlSampleEmpty = '$htmlSampleStart$htmlSampleMidEmpty$htmlSampleEnd';
@@ -23,8 +23,7 @@ const htmlSampleEnd = '''
 const intermediateMapList = [
   {
     'name': '2001 A Space Odyssey (1968) [BluRay] [1080p] [YTS AM] � Movies',
-    'url':
-        'https://www.torrentdownload.info/A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7/2001-A-Space-Odyssey-+1968+-+BluRay+-+1080p+-+YTS-AM+',
+    'url': 'https://www.torrentdownload.info/A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7/2001-A-Space-Odyssey-+1968+-+BluRay+-+1080p+-+YTS-AM+',
     'description': '2.38 GB',
     'seeders': '578',
     'leechers': '248',

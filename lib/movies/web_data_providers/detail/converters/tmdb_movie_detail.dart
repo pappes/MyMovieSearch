@@ -89,9 +89,8 @@ class TmdbMovieDetailConverter {
       movie.alternateTitle = originalTitle ?? '';
     }
 
-    final year = DateTime.tryParse(
-      map[innerElementYear]?.toString() ?? '',
-    )?.year;
+    final year = DateTime.tryParse(map[innerElementYear]?.toString() ?? '')
+        ?.year;
     if (null != year) {
       movie.year = year;
     } else {
@@ -182,9 +181,8 @@ class TmdbMovieDetailConverter {
 
   /// Get each keyword from the deeply embedded map and create a [Set]<[String]>
   static Set<String> _getKeywords(Object? keywords) {
-    final list = TreeHelper(
-      keywords,
-    ).deepSearch(innerElementKeyword, multipleMatch: true);
+    final list = TreeHelper(keywords)
+        .deepSearch(innerElementKeyword, multipleMatch: true);
     final set = <String>{};
     for (final value in list ?? []) {
       set.add(value.toString());

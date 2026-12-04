@@ -35,36 +35,31 @@ class MockHeadlessWebEngine extends _i1.Mock implements _i2.HeadlessWebEngine {
     required String? urlInterceptFilter,
     required _i2.DataCallback? onEngineData,
     _i2.PageLoadCallback? onPageLoaded,
-  }) =>
-      (super.noSuchMethod(
-            Invocation.method(#run, [], {
-              #url: url,
-              #urlInterceptFilter: urlInterceptFilter,
-              #onEngineData: onEngineData,
-              #onPageLoaded: onPageLoaded,
-            }),
-            returnValue: _i3.Future<int>.value(0),
-            returnValueForMissingStub: _i3.Future<int>.value(0),
-          )
-          as _i3.Future<int>);
+  }) => (super.noSuchMethod(
+    Invocation.method(#run, [], {
+      #url: url,
+      #urlInterceptFilter: urlInterceptFilter,
+      #onEngineData: onEngineData,
+      #onPageLoaded: onPageLoaded,
+    }),
+    returnValue: _i3.Future<int>.value(0),
+    returnValueForMissingStub: _i3.Future<int>.value(0),
+  ) as _i3.Future<int>);
 
   @override
-  _i3.Future<Object?> evaluateJavascript(String? script) =>
-      (super.noSuchMethod(
-            Invocation.method(#evaluateJavascript, [script]),
-            returnValue: _i3.Future<Object?>.value(),
-            returnValueForMissingStub: _i3.Future<Object?>.value(),
-          )
-          as _i3.Future<Object?>);
+  _i3.Future<Object?> evaluateJavascript(String? script) => (super.noSuchMethod(
+    Invocation.method(#evaluateJavascript, [script]),
+    returnValue: _i3.Future<Object?>.value(),
+    returnValueForMissingStub: _i3.Future<Object?>.value(),
+  ) as _i3.Future<Object?>);
 
   @override
   _i3.Future<void> dispose({Duration? optionalDelay = Duration.zero}) =>
       (super.noSuchMethod(
-            Invocation.method(#dispose, [], {#optionalDelay: optionalDelay}),
-            returnValue: _i3.Future<void>.value(),
-            returnValueForMissingStub: _i3.Future<void>.value(),
-          )
-          as _i3.Future<void>);
+        Invocation.method(#dispose, [], {#optionalDelay: optionalDelay}),
+        returnValue: _i3.Future<void>.value(),
+        returnValueForMissingStub: _i3.Future<void>.value(),
+      ) as _i3.Future<void>);
 
   @override
   void resetTimeout([Duration? timeoutDuration]) => super.noSuchMethod(

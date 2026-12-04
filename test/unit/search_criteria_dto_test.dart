@@ -4,6 +4,7 @@ import 'package:my_movie_search/movies/data/search_criteria_mappers.dart';
 
 import 'package:my_movie_search/movies/models/search_criteria_dto.dart';
 import 'package:my_movie_search/movies/screens/widgets/restorables/restorable_search_criteria.dart';
+
 import '../test_helper.dart';
 
 ////////////////////////////////////////////////////////////////////////////////

@@ -21,9 +21,8 @@ void main() {
     test('Run a search on QueryMagnetEztvSearch '
         'that is likely to have static results', () async {
       final criteria = SearchCriteriaDTO().fromString('tt13443470');
-      final actualOutput = await QueryMagnetEztvApiSearch(
-        criteria,
-      ).readList(limit: 100);
+      final actualOutput = await QueryMagnetEztvApiSearch(criteria)
+          .readList(limit: 100);
 
       // Uncomment this line to update expectedOutput if sample data changes
       // writeTestData(actualOutput);
@@ -45,9 +44,8 @@ void main() {
     });
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryMagnetEztvApiSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryMagnetEztvApiSearch(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

@@ -65,9 +65,8 @@ void main() {
       await tester.pumpAndSettle();
 
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryIMDBTitleDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryIMDBTitleDetails(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

@@ -106,9 +106,8 @@ class QueryMsSearchMovies
       // that exceptions are propagated as Future errors.
       Future.sync(() {
         if (tree is List<Object?>) {
-          return MsSearchMovieSearchConverter.dtoFromCompleteJsonMap(
-            tree,
-          ).toList();
+          return MsSearchMovieSearchConverter.dtoFromCompleteJsonMap(tree)
+              .toList();
         }
         throw TreeConvertException(
           'expected List got ${tree.runtimeType} '

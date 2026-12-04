@@ -272,9 +272,8 @@ class _MovieDetailsPageState extends State<MovieDetailsPage>
         Wrap(
           children: <Widget>[
             ElevatedButton(
-              onPressed: () => MMSNav(
-                context,
-              ).viewWebPage(makeImdbUrl(_restorableMovie.value.uniqueId)),
+              onPressed: () => MMSNav(context)
+                  .viewWebPage(makeImdbUrl(_restorableMovie.value.uniqueId)),
               child: const Text('IMDB'),
             ),
             Wrap(

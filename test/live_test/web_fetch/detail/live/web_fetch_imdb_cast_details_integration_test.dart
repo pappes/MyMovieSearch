@@ -39,9 +39,8 @@ void main() {
     });
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryIMDBCastDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryIMDBCastDetails(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

@@ -4,7 +4,7 @@
 import 'dart:convert';
 
 Future<Stream<String>> streamhtmlOfflineData(_) =>
-    Future.value(Stream.value(jsonTextSimple));
+    Future.syncValue(Stream.value(jsonTextSimple));
 
 final String jsonTextSimple = jsonEncode(jsonSampleSimple);
 final String jsonTextNotFound = jsonEncode(jsonSampleNotFound);
@@ -13,11 +13,9 @@ const List<Map<String, Object>> intermediateMapList = [
   {
     'name': '2001: A Space Odyssey',
     'year': '1968',
-    'image':
-        'https://img.yts.mx/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
+    'image': 'https://img.yts.mx/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
     'size': '853.57 MB',
-    'magnet':
-        'magnet:?xt=urn:btih:E3529DBC0CE47429A8A9B411AB381C893BFEF575&dn=2001%3A+A+Space+Odyssey+%281968%29+%5B720p%5D+%5BYTS.MX%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce',
+    'magnet': 'magnet:?xt=urn:btih:E3529DBC0CE47429A8A9B411AB381C893BFEF575&dn=2001%3A+A+Space+Odyssey+%281968%29+%5B720p%5D+%5BYTS.MX%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce',
     'description': '853.57 MB 1280*720 English 2.0 NR',
     'leechers': 9,
     'seeders': 48,
@@ -25,11 +23,9 @@ const List<Map<String, Object>> intermediateMapList = [
   {
     'name': '2001: A Space Odyssey',
     'year': '1968',
-    'image':
-        'https://img.yts.mx/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
+    'image': 'https://img.yts.mx/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
     'size': '2.38 GB',
-    'magnet':
-        'magnet:?xt=urn:btih:A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7&dn=2001%3A+A+Space+Odyssey+%281968%29+%5B1080p%5D+%5BYTS.MX%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce',
+    'magnet': 'magnet:?xt=urn:btih:A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7&dn=2001%3A+A+Space+Odyssey+%281968%29+%5B1080p%5D+%5BYTS.MX%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce',
     'description': '2.38 GB 1920*864 English 2.0 NR',
     'leechers': 39,
     'seeders': 383,
@@ -37,11 +33,9 @@ const List<Map<String, Object>> intermediateMapList = [
   {
     'name': '2001: A Space Odyssey',
     'year': '1968',
-    'image':
-        'https://img.yts.mx/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
+    'image': 'https://img.yts.mx/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
     'size': '7.02 GB',
-    'magnet':
-        'magnet:?xt=urn:btih:35EB8826EA87E7D655949F8A715CD36FEB0730F3&dn=2001%3A+A+Space+Odyssey+%281968%29+%5B2160p%5D+%5BYTS.MX%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce',
+    'magnet': 'magnet:?xt=urn:btih:35EB8826EA87E7D655949F8A715CD36FEB0730F3&dn=2001%3A+A+Space+Odyssey+%281968%29+%5B2160p%5D+%5BYTS.MX%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2970%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce',
     'description': '7.02 GB 3840*1746 English 5.1 NR',
     'leechers': 17,
     'seeders': 68,
@@ -92,27 +86,19 @@ const Map<String, Object> jsonSampleSimple = {
       'runtime': 149,
       'genres': ['Action', 'Adventure', 'Mystery', 'Sci-Fi'],
       'like_count': 336,
-      'description_intro':
-          'When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two humans and one supercomputer is sent to Jupiter to find its origins.',
-      'description_full':
-          'When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two humans and one supercomputer is sent to Jupiter to find its origins.',
+      'description_intro': 'When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two humans and one supercomputer is sent to Jupiter to find its origins.',
+      'description_full': 'When a mysterious artifact is uncovered on the Moon, a spacecraft manned by two humans and one supercomputer is sent to Jupiter to find its origins.',
       'yt_trailer_code': 'kR2r-A9H3Kg',
       'language': 'en',
       'mpa_rating': '',
-      'background_image':
-          'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/background.jpg',
-      'background_image_original':
-          'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/background.jpg',
-      'small_cover_image':
-          'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/small-cover.jpg',
-      'medium_cover_image':
-          'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
-      'large_cover_image':
-          'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/large-cover.jpg',
+      'background_image': 'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/background.jpg',
+      'background_image_original': 'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/background.jpg',
+      'small_cover_image': 'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/small-cover.jpg',
+      'medium_cover_image': 'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/medium-cover.jpg',
+      'large_cover_image': 'https://yts.bz/assets/images/movies/2001_A_Space_Odyssey_1968/large-cover.jpg',
       'torrents': [
         {
-          'url':
-              'https://yts.bz/torrent/download/E3529DBC0CE47429A8A9B411AB381C893BFEF575',
+          'url': 'https://yts.bz/torrent/download/E3529DBC0CE47429A8A9B411AB381C893BFEF575',
           'hash': 'E3529DBC0CE47429A8A9B411AB381C893BFEF575',
           'quality': '720p',
           'type': 'bluray',
@@ -128,8 +114,7 @@ const Map<String, Object> jsonSampleSimple = {
           'date_uploaded_unix': 1446320949,
         },
         {
-          'url':
-              'https://yts.bz/torrent/download/A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7',
+          'url': 'https://yts.bz/torrent/download/A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7',
           'hash': 'A2A78568F4CC7873E9E0088DDE28FA9D9976ACC7',
           'quality': '1080p',
           'type': 'bluray',
@@ -145,8 +130,7 @@ const Map<String, Object> jsonSampleSimple = {
           'date_uploaded_unix': 1525633387,
         },
         {
-          'url':
-              'https://yts.bz/torrent/download/35EB8826EA87E7D655949F8A715CD36FEB0730F3',
+          'url': 'https://yts.bz/torrent/download/35EB8826EA87E7D655949F8A715CD36FEB0730F3',
           'hash': '35EB8826EA87E7D655949F8A715CD36FEB0730F3',
           'quality': '2160p',
           'type': 'bluray',

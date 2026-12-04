@@ -6,7 +6,7 @@ const imdbHtmlSampleFull =
     '$imdbHtmlSampleMiddle $imdbHtmlSampleInner $imdbHtmlSampleEnd';
 
 Future<Stream<String>> streamImdbHtmlOfflineData(_) =>
-    Future.value(Stream.value(imdbHtmlSampleFull));
+    Future.syncValue(Stream.value(imdbHtmlSampleFull));
 
 const imdbJsonSampleInner =
     '''
@@ -79,8 +79,7 @@ const List<Map<String, Object>> intermediateMapList = [
                   'name': {
                     'interests': {
                       'primaryImage': {
-                        'url':
-                            'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+                        'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
                       },
                     },
                     'id': 'nm0012370',
@@ -100,8 +99,7 @@ const List<Map<String, Object>> intermediateMapList = [
                   'name': {
                     'interests': {
                       'primaryImage': {
-                        'url':
-                            'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+                        'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
                       },
                     },
                     'id': 'nm0012372',
@@ -121,8 +119,7 @@ const List<Map<String, Object>> intermediateMapList = [
                   'name': {
                     'interests': {
                       'primaryImage': {
-                        'url':
-                            'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+                        'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
                       },
                     },
                     'id': 'nm0214370',
@@ -136,8 +133,7 @@ const List<Map<String, Object>> intermediateMapList = [
                   'name': {
                     'interests': {
                       'primaryImage': {
-                        'url':
-                            'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+                        'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
                       },
                     },
                     'id': 'nm0214372',

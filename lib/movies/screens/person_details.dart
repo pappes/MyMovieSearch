@@ -204,9 +204,9 @@ class _PersonDetailsPageState extends State<PersonDetailsPage>
       Wrap(
         children: <Widget>[
           ElevatedButton(
-            onPressed: () => MMSNav(
-              context,
-            ).viewWebPage(makeImdbUrl(_restorablePerson.value.uniqueId)),
+            onPressed: () =>
+                MMSNav(context)
+                    .viewWebPage(makeImdbUrl(_restorablePerson.value.uniqueId)),
             child: const Text('IMDB'),
           ),
           Wrap(

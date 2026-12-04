@@ -5,7 +5,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/services.dart';
-import 'package:googleapis/secretmanager/v1.dart';
+import 'package:google_cloud_secretmanager_v1/secretmanager.dart';
 import 'package:googleapis_auth/auth_io.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:meta/meta.dart';
@@ -277,7 +277,7 @@ class Settings {
   String? runtimeEnvValue(SettingKey key) => _runtimeEnvValues[key];
 
   late FirebaseApplicationState _firebaseData;
-  Future<bool> cloudSettingsInitialised = Future.value(false);
+  Future<bool> cloudSettingsInitialised = Future.syncValue(false);
   final _cloudSettingsInit = Completer<bool>();
   static final _settingsInitiaisedMutexLock = Mutex();
 
@@ -312,7 +312,7 @@ class Settings {
       if (includeCloudSettings) {
         return asyncInit();
       } else {
-        return Future.value(true);
+        return Future.syncValue(true);
       }
     }
     return cloudSettingsInitialised;
@@ -342,7 +342,7 @@ class Settings {
     if (!_cloudSettingsInit.isCompleted) {
       _cloudSettingsInit.complete(true);
     }
-    return cloudSettingsInitialised;
+    return await cloudSettingsInitialised;
   }
 
   /// Clear all local settings.
@@ -507,7 +507,7 @@ class Settings {
     final client = await _getGCPClient();
     if (client != null) {
       try {
-        final secretApi = SecretManagerApi(client);
+        final secretApi = SecretManagerService(client: client);
 
         for (final key in SettingKey.values) {
           final secret = await _fetchSecretFromCloud(secretApi, key);
@@ -540,8 +540,10 @@ class Settings {
         final credentials = ServiceAccountCredentials.fromJson(account);
         _gcpSecretsProject = (jsonDecode(account) as Map)['project_id']
             .toString();
-        return clientViaServiceAccount(credentials, [
-          SecretManagerApi.cloudPlatformScope,
+        const gcpCloudPlatformScope =
+            'https://www.googleapis.com/auth/cloud-platform';
+        return await clientViaServiceAccount(credentials, [
+          gcpCloudPlatformScope,
         ]);
       }
     }
@@ -550,16 +552,18 @@ class Settings {
 
   /// Fetch values from cloud.
   Future<String?> _fetchSecretFromCloud(
-    SecretManagerApi secrets,
+    SecretManagerService secrets,
     SettingKey key,
   ) async {
     try {
       final name =
           'projects/$_gcpSecretsProject/secrets/${key.cloudKey}/versions/latest';
       // Attempt to retrieve the secret from the cloud.
-      final secret = await secrets.projects.secrets.versions.access(name);
+      final request = AccessSecretVersionRequest(name: name);
+      final response = await secrets.accessSecretVersion(request);
+      //final secret = await secrets.projects.secrets.versions.access(name);
       // If the secret is found, decode it and add to cloud settings.
-      final data = secret.payload?.dataAsBytes;
+      final data = response.payload?.data;
 
       if (data != null) {
         final decoded = utf8.decode(data);
