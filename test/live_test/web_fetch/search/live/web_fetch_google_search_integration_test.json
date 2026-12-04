@@ -1,7 +1,7 @@
 [
   {
     "uniqueId": "tt0436724",
-    "title": "Rize ",
+    "title": "Rize",
     "bestSource": "DataSourceType.google",
     "type": "MovieContentType.movie",
     "year": "2005",
@@ -12,15 +12,14 @@
     }
   },
   {
-    "uniqueId": "tt2078714",
-    "title": "Rize N Grind ",
+    "uniqueId": "tt13764756",
+    "title": "\"Sehirden Uzakta\" Rize ",
     "bestSource": "DataSourceType.google",
-    "type": "MovieContentType.movie",
-    "year": "2011",
-    "yearRange": "2011",
-    "imageUrl": "https://m.media-amazon.com/images/M/MV5BZWNiNjE4ZWMtZGQ4Ny00MjFiLWIzNTEtZmJkMjJkZDM4MTZjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "year": "2020",
+    "yearRange": "2020",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BOGQ2Y2JkMDItMWQxOS00ODZmLThlNmMtNmY4MTM0YmYwMDE1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "sources": {
-      "DataSourceType.google": "tt2078714"
+      "DataSourceType.google": "tt13764756"
     }
   },
   {
@@ -34,6 +33,18 @@
     }
   },
   {
+    "uniqueId": "tt3517010",
+    "title": "Is the Order a Rabbit? ",
+    "bestSource": "DataSourceType.google",
+    "type": "MovieContentType.series",
+    "year": "2014",
+    "yearRange": "2014-",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BZGExOTYxZWQtYzhlMi00MDllLThlMzMtZDBkY2VmM2VlMjg4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "sources": {
+      "DataSourceType.google": "tt3517010"
+    }
+  },
+  {
     "uniqueId": "tt7529532",
     "title": "Tenacious D: Rize of the Fenix ",
     "bestSource": "DataSourceType.google",
@@ -42,6 +53,18 @@
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BMGFlNTZiMjYtZDY1Ni00MWFkLTlmNmEtZDZmOTI1Y2E0NzA3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "sources": {
       "DataSourceType.google": "tt7529532"
+    }
+  },
+  {
+    "uniqueId": "tt8067018",
+    "title": "The Rize & Fall of Tephlon Ent ",
+    "bestSource": "DataSourceType.google",
+    "type": "MovieContentType.movie",
+    "year": "2016",
+    "yearRange": "2016",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BMThkYjc1ZTEtYjZlNC00NDNkLWI0M2YtNTAwY2Q1Njc5YzZjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "sources": {
+      "DataSourceType.google": "tt8067018"
     }
   }
 ]
