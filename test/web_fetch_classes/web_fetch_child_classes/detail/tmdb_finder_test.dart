@@ -11,13 +11,14 @@ import 'package:my_movie_search/movies/web_data_providers/detail/offline/tmdb_fi
 import 'package:my_movie_search/movies/web_data_providers/detail/tmdb_finder.dart';
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
+
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedJsonSample(_) =>
-    Future.value(Stream.value('[{"hello":"world"}]'));
+    Future.syncValue(Stream.value('[{"hello":"world"}]'));
 
 Future<Stream<String>> _emitInvalidJsonSample(_) =>
-    Future.value(Stream.value('not valid json'));
+    Future.syncValue(Stream.value('not valid json'));
 
 final SearchCriteriaDTO criteria = SearchCriteriaDTO().fromString(
   'ttImdbId123',
@@ -73,16 +74,14 @@ void main() {
     // Confirm web text is parsed  as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMapList;
-      final actualOutput = QueryTMDBFinder(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryTMDBFinder(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryTMDBFinder(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryTMDBFinder(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -97,9 +96,8 @@ void main() {
           ),
         ),
       );
-      final actualOutput = QueryTMDBFinder(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleError);
+      final actualOutput = QueryTMDBFinder(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleError);
       expect(actualOutput, expectedOutput);
     });
   });
@@ -168,9 +166,9 @@ void main() {
       final criteria = SearchCriteriaDTO().fromString('1234');
 
       // Invoke the functionality.
-      final actualResult = QueryTMDBFinder(
-        criteria,
-      ).myConstructURI('1234').toString();
+      final actualResult = QueryTMDBFinder(criteria)
+          .myConstructURI('1234')
+          .toString();
 
       // Check the results.
       expect(actualResult, startsWith(expected));

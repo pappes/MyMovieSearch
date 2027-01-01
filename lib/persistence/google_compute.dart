@@ -6,7 +6,10 @@
 
 import 'dart:convert';
 
+// migrate to package:google_cloud_compute_v1/compute.dart when it is stable
+// ignore: deprecated_member_use
 import 'package:googleapis/compute/v1.dart';
+//import 'package:google_cloud_compute_v1/compute.dart';
 import 'package:googleapis_auth/auth_io.dart';
 import 'package:my_movie_search/utilities/app_logger.dart';
 import 'package:my_movie_search/utilities/settings.dart';

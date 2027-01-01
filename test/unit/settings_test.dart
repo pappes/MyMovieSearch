@@ -28,9 +28,8 @@ void main() {
       // Arrange
       final mockFb = MockFirebaseApplicationState();
       final settings = Settings();
-      when(
-        mockFb.fetchRecord('collection', id: 'id'),
-      ).thenAnswer((_) async => null);
+      when(mockFb.fetchRecord('collection', id: 'id'))
+          .thenAnswer((_) async => null);
 
       // Act
       final result = await settings.getSecretsServiceAccount(
@@ -46,9 +45,8 @@ void main() {
       // Arrange
       final mockFb = MockFirebaseApplicationState();
       final settings = Settings();
-      when(
-        mockFb.fetchRecord('collection', id: 'id'),
-      ).thenAnswer((_) async => 'secret');
+      when(mockFb.fetchRecord('collection', id: 'id'))
+          .thenAnswer((_) async => 'secret');
 
       // Act
       final result = await settings.getSecretsServiceAccount(
@@ -64,9 +62,8 @@ void main() {
       // Arrange
       final mockFb = MockFirebaseApplicationState();
       final settings = Settings();
-      when(
-        mockFb.fetchRecord('deeply/stored/collection', id: 'id'),
-      ).thenAnswer((_) async => 'secret');
+      when(mockFb.fetchRecord('deeply/stored/collection', id: 'id'))
+          .thenAnswer((_) async => 'secret');
 
       // Act
       final result = await settings.getSecretsServiceAccount(

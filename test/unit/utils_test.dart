@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:my_movie_search/utilities/extensions/collection_extensions.dart';
 import 'package:my_movie_search/utilities/extensions/dom_extensions.dart';
 import 'package:my_movie_search/utilities/extensions/duration_extensions.dart';
@@ -929,9 +929,8 @@ Future<void> main() async {
       // Find a multiple matching values in a tree with partial search on keys.
       test('complex tree multi-match suffix search', () {
         expect(
-          TreeHelper(
-            complexMap,
-          ).deepSearch('needle', multipleMatch: true, suffixMatch: true),
+          TreeHelper(complexMap)
+              .deepSearch('needle', multipleMatch: true, suffixMatch: true),
           [
             ['this', 'is', 'a', 'haystack'], // list result
             'haystack1', // string result
@@ -944,9 +943,8 @@ Future<void> main() async {
       // Find a multiple matching values in a tree with partial search on keys.
       test('complex tree multi-match numeric suffix search', () {
         expect(
-          TreeHelper(
-            complexMap,
-          ).deepSearch(123, multipleMatch: true, suffixMatch: true),
+          TreeHelper(complexMap)
+              .deepSearch(123, multipleMatch: true, suffixMatch: true),
           [456, 'haystack456'],
         );
       });

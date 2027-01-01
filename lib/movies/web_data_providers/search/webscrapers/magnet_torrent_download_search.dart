@@ -66,9 +66,9 @@ mixin ScrapeTorrentDownloadSearch
 
     final path = row.querySelector(detailLinkSelector)?.attributes['href'];
     if (null != path) {
-      result[jsonDetailLink] = myConstructURI(
-        'sample',
-      ).resolve(path).toString();
+      result[jsonDetailLink] = myConstructURI('sample')
+          .resolve(path)
+          .toString();
     }
 
     result[jsonDescriptionKey] = row

@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:http/http.dart' as http;
 import 'package:logger/logger.dart';
 import 'package:meta/meta.dart';
@@ -6,8 +7,11 @@ import 'package:my_movie_search/utilities/settings.dart';
 
 enum LogLevel { all, trace, debug, info, warning, error, fatal, off }
 
-typedef LogOutputFunc =
-    void Function(Object? message, {Object? error, StackTrace? stackTrace});
+typedef LogOutputFunc = void Function(
+  Object? message, {
+  Object? error,
+  StackTrace? stackTrace,
+});
 
 /// Centralized application logger with asynchronous Better Stack cloud syncing
 ///

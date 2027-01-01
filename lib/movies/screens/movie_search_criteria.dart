@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:my_movie_search/movies/domain/models/search_criteria_transformation.dart';
 import 'package:my_movie_search/movies/models/search_criteria_dto.dart';
 import 'package:my_movie_search/movies/screens/styles.dart';
@@ -55,9 +55,8 @@ class _MovieSearchCriteriaPageState extends State<MovieSearchCriteriaPage>
     //to prevent the node from freezing in a 'disabled' state
     _unfocus();
 
-    final result = await MMSNav(
-      context,
-    ).showResultsPage(criteria, showKeyboardOnReturn: true);
+    final result = await MMSNav(context)
+        .showResultsPage(criteria, showKeyboardOnReturn: true);
     _showKeyboard();
     return result;
   }

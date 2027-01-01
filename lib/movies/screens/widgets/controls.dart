@@ -1,6 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:easy_image_viewer/easy_image_viewer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:my_movie_search/movies/models/movie_location.dart';
 import 'package:my_movie_search/movies/models/movie_result_dto.dart';
 import 'package:my_movie_search/movies/screens/styles.dart';
@@ -78,8 +78,8 @@ class Poster extends Widget {
   @override
   Element createElement() => _controls.createElement();
 
-  Future<Dialog?> _pinchToZoom() =>
-      showImageViewer(_context, NetworkImage(_bigUrl));
+  Future<void> _pinchToZoom() async =>
+      await showImageViewer(_context, NetworkImage(_bigUrl));
 }
 
 List<Widget> movieLocationTable(
@@ -118,7 +118,6 @@ DataRow movieLocationRow(
   DenormalizedLocation title, {
   void Function()? onLongPress,
   // DataRow requires nullable bool for onSelectChanged
-  // ignore: avoid_positional_boolean_parameters
   void Function(bool?)? onSelectChanged,
 }) => DataRow(
   onLongPress: onLongPress,

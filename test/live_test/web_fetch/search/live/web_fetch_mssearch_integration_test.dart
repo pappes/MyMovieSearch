@@ -23,9 +23,8 @@ void main() {
     // Search for a rare movie.
     test('Run read 2 pages from MsSearch', () async {
       final criteria = SearchCriteriaDTO().fromString('humdrum');
-      final actualOutput = await QueryMsSearchMovies(
-        criteria,
-      ).readList(limit: 1000);
+      final actualOutput = await QueryMsSearchMovies(criteria)
+          .readList(limit: 1000);
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput);
@@ -45,9 +44,8 @@ void main() {
       await Settings().cloudSettingsInitialised;
 
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryMsSearchMovies(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryMsSearchMovies(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

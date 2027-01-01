@@ -1,10 +1,11 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:my_movie_search/utilities/app_logger.dart';
 import 'package:my_movie_search/utilities/thread.dart';
 import 'package:my_movie_search/utilities/web_data/http_method.dart';
 import 'package:my_movie_search/utilities/web_data/web_html_extractor.dart';
@@ -64,6 +65,8 @@ void main() async {
       await tester.pumpWidget(const MyApp());
       await tester.pumpAndSettle();
 
+      AppLogger.turnOnLocalLogs(level: .trace);
+
       String? htmlData;
       final extractor = WebHtmlExtractor();
       await extractor.execute('https://www.imdb.com/name/nm0000149/', (data) {
@@ -83,7 +86,7 @@ void main() async {
           'type="application/json">{"props":{"pageProps":{"nmconst":"nm0000149"',
         ),
       );
-    }, timeout: const Timeout(Duration(seconds: 60)));
+    }, timeout: const Timeout(Duration(seconds: 120)));
 
     testWidgets(
       'HeadlessHttpClientRequest as replacement for HttpClientRequest',

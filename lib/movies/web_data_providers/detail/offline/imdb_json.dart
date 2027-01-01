@@ -6,10 +6,10 @@
 import 'dart:convert';
 
 Future<Stream<String>> streamImdbHtmlOfflineFilteredData(_) =>
-    Future.value(Stream.value(jsonEncode(imdbJsonWrappedPaginatedSample)));
+    Future.syncValue(Stream.value(jsonEncode(imdbJsonWrappedPaginatedSample)));
 
 Future<Stream<String>> streamImdbHtmlOfflinePaginatedData(_) =>
-    Future.value(Stream.value(jsonEncode(imdbJsonWrappedPaginatedSample)));
+    Future.syncValue(Stream.value(jsonEncode(imdbJsonWrappedPaginatedSample)));
 
 const Map<String, Object> imdbJsonWrappedPaginatedSample = {
   'data': {'name': imdbJsonInnerPaginatedSample},
@@ -21,12 +21,16 @@ const Map<String, Object> imdbJsonWrappedFilteredSample = {
 
 const Map<String, Object> imdbJsonInnerNameSample = {
   'nameText': {'text': 'Raman Rodger'},
+  'interests': {
+    'primaryImage': {
+      'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+    },
+  },
   'primaryImage': {
     'caption': {'plainText': 'Raman Rodger'},
     'height': 1479,
     'width': 986,
-    'url':
-        'https://m.media-amazon.com/images/M/MV5BNWMyMGQxZVyNTAyNTY1NA@@._V1_CR243,0,986,1479_.jpg',
+    'url': 'https://m.media-amazon.com/images/M/MV5BNWMyMGQxZVyNTAyNTY1NA@@._V1_CR243,0,986,1479_.jpg',
   },
 };
 
@@ -110,9 +114,13 @@ const Map<String, Object> imdbJsonNode1Sample = {
         'text': 'TV Series',
         'id': 'tvSeries',
       },
+      'interests': {
+        'primaryImage': {
+          'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+        },
+      },
       'primaryImage': {
-        'url':
-            'https://m.media-amazon.com/images/M/MV5BNjZhZWMwNTMmVmXkEyXkFqcGdeQXVyMTY0Njc2MTUx._V1_.jpg',
+        'url': 'https://m.media-amazon.com/images/M/MV5BNjZhZWMwNTMmVmXkEyXkFqcGdeQXVyMTY0Njc2MTUx._V1_.jpg',
         'height': 1351,
         'width': 1080,
         'caption': {'plainText': 'Raman Rodger in Willman Tryer (2003)'},
@@ -158,9 +166,13 @@ const Map<String, Object> imdbJsonNode2Sample = {
         'text': 'Movie',
         'id': 'movie',
       },
+      'interests': {
+        'primaryImage': {
+          'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+        },
+      },
       'primaryImage': {
-        'url':
-            'https://m.media-amazon.com/images/M/MV5BNWFhNcGdeQXVyMTcyODY0OTE@._V1_.jpg',
+        'url': 'https://m.media-amazon.com/images/M/MV5BNWFhNcGdeQXVyMTcyODY0OTE@._V1_.jpg',
         'height': 2560,
         'width': 1728,
         'caption': {'plainText': 'lilly (2002)'},
@@ -200,9 +212,13 @@ const Map<String, Object> imdbJsonNode3Sample = {
         'text': 'TV Movie',
         'id': 'tvMovie',
       },
+      'interests': {
+        'primaryImage': {
+          'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+        },
+      },
       'primaryImage': {
-        'url':
-            'https://m.media-amazon.com/images/M/MV5BNTE0NWNhZGdeQXVyMTY1ODE1NTk@._V1_.jpg',
+        'url': 'https://m.media-amazon.com/images/M/MV5BNTE0NWNhZGdeQXVyMTY1ODE1NTk@._V1_.jpg',
         'height': 2304,
         'width': 1728,
         'caption': {'plainText': 'Our Tupple (2002)'},

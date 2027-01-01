@@ -40,9 +40,9 @@ class TmdbPersonDetailConverter {
   }
 
   static MovieResultDTO dtoFromMap(Map<Object?, Object?> map) {
-    final year = DateTime.tryParse(
-      map[innerElementYear]?.toString() ?? '',
-    )?.year.toString();
+    final year = DateTime.tryParse(map[innerElementYear]?.toString() ?? '')
+        ?.year
+        .toString();
 
     final person = MovieResultDTO()
       ..init(
@@ -53,9 +53,8 @@ class TmdbPersonDetailConverter {
         type: MovieContentType.person.toString(),
         year: year,
         userRatingCount: '1',
-        userRating: DoubleHelper.fromText(
-          map[innerElementVoteAverage],
-        )?.toString(),
+        userRating: DoubleHelper.fromText(map[innerElementVoteAverage])
+            ?.toString(),
       )
       ..links.addAll(getTmdbUrls(map[innerElementExternalIds]));
 

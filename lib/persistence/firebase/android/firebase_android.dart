@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
-//import 'package:device_info_plus/device_info_plus.dart';
+import 'package:device_info_plus/device_info_plus.dart';
 import 'package:firebase_auth/firebase_auth.dart'
     as android_firebase
     hide EmailAuthProvider, PhoneAuthProvider;
@@ -32,24 +32,27 @@ class FirebaseApplicationStateAndriod extends FirebaseApplicationState {
     loginStatusEvent(user);
     stream.listen(loginStatusEvent);
 
-    //final androidInfo = await DeviceInfoPlugin().androidInfo;
+    final androidInfo = await DeviceInfoPlugin().androidInfo;
 
     // Pixel 8 = 'android.Google.Pixel 8 Pro'
-    // samsung fold = 'android.samsung.SM-F926B'
+    // samsung fold 3 = 'android.samsung.SM-F926B'
+    // samsung fold 7 = 'android.samsung.SM-F966B'
     // samsung s8 = 'android.samsung.SM-G950F'
-    //deviceType = 'android.''${androidInfo.manufacturer}.${androidInfo.model}';
-    deviceType = 'android.Google.Pixel 8 Pro';
+    deviceType =
+        'android.'
+        '${androidInfo.manufacturer}.${androidInfo.model}';
+    //deviceType = 'android.Google.Pixel 8 Pro';
 
     return user != null;
   }
 
   void loginStatusEvent(android_firebase.User? user) {
     if (user != null) {
-      loggedIn = Future<bool>.value(true);
+      loggedIn = Future<bool>.syncValue(true);
       userDisplayName = user.displayName;
       userId = user.uid;
     } else {
-      loggedIn = Future<bool>.value(false);
+      loggedIn = Future<bool>.syncValue(false);
       userDisplayName = null;
       userId = null;
     }
@@ -179,7 +182,7 @@ class FirebaseApplicationStateAndriod extends FirebaseApplicationState {
       if (!completer.isCompleted) {
         // Do not know when initial data load is completre
         // so just wait a fixed amount of time then notify the caller.
-        await Future<void>.delayed(const Duration(seconds: 5));
+        await Future.pause(const Duration(seconds: 5));
       }
       if (!completer.isCompleted) completer.complete(true);
     }

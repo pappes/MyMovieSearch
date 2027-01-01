@@ -1,5 +1,5 @@
 Future<Stream<String>> streamHtmlOfflineData(_) =>
-    Future.value(Stream.value(htmlSampleFull));
+    Future.syncValue(Stream.value(htmlSampleFull));
 
 const htmlSampleFull = '$htmlSampleStart$tpbSampleMid$htmlSampleEnd';
 const htmlSampleEmpty = '$htmlSampleStart$tpbSampleEmptyMid$htmlSampleEnd';
@@ -48,7 +48,6 @@ const intermediateMapList = [
     'barcode': 'item-331233484',
     'cleanDescription':
         'the pink panther film collection 6 peter sellers rare set',
-    'url':
-        'https://www.picclickimg.com/bv123456789O9j~TH2/The-Pink-Panther-Film-Collection-DVD-Box-Set.jpg',
+    'url': 'https://www.picclickimg.com/bv123456789O9j~TH2/The-Pink-Panther-Film-Collection-DVD-Box-Set.jpg',
   },
 ];

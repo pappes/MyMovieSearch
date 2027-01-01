@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart' show BlocBuilder;
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:meta/meta.dart';
 import 'package:my_movie_search/movies/blocs/search_bloc.dart';
 import 'package:my_movie_search/movies/data/movie_result_mappers.dart';
@@ -149,9 +149,8 @@ class _AboutState extends State<AboutPage> with RestorationMixin {
         title: Text(
           'This product uses the TMDB API '
           'but is not endorsed or certified by TMDB.',
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: tmdbTertiaryColor),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: tmdbTertiaryColor),
         ),
         onTap: () => MMSNav(context).viewWebPage('https://www.themoviedb.org/'),
       ),
@@ -164,9 +163,8 @@ class _AboutState extends State<AboutPage> with RestorationMixin {
         title: Text(
           'Metadata provided by TheTVDB. Please consider adding '
           'missing information or subscribing.',
-          style: Theme.of(
-            context,
-          ).textTheme.bodySmall?.copyWith(color: tvdbSecondaryColor),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: tvdbSecondaryColor),
         ),
         onTap: () =>
             MMSNav(context).viewWebPage('https://thetvdb.com/subscribe'),

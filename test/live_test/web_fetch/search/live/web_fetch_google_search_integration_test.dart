@@ -25,9 +25,8 @@ void main() {
     // Search for a rare movie.
     test('Run read 4 results from Google by title', () async {
       final criteria = SearchCriteriaDTO().fromString('rize');
-      final actualOutput = await QueryGoogleMovies(
-        criteria,
-      ).readList(limit: 1000);
+      final actualOutput = await QueryGoogleMovies(criteria)
+          .readList(limit: 1000);
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput);
@@ -83,9 +82,8 @@ void main() {
     test('long title', () async {
       final datafile = getDataFileLocation(suffix: '_long_title.json');
       final criteria = SearchCriteriaDTO().fromString('tt13211062');
-      final actualOutput = await QueryGoogleMovies(
-        criteria,
-      ).readList(limit: 1000);
+      final actualOutput = await QueryGoogleMovies(criteria)
+          .readList(limit: 1000);
 
       // To update expected data, uncomment the following line
       // writeTestData(actualOutput, location: datafile);
@@ -103,9 +101,8 @@ void main() {
     });
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryGoogleMovies(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryGoogleMovies(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

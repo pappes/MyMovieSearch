@@ -28,7 +28,7 @@ mixin ScrapeIMDBSearchDetails
       final json = fastParse(webText);
       return await _scrapeSearchResult(webText, json);
     } on FastParseException {
-      return _slowConvertWebTextToTraversableTree(webText);
+      return await _slowConvertWebTextToTraversableTree(webText);
     }
   }
 
@@ -58,7 +58,7 @@ mixin ScrapeIMDBSearchDetails
     if (null != contents) {
       try {
         final list = _extractSearchResults(contents);
-        return Future.value(list);
+        return Future.syncValue(list);
       } catch (_) {}
     } else if (null != TreeHelper(jsonTree).deepSearch(deepRelatedHeader)) {
       return _scrapeMovieDetails(webText);
@@ -115,7 +115,10 @@ mixin ScrapeIMDBSearchDetails
     rowData[outerElementIdentity] = person[outerSearchPersonId];
     rowData[outerElementOfficialTitle] = person[deepPersonNameHeader];
 
-    rowData[outerElementImage] = person.searchForString(key: deepImageField);
+    rowData[outerElementImage] = person.searchForString(
+      key: deepImageField,
+      skipKeys: [ignoreImageHeader],
+    );
     var knownFor = person[deepPersonDescriptionHeader].toString();
     if (null != person[outerSearchResultsKnownForYear]) {
       ///???
@@ -135,7 +138,10 @@ mixin ScrapeIMDBSearchDetails
     final yearRange = endYear == null ? startYear : '$startYear-$endYear';
     rowData[outerElementYearRange] = yearRange;
     rowData[outerElementDuration] = movie[deepRelatedMovieDurationHeader];
-    rowData[outerElementImage] = movie.searchForString(key: deepImageField);
+    rowData[outerElementImage] = movie.searchForString(
+      key: deepImageField,
+      skipKeys: [ignoreImageHeader],
+    );
     rowData[outerElementDescription] =
         movie[outerSearchResultsMovieDescription];
 

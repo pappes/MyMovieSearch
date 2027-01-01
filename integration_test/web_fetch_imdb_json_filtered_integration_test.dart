@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:my_movie_search/movies/data/search_criteria_mappers.dart';
 import 'package:my_movie_search/movies/domain/models/movie_result_formatting.dart';
 
@@ -100,9 +100,8 @@ Future<void> main() async {
       await tester.pumpAndSettle();
 
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryIMDBJsonCastDetails(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryIMDBJsonCastDetails(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

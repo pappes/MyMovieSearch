@@ -320,9 +320,8 @@ class WikidataDetailConverter {
   }
 
   Iterable<Map<Object?, Object?>> ignoreDeprecatedClaims(Object? rawData) {
-    final claims = TreeHelper(
-      rawData,
-    ).deepSearch(linkStatus, returnParent: true, multipleMatch: true);
+    final claims = TreeHelper(rawData)
+        .deepSearch(linkStatus, returnParent: true, multipleMatch: true);
     final currentClaims = <Map<Object?, Object?>>[];
     for (final link in claims ?? []) {
       // Discard deprecated links.

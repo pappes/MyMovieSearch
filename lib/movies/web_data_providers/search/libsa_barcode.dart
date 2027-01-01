@@ -40,9 +40,8 @@ class QueryLibsaBarcodeSearch
     Object? map,
   ) async {
     if (map is Map) {
-      return LibsaBarcodeSearchConverter(
-        myFormatInputAsText(),
-      ).dtoFromCompleteJsonMap(map);
+      return LibsaBarcodeSearchConverter(myFormatInputAsText())
+          .dtoFromCompleteJsonMap(map);
     }
     throw TreeConvertException(
       'expected map got ${map.runtimeType} unable to interpret data $map',

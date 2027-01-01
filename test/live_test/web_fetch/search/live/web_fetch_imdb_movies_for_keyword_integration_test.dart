@@ -22,9 +22,8 @@ void main() {
       'Run a keyword search on IMDB that is likely to have static results',
       () async {
         final criteria = SearchCriteriaDTO().fromString('enigma');
-        final actualOutput = await QueryIMDBMoviesForKeyword(
-          criteria,
-        ).readList(limit: 10);
+        final actualOutput = await QueryIMDBMoviesForKeyword(criteria)
+            .readList(limit: 10);
         actualOutput.clearCopyrightedData();
 
         // Uncomment this line to update expectedOutput if sample data changes
@@ -44,9 +43,8 @@ void main() {
     );
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryIMDBMoviesForKeyword(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryIMDBMoviesForKeyword(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

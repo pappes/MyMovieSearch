@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:easy_debounce/easy_throttle.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:my_movie_search/data/persistence/dto_cache.dart';
 import 'package:my_movie_search/movies/domain/models/movie_result_formatting.dart';
 import 'package:my_movie_search/movies/domain/models/movie_result_transformation.dart';
@@ -272,9 +272,8 @@ class _MovieDetailsPageState extends State<MovieDetailsPage>
         Wrap(
           children: <Widget>[
             ElevatedButton(
-              onPressed: () => MMSNav(
-                context,
-              ).viewWebPage(makeImdbUrl(_restorableMovie.value.uniqueId)),
+              onPressed: () => MMSNav(context)
+                  .viewWebPage(makeImdbUrl(_restorableMovie.value.uniqueId)),
               child: const Text('IMDB'),
             ),
             Wrap(

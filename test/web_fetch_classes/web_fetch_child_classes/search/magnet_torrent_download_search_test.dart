@@ -14,10 +14,10 @@ import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedHtmlSample(_) =>
-    Future.value(Stream.value('<html><body>stuff</body></html>'));
+    Future.syncValue(Stream.value('<html><body>stuff</body></html>'));
 
 Future<Stream<String>> _emitInvalidHtmlSample(_) =>
-    Future.value(Stream.value('not valid html'));
+    Future.syncValue(Stream.value('not valid html'));
 
 final SearchCriteriaDTO criteria = SearchCriteriaDTO().fromString('dream');
 
@@ -67,9 +67,9 @@ void main() {
           'https://www.torrentdownload.info/search?q=new%20query&p=1';
 
       // Invoke the functionality.
-      final actualResult = QueryTorrentDownloadSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryTorrentDownloadSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -103,9 +103,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryTorrentDownloadSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryTorrentDownloadSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -119,9 +118,8 @@ void main() {
           ),
         ),
       );
-      final actualOutput = QueryTorrentDownloadSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryTorrentDownloadSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

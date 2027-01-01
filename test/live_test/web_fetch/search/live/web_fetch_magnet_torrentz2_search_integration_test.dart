@@ -24,9 +24,8 @@ void main() {
         final criteria = SearchCriteriaDTO().fromString(
           'shark.side.of.the.moon',
         );
-        final actualOutput = await QueryTorrentz2Search(
-          criteria,
-        ).readList(limit: 10);
+        final actualOutput = await QueryTorrentz2Search(criteria)
+            .readList(limit: 10);
 
         // Uncomment this line to update expectedOutput if sample data changes
         // writeTestData(actualOutput);
@@ -45,9 +44,8 @@ void main() {
     );
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryTorrentz2Search(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryTorrentz2Search(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

@@ -14,10 +14,10 @@ import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
 import '../../../test_helper.dart';
 
 Future<Stream<String>> _emitUnexpectedHtmlSample(_) =>
-    Future.value(Stream.value('<html><body>stuff</body></html>'));
+    Future.syncValue(Stream.value('<html><body>stuff</body></html>'));
 
 Future<Stream<String>> _emitInvalidHtmlSample(_) =>
-    Future.value(Stream.value('not valid html'));
+    Future.syncValue(Stream.value('not valid html'));
 
 final SearchCriteriaDTO criteria = SearchCriteriaDTO().fromString('dream');
 
@@ -67,9 +67,9 @@ void main() {
           'https://www.fishpond.com.au/advanced_search_result.php?keywords=new%20query&cName=Movies';
 
       // Invoke the functionality.
-      final actualResult = QueryFishpondBarcodeSearch(
-        criteria,
-      ).myConstructURI('new query').toString();
+      final actualResult = QueryFishpondBarcodeSearch(criteria)
+          .myConstructURI('new query')
+          .toString();
 
       // Check the results.
       expect(actualResult, expectedResult);
@@ -104,9 +104,8 @@ void main() {
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = <void>[];
-      final actualOutput = QueryFishpondBarcodeSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleEmpty);
+      final actualOutput = QueryFishpondBarcodeSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
@@ -117,9 +116,8 @@ void main() {
           contains('No search results found in html'),
         ),
       );
-      final actualOutput = QueryFishpondBarcodeSearch(
-        criteria,
-      ).myConvertWebTextToTraversableTree(htmlSampleError);
+      final actualOutput = QueryFishpondBarcodeSearch(criteria)
+          .myConvertWebTextToTraversableTree(htmlSampleError);
       // NOTE: Using expect on an async result
       // only works as the last line of the test!
       expect(actualOutput, expectedOutput);

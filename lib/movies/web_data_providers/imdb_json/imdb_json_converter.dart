@@ -293,9 +293,8 @@ class ImdbJsonConverter extends ImdbConverterBase
     }
 
     // ...{'node':...}
-    final nodes = TreeHelper(
-      category,
-    ).deepSearch(deepRelatedMovieContainer, multipleMatch: true);
+    final nodes = TreeHelper(category)
+        .deepSearch(deepRelatedMovieContainer, multipleMatch: true);
     ConverterHelper().forEachMap(nodes, getRelated);
     return result;
   }

@@ -18,14 +18,15 @@ import 'package:my_movie_search/movies/web_data_providers/search/offline/ms_sear
 import 'package:my_movie_search/utilities/settings.dart';
 import 'package:my_movie_search/utilities/web_data/src/web_fetch_base.dart';
 import 'package:universal_io/io.dart';
+
 import '../../../test_helper.dart';
 import 'mssearch_test.mocks.dart';
 
 Future<Stream<String>> _emitUnexpectedJsonSample(_) =>
-    Future.value(Stream.value('{"hello":"world"}'));
+    Future.syncValue(Stream.value('{"hello":"world"}'));
 
 Future<Stream<String>> _emitInvalidJsonSample(_) =>
-    Future.value(Stream.value('not valid json'));
+    Future.syncValue(Stream.value('not valid json'));
 
 final SearchCriteriaDTO criteria = SearchCriteriaDTO().fromString('123');
 
@@ -92,23 +93,20 @@ void main() {
     // Confirm web text is parsed as expected.
     test('Run myConvertWebTextToTraversableTree()', () {
       final expectedOutput = intermediateMapList;
-      final actualOutput = QueryMsSearchMovies(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleFull);
+      final actualOutput = QueryMsSearchMovies(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleFull);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for 0 results', () {
       final expectedOutput = intermediateEmptyMapList;
-      final actualOutput = QueryMsSearchMovies(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleEmpty);
+      final actualOutput = QueryMsSearchMovies(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleEmpty);
       expect(actualOutput, completion(expectedOutput));
     });
     test('Run myConvertWebTextToTraversableTree() for invalid results', () {
       final expectedOutput = intermediateErrorMapList;
-      final actualOutput = QueryMsSearchMovies(
-        criteria,
-      ).myConvertWebTextToTraversableTree(jsonSampleError);
+      final actualOutput = QueryMsSearchMovies(criteria)
+          .myConvertWebTextToTraversableTree(jsonSampleError);
       expect(actualOutput, completion(expectedOutput));
     });
   });
@@ -160,9 +158,8 @@ void main() {
 
     test('fetchFromApi - success', () async {
       when(mockMeiliSearchClient.index(any)).thenReturn(mockIndex);
-      when(
-        mockIndex.search(any),
-      ).thenAnswer((_) => Future.value(mockSearcheable));
+      when(mockIndex.search(any))
+          .thenAnswer((_) => Future.syncValue(mockSearcheable));
       when(mockSearcheable.hits).thenReturn([
         {'title': 'Test Movie 1'},
         {'title': 'Test Movie 2'},
@@ -179,9 +176,8 @@ void main() {
 
     test('fetchFromApi - bad API key', () {
       when(mockMeiliSearchClient.index(any)).thenReturn(mockIndex);
-      when(
-        mockIndex.search(any),
-      ).thenThrow(const SocketException(msErrorBadApiKey));
+      when(mockIndex.search(any))
+          .thenThrow(const SocketException(msErrorBadApiKey));
 
       expect(
         () => queryMsSearchMovies.fetchFromApi(mockMeiliSearchClient),
@@ -197,9 +193,8 @@ void main() {
 
     test('fetchFromApi - generic exception', () {
       when(mockMeiliSearchClient.index(any)).thenReturn(mockIndex);
-      when(
-        mockIndex.search(any),
-      ).thenThrow(const SocketException(msErrorServerDown));
+      when(mockIndex.search(any))
+          .thenThrow(const SocketException(msErrorServerDown));
 
       expect(
         () => queryMsSearchMovies.fetchFromApi(mockMeiliSearchClient),
@@ -215,9 +210,8 @@ void main() {
 
     test('fetchFromApi - server down', () {
       when(mockMeiliSearchClient.index(any)).thenReturn(mockIndex);
-      when(
-        mockIndex.search(any),
-      ).thenThrow(CommunicationException(msErrorServerDown));
+      when(mockIndex.search(any))
+          .thenThrow(CommunicationException(msErrorServerDown));
 
       expect(
         () => queryMsSearchMovies.fetchFromApi(mockMeiliSearchClient),
@@ -233,9 +227,8 @@ void main() {
 
     test('fetchFromApi - cloud refused', () {
       when(mockMeiliSearchClient.index(any)).thenReturn(mockIndex);
-      when(
-        mockIndex.search(any),
-      ).thenThrow(MeiliSearchApiException(msErrorCloudRefused));
+      when(mockIndex.search(any))
+          .thenThrow(MeiliSearchApiException(msErrorCloudRefused));
 
       expect(
         () => queryMsSearchMovies.fetchFromApi(mockMeiliSearchClient),
@@ -251,9 +244,8 @@ void main() {
 
     test('fetchFromApi - invalid api key', () {
       when(mockMeiliSearchClient.index(any)).thenReturn(mockIndex);
-      when(
-        mockIndex.search(any),
-      ).thenThrow(MeiliSearchApiException(msErrorBadApiKey));
+      when(mockIndex.search(any))
+          .thenThrow(MeiliSearchApiException(msErrorBadApiKey));
 
       expect(
         () => queryMsSearchMovies.fetchFromApi(mockMeiliSearchClient),

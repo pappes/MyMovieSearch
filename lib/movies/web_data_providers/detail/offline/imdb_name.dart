@@ -6,7 +6,7 @@ const imdbHtmlSampleFull =
     '$imdbHtmlSampleMiddle $imdbHtmlSampleInner $imdbHtmlSampleEnd';
 
 Future<Stream<String>> streamImdbHtmlOfflineData(_) =>
-    Future.value(Stream.value(imdbHtmlSampleFull));
+    Future.syncValue(Stream.value(imdbHtmlSampleFull));
 
 const imdbJsonSampleInner =
     '''
@@ -21,6 +21,11 @@ const List<Map<String, Object>> intermediateMapList = [
         'nmconst': 'nm0123456',
         'aboveTheFold': {
           'id': 'nm0123456',
+          'interests': {
+            'primaryImage': {
+              'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+            },
+          },
           'nameText': {'text': 'Mescalon Smoochington <3'},
           'primaryImage': {
             'url': 'https://www.microsoft.com/images/M/MV5BNjdhNz.jpg',
@@ -62,6 +67,11 @@ const List<Map<String, Object>> intermediateMapList = [
                                     ],
                                   },
                                   'title': {
+                                    'interests': {
+                                      'primaryImage': {
+                                        'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+                                      },
+                                    },
                                     'id': 'tt0012370',
                                     'originalTitleText': {
                                       'text': 'Run Forrest Run',
@@ -69,8 +79,7 @@ const List<Map<String, Object>> intermediateMapList = [
                                     'titleText': {'text': 'Walk Skip Run'},
                                     'titleType': {'text': 'Movie'},
                                     'primaryImage': {
-                                      'url':
-                                          'https://www.microsoft.com/images/M/MV5BM.jpg',
+                                      'url': 'https://www.microsoft.com/images/M/MV5BM.jpg',
                                     },
                                     'ratingsSummary': {
                                       'aggregateRating': 8.6,
@@ -104,14 +113,18 @@ const List<Map<String, Object>> intermediateMapList = [
                                     ],
                                   },
                                   'title': {
+                                    'interests': {
+                                      'primaryImage': {
+                                        'url': 'https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg',
+                                      },
+                                    },
                                     'id': 'tt0123580',
                                     'certificate': {'rating': 'TV-G'},
                                     'originalTitleText': {'text': 'Aussieland'},
                                     'titleText': {'text': 'Scott And Sharlene'},
                                     'titleType': {'text': 'TV Series'},
                                     'primaryImage': {
-                                      'url':
-                                          'https://www.microsoft.com/images/M/MV5BYjAxMz.jpg',
+                                      'url': 'https://www.microsoft.com/images/M/MV5BYjAxMz.jpg',
                                     },
                                     'ratingsSummary': {
                                       'aggregateRating': 7.5,
@@ -154,6 +167,11 @@ const _embeddedJson = r'''
       "nmconst": "nm0123456",
       "aboveTheFold": {
         "id": "nm0123456",
+              "interests": {
+                "primaryImage": {
+                  "url": "https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg"
+                }
+              },
         "nameText": {
           "text": "Mescalon Smoochington \u003c3"
         },
@@ -206,6 +224,11 @@ const _embeddedJson = r'''
                                   ]
                                 },
                                 "title": {
+              "interests": {
+                "primaryImage": {
+                  "url": "https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg"
+                }
+              },
                                   "id": "tt0012370",
                                   "originalTitleText": {
                                     "text": "Run Forrest Run"
@@ -263,6 +286,11 @@ const _embeddedJson = r'''
                                   ]
                                 },
                                 "title": {
+              "interests": {
+                "primaryImage": {
+                  "url": "https://m.media-amazon.com/images/M/FAKE_IMAGE.jpg"
+                }
+              },
                                   "id": "tt0123580",
                                   "certificate": {
                                     "rating": "TV-G"

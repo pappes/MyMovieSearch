@@ -23,9 +23,8 @@ void main() {
       // not likely this is pulling data from ebay about live sales !
       () async {
         final criteria = SearchCriteriaDTO().fromString('9324915073425');
-        final actualOutput = await QueryPicclickBarcodeSearch(
-          criteria,
-        ).readList(limit: 10);
+        final actualOutput = await QueryPicclickBarcodeSearch(criteria)
+            .readList(limit: 10);
         actualOutput.clearCopyrightedData();
 
         // Uncomment this line to update expectedOutput if sample data changes
@@ -45,9 +44,8 @@ void main() {
     );
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryPicclickBarcodeSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryPicclickBarcodeSearch(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

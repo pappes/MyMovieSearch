@@ -7,7 +7,6 @@ import 'package:my_movie_search/movies/models/movie_result_dto.dart';
 import 'package:path/path.dart' show join;
 import 'package:path_provider/path_provider.dart'
     show getApplicationDocumentsDirectory;
-import 'package:path_provider_linux/path_provider_linux.dart';
 //import 'package:sqflite/sqflite.dart' show Database, openDatabase;
 
 //import 'package:sqflite_common/sqlite_api.dart';
@@ -72,25 +71,32 @@ class DatabaseHelper {
         await _getDbLocation(),
         version: _databaseVersion,
         onCreate: _onCreate,
+        onConfigure: _onConfigure,
       );
     }
   }
 
+  /// Configure the database connection for safe concurrent access.
+  ///
+  /// Multiple isolates (e.g. parallel test files) may open this database at
+  /// the same time. WAL journal mode allows readers and a writer to operate
+  /// concurrently, and the busy timeout makes SQLite wait instead of failing
+  /// immediately with 'database is locked' when the file is briefly busy.
+  static Future<void> _onConfigure(Database db) async {
+    await db.setJournalMode('WAL');
+    await db.execute('PRAGMA busy_timeout = 5000');
+  }
+
   /// Get the path to the database.
   Future<String> _getDbLocation() async {
-    var location = '/tmp';
     if (Platform.environment.containsKey('FLUTTER_TEST')) {
-      // When testing the PathProvider is not set up correctly
-      // so need special handling.
-      final linuxLocation = await PathProviderLinux()
-          .getApplicationDocumentsPath();
-      if (linuxLocation != null) location = linuxLocation;
-    } else {
-      // for runtime environments use the runtim PathProvider
-      final platformDirectory = await getApplicationDocumentsDirectory();
-      location = platformDirectory.path;
+      // Use an isolated in-memory database during tests so parallel or
+      // sequential test files never share rows or lock each other out.
+      return inMemoryDatabasePath;
     }
-    return join(location, _databaseName);
+    // For runtime environments use the runtime PathProvider.
+    final platformDirectory = await getApplicationDocumentsDirectory();
+    return join(platformDirectory.path, _databaseName);
   }
 
   /// Uas a SQL string to create the database.
@@ -108,33 +114,33 @@ class DatabaseHelper {
   @awaitNotRequired
   Future<int> insert(MovieModel movie) async {
     final db = await database;
-    return mutexLock.protect(() => _insert(db, movie));
+    return await mutexLock.protect(() => _insert(db, movie));
   }
 
   /// Update a movie record in the database.
   @awaitNotRequired
   Future<int> update(MovieModel movie) async {
     final db = await database;
-    return mutexLock.protect(() => _update(db, movie));
+    return await mutexLock.protect(() => _update(db, movie));
   }
 
   /// Delete a movie record from the database.
   @awaitNotRequired
   Future<int> delete(MovieModel movie) async {
     final db = await database;
-    return mutexLock.protect(() => _delete(db, movie));
+    return await mutexLock.protect(() => _delete(db, movie));
   }
 
   /// Query the database for all stored movie records.
   Future<List<Map<Object?, Object?>>> queryAllMovies() async {
     final db = await database;
-    return mutexLock.protect(() => _queryAllMovies(db));
+    return await mutexLock.protect(() => _queryAllMovies(db));
   }
 
   /// Query the database for a specific movie record based on its unique ID.
   Future<MovieModel?> queryMovieUniqueId(String uniqueId) async {
     final db = await database;
-    return mutexLock.protect(() => _queryMovieUniqueId(db, uniqueId));
+    return await mutexLock.protect(() => _queryMovieUniqueId(db, uniqueId));
   }
 
   Future<int> _insert(Database db, MovieModel movie) => db.insert(

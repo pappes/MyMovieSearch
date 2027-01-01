@@ -22,9 +22,8 @@ void main() {
       'Run a search on libsa that will hopefully have static results',
       () async {
         final criteria = SearchCriteriaDTO().fromString('9317731106354');
-        final actualOutput = await QueryLibsaBarcodeSearch(
-          criteria,
-        ).readList(limit: 10);
+        final actualOutput = await QueryLibsaBarcodeSearch(criteria)
+            .readList(limit: 10);
         actualOutput.clearCopyrightedData();
 
         // Uncomment this line to update expectedOutput if sample data changes
@@ -65,9 +64,8 @@ void main() {
     );
     test('Run an empty search', () async {
       final criteria = SearchCriteriaDTO().fromString('therearenoresultszzzz');
-      final actualOutput = await QueryLibsaBarcodeSearch(
-        criteria,
-      ).readList(limit: 10);
+      final actualOutput = await QueryLibsaBarcodeSearch(criteria)
+          .readList(limit: 10);
       final expectedOutput = <MovieResultDTO>[];
 
       // Check the results.

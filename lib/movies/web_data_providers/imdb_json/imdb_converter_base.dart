@@ -119,8 +119,8 @@ abstract class ImdbConverterBase extends ConverterHelper {
         map.searchForString(key: deepRelatedMoviePlot);
     // ...{'primaryImage':...{...'url':<value>...}}
     final url = map
-        .deepSearch(deepImageHeader)
-        ?.searchForString(key: deepImageField);
+        .deepSearch(deepImageHeader, skipKeys: [ignoreImageHeader])
+        ?.searchForString(key: deepImageField, skipKeys: [ignoreImageHeader]);
     // ...{...'aggregateRating':<value>...}
     final userRating = map.searchForString(key: deepRelatedMovieUserRating);
     // ...{...'voteCount':<value>...}
@@ -319,8 +319,8 @@ abstract class ImdbConverterBase extends ConverterHelper {
         ?.searchForString();
     final url = // ...{'primaryImage':...{...'url':<value>...}}
     map
-        .deepSearch(deepImageHeader)
-        ?.searchForString(key: deepImageField);
+        .deepSearch(deepImageHeader, skipKeys: [ignoreImageHeader])
+        ?.searchForString(key: deepImageField, skipKeys: [ignoreImageHeader]);
 
     final newDTO = MovieResultDTO().init(
       bestSource: .imdbSuggestions,
@@ -337,9 +337,8 @@ abstract class ImdbConverterBase extends ConverterHelper {
     final categories = {defaultLabel};
 
     // ...{'category':...{id:<value>, text:<value>...}}
-    final categoryHeader = TreeHelper(
-      creditedRoles,
-    ).deepSearch(deepRelatedCategoryHeader, multipleMatch: true);
+    final categoryHeader = TreeHelper(creditedRoles)
+        .deepSearch(deepRelatedCategoryHeader, multipleMatch: true);
     // Allow a person to have multiple roles in a movie.
     if (categoryHeader is List && categoryHeader.isNotEmpty) {
       final labels = categoryHeader.deepSearch('text', multipleMatch: true);
@@ -580,9 +579,8 @@ mixin RelatedMoviesForDynamicCategory on ImdbConverterBase {
 
     // ...{'creditsV2':...{'node':{'creditedRoles':...,'title':...}}...}
     //
-    final creditsV2 = TreeHelper(
-      data,
-    ).deepSearch(deepPersonRelatedChunk, multipleMatch: true);
+    final creditsV2 = TreeHelper(data)
+        .deepSearch(deepPersonRelatedChunk, multipleMatch: true);
     if (creditsV2 is List && creditsV2.isNotEmpty) {
       final nodes =
           creditsV2.deepSearch(

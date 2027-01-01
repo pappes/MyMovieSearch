@@ -109,9 +109,8 @@ class TmdbFinderConverter {
       movie.alternateTitle = originalTitle ?? '';
     }
 
-    final year = DateTime.tryParse(
-      map[movieElementYear]?.toString() ?? '',
-    )?.year;
+    final year = DateTime.tryParse(map[movieElementYear]?.toString() ?? '')
+        ?.year;
     if (null != year) {
       movie.year = year;
     } else {
