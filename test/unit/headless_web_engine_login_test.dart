@@ -54,10 +54,7 @@ void main() {
 
   group('extractHtmlTitle', () {
     test('extracts trimmed lower-cased title with attributes', () {
-      expect(
-        extractHtmlTitle(normalPageHtml),
-        'jodie foster - imdb',
-      );
+      expect(extractHtmlTitle(normalPageHtml), 'jodie foster - imdb');
       expect(
         extractHtmlTitle('<head><TITLE>\n  Login \n</TITLE></head>'),
         'login',
@@ -76,10 +73,7 @@ void main() {
     test('matches login title, verification title, and challenge div', () {
       expect(isLoginPage(loginHtml), isTrue);
       expect(isLoginPage(verificationHtml), isTrue);
-      expect(
-        isLoginPage('<div id="challenge-container"></div>'),
-        isTrue,
-      );
+      expect(isLoginPage('<div id="challenge-container"></div>'), isTrue);
       expect(
         isLoginPage('<div id="challenge-container"><span>x</span></div>'),
         isTrue,
@@ -115,15 +109,16 @@ void main() {
       return HeadlessWebEngineAndroid(
         httpClientFactory: MockHttpClient.new,
         loginPrompt: loginPrompt,
-        webViewRunner: ({
-          required initialUrl,
-          required proxySelector,
-          required onLoadStop,
-          required onReceivedError,
-        }) {
-          captureOnLoadStop(onLoadStop);
-          return mockWebView;
-        },
+        webViewRunner:
+            ({
+              required initialUrl,
+              required proxySelector,
+              required onLoadStop,
+              required onReceivedError,
+            }) {
+              captureOnLoadStop(onLoadStop);
+              return mockWebView;
+            },
       );
     }
 
