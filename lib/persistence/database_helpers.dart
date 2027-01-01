@@ -7,7 +7,6 @@ import 'package:my_movie_search/movies/models/movie_result_dto.dart';
 import 'package:path/path.dart' show join;
 import 'package:path_provider/path_provider.dart'
     show getApplicationDocumentsDirectory;
-import 'package:path_provider_linux/path_provider_linux.dart';
 //import 'package:sqflite/sqflite.dart' show Database, openDatabase;
 
 //import 'package:sqflite_common/sqlite_api.dart';
@@ -90,19 +89,14 @@ class DatabaseHelper {
 
   /// Get the path to the database.
   Future<String> _getDbLocation() async {
-    var location = '/tmp';
     if (Platform.environment.containsKey('FLUTTER_TEST')) {
-      // When testing the PathProvider is not set up correctly
-      // so need special handling.
-      final linuxLocation = await PathProviderLinux()
-          .getApplicationDocumentsPath();
-      if (linuxLocation != null) location = linuxLocation;
-    } else {
-      // for runtime environments use the runtim PathProvider
-      final platformDirectory = await getApplicationDocumentsDirectory();
-      location = platformDirectory.path;
+      // Use an isolated in-memory database during tests so parallel or
+      // sequential test files never share rows or lock each other out.
+      return inMemoryDatabasePath;
     }
-    return join(location, _databaseName);
+    // For runtime environments use the runtime PathProvider.
+    final platformDirectory = await getApplicationDocumentsDirectory();
+    return join(platformDirectory.path, _databaseName);
   }
 
   /// Uas a SQL string to create the database.
